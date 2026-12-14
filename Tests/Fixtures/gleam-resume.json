@@ -1,0 +1,316 @@
+{
+  "schemaVersion": 1,
+  "scenario": "gleam-resume",
+  "revision": 40,
+  "asOf": "2026-12-14T09:00:00-08:00",
+  "zone": "America/Los_Angeles",
+  "project": {
+    "id": "gleam",
+    "name": "Gleam",
+    "intent": "Let coordinators finish visit work without managing the agent.",
+    "root": "root",
+    "cadenceDays": 7,
+    "cycle": "gleam-2026-12-19",
+    "due": "2026-12-19",
+    "audience": "Coordinator team",
+    "objective": "Finish two approved visits in chat after sign-in without opening Tasks or creating duplicate jobs."
+  },
+  "vertices": ["mind", "product", "people"],
+  "edges": {
+    "realization": ["mind", "product"],
+    "communication": ["mind", "people"],
+    "experience": ["product", "people"]
+  },
+  "ownership": {
+    "root":["mind","product","people","realization","communication","experience","delivery"],
+    "mind":["m.finish"],"product":["p.bind"],"people":["u.cohort"],
+    "realization":["r.pair"],"communication":["c.expect"],"experience":["x.resume"]
+  },
+  "essential":["root","realization","communication","experience"],
+  "acceptedNeeds": {
+    "root@3":["realization@6","communication@2","experience@5"],
+    "realization@6":["mind@2","product@11"],
+    "experience@5":["product@11","people@1"],
+    "communication@2":["mind@2","people@1"],
+    "product@11":["p.bind@4"]
+  },
+  "initialSchedule":[{"id":"w1","type":"research","title":"Observe recovery","target":"x.resume","start":"2026-12-14T11:00:00-08:00","minutes":60}],
+  "nodes": {
+    "root": {
+      "head": 3,
+      "question": "Can a coordinator finish both visits from chat alone?",
+      "idea": "Coordinate sign-in, resumption and completion in one thread.",
+      "requires": ["realization", "communication", "experience"],
+      "test": "Observe both visits completed from approval to cleanup without coaching, Tasks or duplicates.",
+      "finding": "open",
+      "sources": ["intent3", "sessionA"]
+    },
+    "mind": {
+      "head": 2,
+      "question": "What counts as a finished pair?",
+      "idea": "Each approved visit has one completed job and no pending action.",
+      "requires": ["m.finish"],
+      "finding": "supported",
+      "label": "Completion defined",
+      "sources": ["intent3"],
+      "confidence": "High for the written definition. User interpretation is open."
+    },
+    "m.finish": {
+      "head": 1,
+      "question": "Does sign-in finish a visit?",
+      "idea": "Only an explicit per-visit completion counts.",
+      "sources": ["intent3"]
+    },
+    "product": {
+      "head": 11,
+      "question": "Which approved job can the client continue?",
+      "idea": "Recover the current job from the active chat session.",
+      "requires": ["p.bind"],
+      "test": "Verify the intended job survives closing and reopening its chat.",
+      "finding": "mixed",
+      "label": "6 replay cases",
+      "sources": ["build11", "replay11"],
+      "confidence": "Coverage is strongest for single-visit returns."
+    },
+    "p.bind": {
+      "head": 4,
+      "question": "What identity survives the sign-in redirect?",
+      "idea": "Use the most recently active visit.",
+      "alternatives": ["Use the approved job ID", "Ask which visit to resume"],
+      "test": "All six routing permutations select exactly the approved job.",
+      "sources": ["replay11"]
+    },
+    "people": {
+      "head": 1,
+      "question": "Who can show us the first action without training?",
+      "idea": "Observe coordinators who have used the old Tasks page.",
+      "requires": ["u.cohort"],
+      "finding": "mixed",
+      "label": "3 observed",
+      "sources": ["cohort"],
+      "confidence": "Limited to returning users familiar with Tasks."
+    },
+    "u.cohort": {
+      "head": 1,
+      "question": "Does the sample cover first-time users?",
+      "idea": "Start with returning users and record that limitation.",
+      "sources": ["cohort"]
+    },
+    "realization": {
+      "head": 6,
+      "question": "Does each approved visit finish on the right job?",
+      "idea": "Replay the pair after one sign-in and check the completion records.",
+      "requires": ["mind", "product", "r.pair"],
+      "finding": "supported",
+      "label": "Pair passed on build 11",
+      "sources": ["pair11"],
+      "confidence": "One scripted order on the baseline build."
+    },
+    "r.pair": {
+      "head": 1,
+      "question": "Did both jobs finish once and clear pending actions?",
+      "idea": "Compare two approval IDs to final jobs and cleanup records.",
+      "sources": ["pair11"]
+    },
+    "communication": {
+      "head": 2,
+      "question": "Do people know whether resumption is automatic?",
+      "idea": "Say that work continues from chat after sign-in.",
+      "requires": ["mind", "people", "c.expect"],
+      "finding": "unknown",
+      "label": "No retelling yet",
+      "sources": ["copy"],
+      "confidence": "We have the message and no direct comprehension test."
+    },
+    "c.expect": {
+      "head": 1,
+      "question": "What does the recipient think happens next?",
+      "idea": "Ask for a retelling before showing the next screen.",
+      "sources": ["copy"]
+    },
+    "experience": {
+      "head": 5,
+      "question": "What happens when someone returns from sign-in?",
+      "idea": "Continue through the current chat prompt.",
+      "requires": ["product", "people", "x.resume"],
+      "finding": "challenged",
+      "label": "1 of 3 unaided",
+      "sources": ["baseline", "sessionA"],
+      "confidence": "Observed in one small cohort. Cause remains uncertain."
+    },
+    "x.resume": {
+      "head": 2,
+      "question": "Can the person resume the intended visit without help?",
+      "idea": "Use a generic Resume control.",
+      "alternatives": ["Name the approved visit", "Restore the job automatically"],
+      "test": "First action continues the intended visit without a hint or detour to Tasks.",
+      "sources": ["sessionA", "baseline"]
+    }
+  },
+  "artifacts": {
+    "intent3": {"kind":"spec","title":"Completion agreement v3","excerpt":"Two approvals, two final job IDs, no pending actions."},
+    "build11": {"kind":"build","title":"Coordinator build 11","excerpt":"Recovery uses the active chat."},
+    "replay11": {"kind":"replay","title":"Routing matrix on build 11","excerpt":"Four of six routes passed. The two reversed-order cases failed.","parents":["build11"]},
+    "pair11": {"kind":"trace","title":"Two-visit scripted replay","excerpt":"The standard order completed both visits. The reversed order was outside this run.","parents":["build11"]},
+    "cohort": {"kind":"roster","title":"Observation scope","excerpt":"Three returning coordinators familiar with Tasks. No first-time users."},
+    "copy": {"kind":"message","title":"Instructions","excerpt":"After sign-in, continue your work in chat."},
+    "sessionA": {"kind":"transcript","title":"Session A · 00:42","excerpt":"After returning, participant A opens Tasks and asks which visit is active.","parents":["build11","cohort"]},
+    "baseline": {"kind":"observation","title":"First actions on build 11","excerpt":"A opened Tasks. B asked for help. C resumed the intended visit unaided.","parents":["sessionA","cohort"]}
+  },
+  "advice": {
+    "id":"advice-40",
+    "target":"x.resume",
+    "action":"Observe the first click after sign-in",
+    "minutes":20,
+    "why":"Two causes fit the evidence. Engineers tested routing. The next human action distinguishes discovery from lost state.",
+    "reverseIf":"The participant names the right action but the client sends them to the wrong job.",
+    "alternatives":[
+      {"action":"Fix reversed routing first","minutes":45,"reason":"Known implementation risk. Leaves comprehension unresolved."},
+      {"action":"Test the wording","minutes":30,"reason":"Useful if people expect automatic continuation."}
+    ]
+  },
+  "steps": [
+    {
+      "revision":41,
+      "on":"CommitBet",
+      "at":"2026-12-14T10:00:00-08:00",
+      "selections":{
+        "x.resume":"Name the approved visit",
+        "p.bind":"Use the approved job ID",
+        "product":"Restore the named visit using its approved job ID."
+      },
+      "science":[
+        {"id":"B-resume","problem":"x.resume","purpose":"improvement","baseline":2,"check":"3/3 unaided first actions"},
+        {"id":"B-product","problem":"product","purpose":"improvement","baseline":11,"parts":["p.bind"],"check":"Same job when chat reopens"},
+        {"id":"B-bind","problem":"p.bind","purpose":"improvement","baseline":4,"forParentBet":"B-product","check":"6/6 routes correct"}
+      ],
+      "bet":{
+        "id":"b17",
+        "baseline":40,
+        "title":"Resume the approved visit",
+        "mechanism":"Name the visit and bind the action to its approved job ID.",
+        "targets":[
+          {"id":"x.resume","role":"primary","from":2,"expect":"3 of 3 resume the right visit unaided"},
+          {"id":"p.bind","role":"also","from":4,"expect":"6 of 6 routes select the approved job"},
+          {"id":"realization","role":"watch","from":6,"expect":"Repeat the full two-visit replay on the candidate build"}
+        ],
+        "humanMinutes":240,
+        "reviews":2,
+        "promise":"Share the tested build and findings with the Coordinator team.",
+        "due":"2026-12-19"
+      }
+    },
+    {
+      "revision":42,
+      "on":"SaveReflection",
+      "at":"2026-12-14T11:55:00-08:00",
+      "unit":{"id":"w1","type":"research","title":"Observe recovery","minutes":60,"actualMinutes":20,"target":"x.resume"},
+      "artifacts":{
+        "raw1":{"kind":"account","title":"Monday account","excerpt":"The person paused on Resume. They asked which visit they would return to."},
+        "report1":{"kind":"report","title":"The active visit is unclear","excerpt":"The pause preceded a click. The routing code alone cannot explain the pause.","parents":["raw1"]},
+        "spec1":{"kind":"spec","title":"Release spec v1","excerpt":"Name the intended visit before activation. Keep the original first-action test.","parents":["report1","intent3"]}
+      }
+    },
+    {
+      "revision":43,
+      "on":"ConfirmPlan",
+      "at":"2026-12-15T15:00:00-08:00",
+      "addOwnership":{"delivery":["report"],"report":["hour"]},
+      "science":[
+        {"id":"B-week","problem":"delivery","purpose":"investigation","investigations":["report"],"check":"Share the tested build and findings"},
+        {"id":"B-report","problem":"report","purpose":"investigation","forParentBet":"B-week","investigations":["hour"],"check":"Report three first actions on the same build"},
+        {"id":"B-hour","problem":"hour","purpose":"investigation","forParentBet":"B-report","check":"Capture three first actions within this session"}
+      ],
+      "milestones":[
+        {"id":"M17","provider":"linear","scientificBetId":"B-report","title":"Report the first action of three coordinators","due":"2026-12-18","issues":["G-14","G-15","G-16"],"unitIds":["w2","w3","w4"]}
+      ],
+      "days":[
+        {"date":"2026-12-16","milestone":"Route the correct visit","units":["w2"]},
+        {"date":"2026-12-17","milestone":"Show which visit resumes","units":["w3"]},
+        {"date":"2026-12-18","milestone":"Observe three first actions","units":["w4"]}
+      ],
+      "issues":[
+        {"id":"G-14","target":"p.bind","title":"Bind the approved job","blocks":["G-16"]},
+        {"id":"G-15","target":"x.resume","title":"Name the visit in chat","blocks":["G-16"]},
+        {"id":"G-16","target":"realization","title":"Integrate and observe recovery","blocks":[]}
+      ],
+      "placements":[
+        {"id":"w2","type":"execution","title":"Bind approved job","issueIds":["G-14"],"start":"2026-12-16T11:00:00-08:00","minutes":60},
+        {"id":"w3","type":"execution","title":"Name the visit","issueIds":["G-15"],"date":"2026-12-17","minutes":60},
+        {"id":"w4","scientificBetId":"B-hour","type":"execution","title":"Observe return flow","issueIds":["G-16"],"start":"2026-12-18T14:00:00-08:00","minutes":60}
+      ]
+    },
+    {
+      "revision":44,
+      "on":"RecordRun",
+      "at":"2026-12-17T16:00:00-08:00",
+      "artifacts":{
+        "build12":{"kind":"build","title":"Coordinator build 12","excerpt":"Named Resume control uses the approved job ID.","parents":["spec1","build11"]},
+        "replay12":{"kind":"replay","title":"All six routes select the approved visit","excerpt":"6/6 passed, including both reversed orders. Scope ends at correct routing.","parents":["build12"]}
+      },
+      "issueState":{"G-14":"completed","G-15":"completed","G-16":"in progress"},
+      "work":[{"unit":"w2","actualMinutes":55},{"unit":"w3","actualMinutes":50}]
+    },
+    {
+      "revision":45,
+      "on":"PrepareReview",
+      "at":"2026-12-19T16:00:00-08:00",
+      "artifacts":{
+        "integration12":{"kind":"trace","title":"Product integration","excerpt":"Closing and reopening the chat restores the same job. The full two-visit completion and cleanup replay is pending.","parents":["build12","replay12"]},
+        "observed12":{"kind":"observation","title":"First actions on build 12","excerpt":"Three returning users in a new session group. D and E resumed the intended visit. F opened Tasks.","parents":["build12"]},
+        "delivery12":{"kind":"receipt","title":"Team update delivered","excerpt":"Tested build and both findings shared with the Coordinator team.","parents":["observed12","replay12"]}
+      },
+      "issueState":{"G-16":"completed"},
+      "work":[{"unit":"w4","run":"run-fri","actualMinutes":55,"source":"observed12","status":"done"}],
+      "milestoneResult":{"id":"M17","label":"Report ready","source":"observed12","count":3,"of":3},
+      "proposedScience":[
+        {"bet":"B-hour","source":"observed12","check":"pass","usedReturns":[],"settle":"complete-investigation","return":{"id":"R-hour","to":"step:observe@1","use":"evidence"}},
+        {"bet":"B-report","source":"observed12","check":"pass","usedReturns":["R-hour"],"settle":"complete-investigation","return":{"id":"R-report","to":"step:report@1","use":"evidence"}},
+        {"bet":"B-week","source":"delivery12","check":"pass","usedReturns":["R-report"],"settle":"complete-investigation"},
+        {"bet":"B-bind","source":"replay12","check":"pass","usedReturns":[],"settle":"accept","candidate":"p.bind@5","return":{"id":"R-bind","to":"step:bind@1","use":"part","result":"p.bind@5"}},
+        {"bet":"B-product","source":"integration12","check":"pass","usedReturns":["R-bind"],"settle":"accept","candidate":"product@12","acceptedNeeds":["p.bind@5"]},
+        {"bet":"B-resume","source":"observed12","check":"fail","usedReturns":[],"settle":"reject","candidate":"x.resume@3"}
+      ],
+      "review":{
+        "id":"review-17",
+        "hash":"preview-45-mixed",
+        "delivery":"fulfilled",
+        "decisions":[
+          {"id":"p.bind","verdict":"supported","action":"adopt","head":5,"source":"replay12","idea":"Bind by approved job ID."},
+          {"id":"product","verdict":"supported","action":"adopt","head":12,"source":"integration12","idea":"Restore the named visit using its approved job ID."},
+          {"id":"x.resume","verdict":"contradicted","action":"retain","head":2,"source":"observed12"},
+          {"id":"realization","verdict":"untested","action":"defer","head":6,"source":"integration12"},
+          {"id":"root","verdict":"inconclusive","action":"retain","head":3,"source":"observed12"}
+        ],
+        "next":"Ask a returning user what they expect after sign-in, then observe the first click."
+      }
+    },
+    {
+      "revision":46,
+      "on":"AcceptReview",
+      "at":"2026-12-19T16:30:00-08:00",
+      "reviewId":"review-17",
+      "previewHash":"preview-45-mixed",
+      "headsChanged":{"p.bind":5,"product":12},
+      "recheck":["realization","experience","root"],
+      "newLabels":{"product":"6 of 6 routes","experience":"2 of 3 unaided","realization":"Recheck build 12"},
+      "reviewsUsed":1,
+      "rootFeedback":["review-17"],
+      "approvedScienceFrom":45,
+      "suggestedTarget":"c.expect",
+      "proposal":{
+        "why":"F opened Tasks even though the routing cases passed. The message has no retelling test.",
+        "hypothesis":"Returning users may expect automatic continuation.",
+        "basis":["observed12","copy"],
+        "test":"Ask a new participant what they expect after sign-in, then observe the first action.",
+        "branches":[
+          {"if":"Expects an automatic restart","target":"c.expect","action":"Test a more explicit explanation"},
+          {"if":"Explains the action but opens Tasks","target":"x.resume","action":"Investigate discoverability"}
+        ],
+        "caveat":"Asking first may prime behavior.",
+        "status":"proposed",
+        "placements":[]
+      }
+    }
+  ]
+}

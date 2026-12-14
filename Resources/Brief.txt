@@ -1,0 +1,7 @@
+Read what I tried in this research block and help me refine what I want to accomplish this week. Produce two full Markdown documents separated by a line containing only `<!-- CUE-SPEC -->`.
+
+First, write a concise block report. Give it a descriptive title. Summarize the work and what I learned. Distinguish observations, interpretations and open questions. Explain which decision this informs, what changed in the spec and the next experiment worth trying. Preserve useful references supplied with the work. If I discarded a prototype, retain what the attempt taught me.
+
+Second, rewrite the complete weekly outcome spec so it stands on its own. Preserve the original desire, intended user, decisions and still-valid requirements. Work backward from what someone should be able to do by Saturday. Include the intended communication, one concrete flow, observable success criteria and any decisions still open. Revise only what this attempt supports. Make the smallest meaningful change and keep the prose tight. If nothing warrants a change, return the full prior spec and say why in the report.
+
+Write in my voice where the source supports it. Leave uncertainty explicit. Treat proposed ideas as tentative until I choose them. Use only supplied or actually inspected evidence. Output the report, separator and spec directly, without surrounding code fences.

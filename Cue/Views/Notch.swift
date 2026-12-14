@@ -250,6 +250,7 @@ private struct NotchButtonBackground: NSViewRepresentable {
         surface.wantsLayer = true
         surface.layer?.cornerCurve = .continuous
         surface.setAccessibilityElement(false)
+        surface.trackPointer()
         return surface
     }
     func updateNSView(_ surface: ButtonSurface, context: Context) {
@@ -259,17 +260,26 @@ private struct NotchButtonBackground: NSViewRepresentable {
 
     final class ButtonSurface: NSView {
         var style: NotchButtonBackground?
-        private var area: NSTrackingArea?
         private var hovering = false
         override func hitTest(_ point: NSPoint) -> NSView? { nil }
+        // The host starts hidden and never becomes key. AppKit can defer
+        // updateTrackingAreas until after the first reveal. Register once
+        // when created and let inVisibleRect follow the expanding panel.
+        func trackPointer() {
+            addTrackingArea(
+                NSTrackingArea(
+                    rect: .zero, options: [.activeAlways, .mouseEnteredAndExited, .inVisibleRect],
+                    owner: self, userInfo: nil))
+        }
+        override func viewDidUnhide() {
+            super.viewDidUnhide()
+            reconcilePointer()
+        }
         override func updateTrackingAreas() {
             super.updateTrackingAreas()
-            if let area { removeTrackingArea(area) }
-            let tracking = NSTrackingArea(
-                rect: .zero, options: [.activeAlways, .mouseEnteredAndExited, .inVisibleRect],
-                owner: self, userInfo: nil)
-            addTrackingArea(tracking)
-            area = tracking
+            reconcilePointer()
+        }
+        private func reconcilePointer() {
             let inside = window.map {
                 visibleRect.contains(convert($0.mouseLocationOutsideOfEventStream, from: nil))
             }

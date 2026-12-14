@@ -4,6 +4,18 @@
     extension AppDelegate {
         func demo() {
             let args = CommandLine.arguments
+            if args.contains("--projects") {
+                model.go(.projects)
+                model.sampleProject = args.contains("--example")
+                window.setContentSize(
+                    NSSize(
+                        width: args.contains("--compact") ? 960 : 1240,
+                        height: args.contains("--compact") ? 660 : 784))
+                window.center()
+                print("capture projects", window.windowNumber)
+                fflush(stdout)
+                return
+            }
             if args.contains("--lifecycle") {
                 Task {
                     do {

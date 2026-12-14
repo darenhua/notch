@@ -20,6 +20,9 @@
 		F8D685AC6D35A54B98F47CAB /* Reconciliation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F5851E61959F5CDC401FAC2 /* Reconciliation.swift */; };
 		F2E8E4D685E03420049ADCD7 /* Workspaces.swift in Sources */ = {isa = PBXBuildFile; fileRef = B766D6F352399EF35176007E /* Workspaces.swift */; };
 		E365EEBB688E2B2BFF81421B /* ConnectionSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB5FA0EB336D93399FC2AAC7 /* ConnectionSettings.swift */; };
+		08EAD4C24D772C2FEA739690 /* Projects.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA50DB2BEAE4D45FB3787843 /* Projects.swift */; };
+		157BD1F8B53FA6EAF61003CC /* ProjectsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2D7EEE27D8C32B2D8348CE4 /* ProjectsView.swift */; };
+		5FB7270ACDA58BB8A692C33E /* ProjectTriangle.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1EDD2210032E296DFDB5E6D /* ProjectTriangle.swift */; };
 		318821CF4E6D84C27EC64EE9 /* Access.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9DF2126EE6B562E15669EF1 /* Access.swift */; };
 		3A794626BAD2B6F8D423151E /* Reflection.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5B71D6153EC2C40B7A4C821 /* Reflection.swift */; };
 		3DE9730A3588F0A423643C85 /* Domain.swift in Sources */ = {isa = PBXBuildFile; fileRef = 322DF244184C8B0E89A8C668 /* Domain.swift */; };
@@ -94,6 +97,9 @@
 		0F5851E61959F5CDC401FAC2 /* Reconciliation.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Reconciliation.swift; path = Core/Reconciliation.swift; sourceTree = "<group>"; };
 		B766D6F352399EF35176007E /* Workspaces.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Workspaces.swift; path = Services/Workspaces.swift; sourceTree = "<group>"; };
 		FB5FA0EB336D93399FC2AAC7 /* ConnectionSettings.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConnectionSettings.swift; path = Views/ConnectionSettings.swift; sourceTree = "<group>"; };
+		FA50DB2BEAE4D45FB3787843 /* Projects.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Projects.swift; path = Core/Projects.swift; sourceTree = "<group>"; };
+		D2D7EEE27D8C32B2D8348CE4 /* ProjectsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ProjectsView.swift; path = Views/ProjectsView.swift; sourceTree = "<group>"; };
+		C1EDD2210032E296DFDB5E6D /* ProjectTriangle.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ProjectTriangle.swift; path = Views/ProjectTriangle.swift; sourceTree = "<group>"; };
 		D9DF2126EE6B562E15669EF1 /* Access.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Access.swift; path = Services/Access.swift; sourceTree = "<group>"; };
 		F5B71D6153EC2C40B7A4C821 /* Reflection.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Reflection.swift; path = Core/Reflection.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -147,6 +153,9 @@
 				0F5851E61959F5CDC401FAC2 /* Reconciliation.swift */,
 				B766D6F352399EF35176007E /* Workspaces.swift */,
 				FB5FA0EB336D93399FC2AAC7 /* ConnectionSettings.swift */,
+				FA50DB2BEAE4D45FB3787843 /* Projects.swift */,
+				D2D7EEE27D8C32B2D8348CE4 /* ProjectsView.swift */,
+				C1EDD2210032E296DFDB5E6D /* ProjectTriangle.swift */,
 				D9DF2126EE6B562E15669EF1 /* Access.swift */,
 				6210C7D425E5C84F4CE1A57A /* Assistant.swift */,
 				7C56F3A77FDF19C7A8BE3274 /* CalendarAPI.swift */,
@@ -292,6 +301,9 @@
 				F8D685AC6D35A54B98F47CAB /* Reconciliation.swift in Sources */,
 				F2E8E4D685E03420049ADCD7 /* Workspaces.swift in Sources */,
 				E365EEBB688E2B2BFF81421B /* ConnectionSettings.swift in Sources */,
+				08EAD4C24D772C2FEA739690 /* Projects.swift in Sources */,
+				157BD1F8B53FA6EAF61003CC /* ProjectsView.swift in Sources */,
+				5FB7270ACDA58BB8A692C33E /* ProjectTriangle.swift in Sources */,
 				318821CF4E6D84C27EC64EE9 /* Access.swift in Sources */,
 				EFB57100ADC7C07B45510BA9 /* Assistant.swift in Sources */,
 				0403AD9EB32B662CDA678F02 /* CalendarAPI.swift in Sources */,
@@ -442,13 +454,13 @@
 				CODE_SIGN_ENTITLEMENTS = Config/Cue.entitlements;
 				CODE_SIGN_STYLE = Manual;
 				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 3;
+				CURRENT_PROJECT_VERSION = 4;
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Config/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 14.0;
-				MARKETING_VERSION = 1.1.0;
+				MARKETING_VERSION = 1.2.0;
 				OTHER_LDFLAGS = (
 					"$(inherited)",
 					"-lsqlite3",
@@ -468,13 +480,13 @@
 				CODE_SIGN_ENTITLEMENTS = Config/Cue.entitlements;
 				CODE_SIGN_STYLE = Manual;
 				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 3;
+				CURRENT_PROJECT_VERSION = 4;
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Config/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 14.0;
-				MARKETING_VERSION = 1.1.0;
+				MARKETING_VERSION = 1.2.0;
 				OTHER_LDFLAGS = (
 					"$(inherited)",
 					"-lsqlite3",

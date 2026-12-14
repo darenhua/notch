@@ -393,6 +393,7 @@ struct Conflict: Codable, Equatable, Identifiable {
 
 struct Workspace: Codable, Equatable {
     var version = 1
+    var portfolio: Portfolio?
     var revision = 0
     var days: [String: DayPlan] = [:]
     var weeks: [String: WeekInfo] = [:]
@@ -419,7 +420,7 @@ struct Workspace: Codable, Equatable {
     var projectSync: Date?
     var acknowledged = false
     enum CodingKeys: String, CodingKey {
-        case version, revision, days, weeks, blocks, issues, busy, drafts, draftDays, draftIssues
+        case version, portfolio, revision, days, weeks, blocks, issues, busy, drafts, draftDays, draftIssues
         case weeklyDays, dailyIssues, morningDone, accounts, editions, conflicts, headingConflicts
         case movedHeadings, preferences, journal, pendingPlans, syncToken, calendarSync, acknowledged
         case projectSync = "linearSync"

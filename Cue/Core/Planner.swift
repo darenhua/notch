@@ -1,6 +1,7 @@
 import SwiftUI
 
 enum Page: String, CaseIterable {
+    case projects = "Projects"
     case day = "Day"
     case week = "Week"
     case reflect = "Reflect"
@@ -9,6 +10,7 @@ enum Page: String, CaseIterable {
     case settings = "Settings"
     var icon: String {
         switch self {
+        case .projects: "triangle"
         case .day: "rectangle.grid.1x2"
         case .week: "calendar"
         case .reflect: "sparkles"
@@ -20,6 +22,7 @@ enum Page: String, CaseIterable {
 }
 enum Sheet: Identifiable {
     case changed(WriteItem, WriteItem)
+    case project(CueProject, ProjectPart?)
     case block(Block)
     case review(Review)
     case issue(Issue)
@@ -29,6 +32,7 @@ enum Sheet: Identifiable {
     var id: String {
         switch self {
         case .changed(let item, _): "changed-" + item.id
+        case .project(let p, let part): "project-" + p.id + (part?.id ?? "")
         case .block(let b): "block-" + b.id
         case .review(let r): r.id
         case .issue(let i): "issue-" + i.id
@@ -59,6 +63,7 @@ struct DraftSnapshot {
     @Published var data: Workspace {
         didSet { onSave?(data) }
     }
+    @Published var sampleProject = false
     @Published var page = Page.day
     var profile = WorkspaceProfile.main
     var profiles = [WorkspaceProfile.main]

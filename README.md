@@ -14,6 +14,14 @@ The edge starts blue, goes yellow around halfway, orange at 80% and pulsing red 
 
 Morning planning runs from 9 to 10 on Monday through Saturday by default. The unfinished morning reminder stays first until confirmation. Other late blocks yield to the next block. **Settings → Planning** controls recurring days and suggested hours. Closing the window leaves Cue in the menu bar. Quitting stops reminders.
 
+## Projects preview
+
+Choose **Projects → Explore example** for the read-only Gleam walkthrough. Select a corner or a side. From Experience and Realization, **Product** opens the same finding. The list button offers the same choices as the triangle.
+
+In **My projects**, enter a release objective and add findings to any of the six questions. **New project** offers weekly or every-other-week releases. The five active slots include Gleam. Archive keeps your notes and frees a slot. The dates on this map are planning cues. The calendar, provider destination and weekly planner remain shared as in Cue 1.1.
+
+The [core contract](Specs/Projects/01-functional-core.md) and [Mac experience](Specs/Projects/02-projects-experience.md) describe the larger agent prototype. The [synthetic example](Tests/Fixtures/gleam-resume.json) is separate from your data.
+
 ## Plan a week
 
 Enter the Saturday outcome and any source material in **Week**. **Plan week** proposes Wednesday through Saturday milestones. Edit owners, checks and dependencies before approving. Selecting a ticket in **Day** records a personal choice separately from its milestone. Try **Suggest times** for a calendar preview. You can confirm fewer than three hours.

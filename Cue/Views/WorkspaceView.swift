@@ -61,6 +61,7 @@ struct WorkspaceView: View {
     }
     @ViewBuilder private var content: some View {
         switch model.page {
+        case .projects: ProjectsView()
         case .day: DayView()
         case .week: WeekView()
         case .reflect: ReflectView()
@@ -75,11 +76,16 @@ struct WorkspaceView: View {
                 CueMark().frame(width: 28, height: 28)
                 Text("Cue").font(.system(size: 22, weight: .semibold)).tracking(-0.7)
             }.padding(.leading, 8).padding(.top, 16).padding(.bottom, 24)
-            ForEach([Page.day, .week, .reflect, .history], id: \.self) { destination in
+            ForEach([Page.projects, .day, .week, .reflect, .history], id: \.self) { destination in
                 nav(destination)
             }
-            Tap("New block", "plus", .quiet) { model.add(.research) }.keyboardShortcut("n")
-                .padding(.top, 8)
+            if model.page == .projects {
+                ScrollView { ProjectPicker() }
+                    .frame(maxHeight: 310)
+            } else {
+                Tap("New block", "plus", .quiet) { model.add(.research) }.keyboardShortcut("n")
+                    .padding(.top, 8)
+            }
             Spacer()
             if model.localDemo { Tag("Preview data", .peach).padding(.leading, 10) }
             if model.data.preferences.paused {
@@ -88,7 +94,7 @@ struct WorkspaceView: View {
                 } label: {
                     Tag("Resume reminders", .peach, icon: "play.fill")
                 }.buttonStyle(.plain)
-            } else {
+            } else if model.page != .projects {
                 let m = Moment.resolve(model.data, at: model.now)
                 Button {
                     model.open(.show(m.block))
@@ -161,6 +167,16 @@ struct WorkspaceView: View {
             } else {
                 Text(model.page.rawValue).font(.system(size: 25, weight: .semibold)).tracking(-0.65)
                 Spacer()
+                if model.page == .projects {
+                    Tap(
+                        model.sampleProject ? "My projects" : "Explore example",
+                        model.sampleProject ? "arrow.left" : "play.circle", .quiet
+                    ) { model.sampleProject.toggle() }
+                    if !model.sampleProject {
+                        Tap("New project", "plus", .soft) { model.newProject() }
+                            .disabled(model.portfolio.active.count >= Portfolio.limit).keyboardShortcut("n")
+                    }
+                }
                 if model.page == .reflect { Tap("New research", "plus") { model.add(.research) } }
                 if model.page == .sync {
                     Tap("Refresh", "arrow.clockwise") { model.onSync?() }.disabled(model.refreshing)

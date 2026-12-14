@@ -7,6 +7,7 @@ struct SheetView: View {
         VStack(alignment: .leading, spacing: 18) {
             switch sheet {
             case .changed(let item, let fresh): VersionReview(item: item, fresh: fresh)
+            case .project(let p, let part): ProjectEditor(project: p, part: part)
             case .block(let b): BlockEditor(initial: b)
             case .issue(let i): IssueEditor(issue: i)
             case .milestone(let d): MilestoneEditor(day: d)

@@ -31,7 +31,41 @@
             stats("Resolve cue", resolve)
             stats("Local slots and review", context)
         }
+        private static func projects() throws {
+            let date = "2026-12-14"
+            var list = Portfolio(today: date)
+            let sample = CueProject.example
+            try require(
+                list.active.count == 1 && list.selected?.name == "Gleam" && list.selected?.notes.isEmpty == true,
+                "no sample observations in the workspace")
+            let paths = [ProjectPart.experience, .realization].compactMap { $0.endpoints.first { $0 == .product } }
+            try require(
+                paths.count == 2 && Set(paths).count == 1 && !sample.note(.product).detail.isEmpty,
+                "shared Product")
+            let cue = CueProject(name: "Cue", cadenceDays: 14, firstDue: CueProject.saturday(date, cadence: 14))
+            try require(
+                cue.due(on: date) == "2026-12-26" && cue.due(on: "2026-12-21") == "2026-12-26"
+                    && cue.due(on: "2026-12-27") == "2027-01-09", "fortnight survives its middle Saturday")
+            try list.save(cue)
+            for n in 3...5 { try list.save(CueProject(name: "Project \(n)", firstDue: cue.firstDue)) }
+            let before = list
+            do {
+                try list.save(CueProject(name: "Overflow", firstDue: cue.firstDue))
+            } catch {}
+            try require(list == before && list.active.count == 5, "five active projects")
+            var archived = cue
+            archived.archived = true
+            try list.save(archived)
+            var w = Workspace()
+            w.portfolio = list
+            let saved = try JSON.decode(Workspace.self, JSON.encode(w))
+            try require(
+                saved.portfolio == list && list.active.count == 4 && w.blocks.isEmpty && w.journal.isEmpty,
+                "archive retains project and never writes a plan")
+            print("PASS Projects, one shared Product, two Mondays, five slots, archive and reload")
+        }
         static func run() async throws {
+            try projects()
             let folder = URL(fileURLWithPath: FileManager.default.currentDirectoryPath)
             let source = try String(contentsOf: folder.appendingPathComponent("spec-chat.md"), encoding: .utf8)
             let examples = source.components(separatedBy: "\u{60}\u{60}\u{60}json\n").dropFirst()

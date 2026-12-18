@@ -1,0 +1,54 @@
+{
+  "id": "sec-empty",
+  "type": "piece",
+  "name": "Empty",
+  "kind": "component",
+  "summary": "",
+  "claims": [],
+  "anchors": [
+    "Cue/Views/Components.swift:166-182"
+  ],
+  "intent": [],
+  "weight": 1,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-design-system-controls",
+  "oldids": [],
+  "flags": {
+    "view": "Empty"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407N64VJBFH2QC8NMNXG9N",
+  "number": "4.2.8",
+  "links": {
+    "out": [
+      {
+        "from": "sec-empty",
+        "to": "sec-note",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-empty",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-reflect",
+        "to": "sec-empty",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-history",
+        "to": "sec-empty",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-sync",
+        "to": "sec-empty",
+        "kind": "contains"
+      }
+    ]
+  }
+}

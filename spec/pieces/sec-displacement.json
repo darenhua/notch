@@ -1,0 +1,67 @@
+{
+  "id": "sec-displacement",
+  "type": "piece",
+  "name": "Displacement",
+  "kind": "screen",
+  "summary": "",
+  "claims": [
+    "clm_8067d4570e0f",
+    "clm_3365f521aadc"
+  ],
+  "anchors": [
+    "Cue/Views/Sheets.swift:424-446"
+  ],
+  "intent": [],
+  "weight": 2,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-screens-sheets",
+  "oldids": [],
+  "flags": {
+    "view": "Displacement"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407N0205XMV96V56CV276C",
+  "number": "3.3.7",
+  "links": {
+    "out": [
+      {
+        "from": "sec-displacement",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-displacement",
+        "to": "sec-note",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-displacement",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-displacement",
+        "to": "sec-sheet-title",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-displacement",
+        "to": "sec-tap",
+        "kind": "contains"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-plan-a-day",
+        "to": "sec-displacement",
+        "kind": "passes-through"
+      },
+      {
+        "from": "sec-sheets",
+        "to": "sec-displacement",
+        "kind": "navigates-to"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "sec-colours",
+  "type": "piece",
+  "name": "Colours",
+  "kind": "component",
+  "summary": "The palette: background, rails, ink, accents and state colours.",
+  "claims": [],
+  "anchors": [
+    "Cue/Views/Components.swift:3-15"
+  ],
+  "intent": [],
+  "weight": 1,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-design-system-foundations",
+  "oldids": [],
+  "flags": {},
+  "test": null,
+  "createdBy": "dec_01MA407N64VJBFH2QC8NMNXG9N",
+  "number": "4.1.1",
+  "links": {
+    "out": [],
+    "in": []
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "logic": {
+    "Domain model": {"files": ["Cue/Core/Domain.swift"], "summary": "Blocks, days, issues, writes and the stored data."},
+    "Planner": {"files": ["Cue/Core/Planner.swift"], "summary": "The planner's state and the actions screens call."},
+    "Planning and timeline": {"files": ["Cue/Core/Planning.swift", "Cue/Core/Timeline.swift"], "summary": "Drafting days and weeks, and which block is current."},
+    "Reconciliation and reflection": {"files": ["Cue/Core/Reconciliation.swift", "Cue/Core/Reflection.swift"], "summary": "Merging remote changes and closing research with a report."},
+    "Projects": {"files": ["Cue/Core/Projects.swift"], "summary": "Projects, their six questions and release slots."}
+  },
+  "services": {
+    "Calendars": {"files": ["Cue/Services/CalendarAPI.swift", "Cue/Services/SystemCalendar.swift"], "summary": "Google Calendar and Apple Calendar."},
+    "Issue trackers": {"files": ["Cue/Services/LinearAPI.swift", "Cue/Services/TodoistAPI.swift", "Cue/Services/Adapters.swift"], "summary": "Linear, Todoist and the adapters over them."},
+    "Accounts and access": {"files": ["Cue/Services/OAuth.swift", "Cue/Services/Access.swift", "Cue/Services/Connections.swift", "Cue/Services/Workspaces.swift"], "summary": "Sign-in, credentials, connections and workspaces."},
+    "Sync and storage": {"files": ["Cue/Services/SyncEngine.swift", "Cue/Services/Storage.swift"], "summary": "The write queue and the on-disk database."},
+    "Assistant": {"files": ["Cue/Services/Assistant.swift", "Cue/Services/AssistantHosts.swift"], "summary": "Claude Code and Codex as planning assistants."}
+  }
+}

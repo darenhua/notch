@@ -1,0 +1,29 @@
+{
+  "id": "sec-drop-zones",
+  "type": "piece",
+  "name": "Drop zones",
+  "kind": "component",
+  "summary": "Where a dragged card can land: any time, a day, an hour, the viewport.",
+  "claims": [
+    "clm_f766ca4bd761",
+    "clm_2d973119aaa3",
+    "clm_6bec66fab21d"
+  ],
+  "anchors": [
+    "Cue/Views/Components.swift:187-199"
+  ],
+  "intent": [],
+  "weight": 3,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-design-system-foundations",
+  "oldids": [],
+  "flags": {},
+  "test": null,
+  "createdBy": "dec_01MA407N64VJBFH2QC8NMNXG9N",
+  "number": "4.1.5",
+  "links": {
+    "out": [],
+    "in": []
+  }
+}

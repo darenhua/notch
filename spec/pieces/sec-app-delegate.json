@@ -1,0 +1,133 @@
+{
+  "id": "sec-app-delegate",
+  "type": "piece",
+  "name": "AppDelegate",
+  "kind": "logic",
+  "summary": "",
+  "claims": [
+    "clm_2683cb63d19b",
+    "clm_7aec953ef58d",
+    "clm_af42e467414a",
+    "clm_91128a712545",
+    "clm_f58499c98beb",
+    "clm_d5c2dd3c63aa",
+    "clm_84d6c8bc7124",
+    "clm_b7c6e0324230",
+    "clm_7e17cb309d88",
+    "clm_5e3915161bda",
+    "clm_486b8a8794f7",
+    "clm_cc467f69c17a",
+    "clm_62ae118ec0d4",
+    "clm_3f568920b6bb",
+    "clm_3a169f0fce00",
+    "clm_e9e5d9d72ffe",
+    "clm_99b6a5f1502a",
+    "clm_b7aaaa63963f",
+    "clm_0369a00b68bd",
+    "clm_e3d4cec7308b",
+    "clm_11360dcf34f4",
+    "clm_d5b29f7b7078",
+    "clm_17241ce3add8",
+    "clm_748419f1511f",
+    "clm_38459b5d2fda",
+    "clm_f66f8517cd03",
+    "clm_f1d9a8b6422d",
+    "clm_db3358fcb50f",
+    "clm_3d5577fb4af8",
+    "clm_9b5842855776",
+    "clm_135c18925d8a",
+    "clm_2b186e3b3312",
+    "clm_847cdb18abb6",
+    "clm_a86aa665a1bc",
+    "clm_11f70b1aff1e",
+    "clm_9560cdf861a0"
+  ],
+  "anchors": [
+    "Cue/AppDelegate.swift:7-512"
+  ],
+  "intent": [
+    "doc:spec.md:143-143",
+    "doc:spec.md:226-226",
+    "doc:README.md:10-10",
+    "doc:Specs/Projects/02-projects-experience.md:283-283",
+    "doc:README.md:15-15",
+    "doc:README.md:7-7"
+  ],
+  "weight": 36,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-logic-app-shell",
+  "oldids": [],
+  "flags": {
+    "type": "AppDelegate"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407NJ00P0H9B52JTPMZTDD",
+  "number": "5.6.1",
+  "links": {
+    "out": [
+      {
+        "from": "sec-app-delegate",
+        "to": "sec-adapters",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-app-delegate",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-app-delegate",
+        "to": "sec-checks",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-app-delegate",
+        "to": "sec-dropdown",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-app-delegate",
+        "to": "sec-timeline-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-app-delegate",
+        "to": "sec-moment",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-app-delegate",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-app-delegate",
+        "to": "sec-access",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-app-delegate",
+        "to": "sec-sync-engine",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-app-delegate",
+        "to": "sec-workspace",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-app-delegate",
+        "to": "sec-workspaces",
+        "kind": "calls"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-entry",
+        "to": "sec-app-delegate",
+        "kind": "calls"
+      }
+    ]
+  }
+}

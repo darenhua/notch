@@ -1,0 +1,46 @@
+{
+  "id": "sec-connection-checks-types",
+  "type": "piece",
+  "name": "ConnectionChecks types",
+  "kind": "logic",
+  "summary": "Smaller types: TestCredentials.",
+  "claims": [],
+  "anchors": [
+    "Cue/ConnectionChecks.swift:6-11"
+  ],
+  "intent": [],
+  "weight": 1,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-logic-app-shell",
+  "oldids": [],
+  "flags": {
+    "types": [
+      "TestCredentials"
+    ]
+  },
+  "test": null,
+  "createdBy": "dec_01MA407NJ00P0H9B52JTPMZTDD",
+  "number": "5.6.4",
+  "links": {
+    "out": [
+      {
+        "from": "sec-connection-checks-types",
+        "to": "sec-access",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-connection-checks-types",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-checks",
+        "to": "sec-connection-checks-types",
+        "kind": "calls"
+      }
+    ]
+  }
+}

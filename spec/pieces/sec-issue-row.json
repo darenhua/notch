@@ -1,0 +1,56 @@
+{
+  "id": "sec-issue-row",
+  "type": "piece",
+  "name": "IssueRow",
+  "kind": "component",
+  "summary": "",
+  "claims": [
+    "clm_76faa1a6ffa7"
+  ],
+  "anchors": [
+    "Cue/Views/WeekView.swift:159-187"
+  ],
+  "intent": [],
+  "weight": 1,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-design-system-screen-parts-week-parts",
+  "oldids": [],
+  "flags": {
+    "view": "IssueRow"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407N64VJBFH2QC8NMNXG9N",
+  "number": "4.3.6.2",
+  "links": {
+    "out": [
+      {
+        "from": "sec-issue-row",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-issue-row",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-issue-row",
+        "to": "sec-tag",
+        "kind": "contains"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-week",
+        "to": "sec-issue-row",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-week-row",
+        "to": "sec-issue-row",
+        "kind": "contains"
+      }
+    ]
+  }
+}

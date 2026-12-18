@@ -1,0 +1,83 @@
+{
+  "id": "sec-reconciliation-types",
+  "type": "piece",
+  "name": "Reconciliation types",
+  "kind": "logic",
+  "summary": "Smaller types: CalendarEntry, CalendarPage, Dictionary.",
+  "claims": [
+    "clm_afbfd31a664d",
+    "clm_baf4de036bbe"
+  ],
+  "anchors": [
+    "Cue/Core/Reconciliation.swift:3-5",
+    "Cue/Core/Reconciliation.swift:7-46",
+    "Cue/Core/Reconciliation.swift:47-51"
+  ],
+  "intent": [],
+  "weight": 2,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-logic-reconciliation-and-reflection",
+  "oldids": [],
+  "flags": {
+    "types": [
+      "CalendarEntry",
+      "CalendarPage",
+      "Dictionary"
+    ]
+  },
+  "test": null,
+  "createdBy": "dec_01MA407NJ00P0H9B52JTPMZTDD",
+  "number": "5.4.2",
+  "links": {
+    "out": [
+      {
+        "from": "sec-reconciliation-types",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-reconciliation-types",
+        "to": "sec-adapters",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-reconciliation-types",
+        "to": "sec-access",
+        "kind": "calls"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-checks",
+        "to": "sec-reconciliation-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-workspace",
+        "to": "sec-reconciliation-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-adapters",
+        "to": "sec-reconciliation-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-calendar-api",
+        "to": "sec-reconciliation-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-planner",
+        "to": "sec-reconciliation-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-system-calendar",
+        "to": "sec-reconciliation-types",
+        "kind": "calls"
+      }
+    ]
+  }
+}

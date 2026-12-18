@@ -1,0 +1,22 @@
+{
+  "id": "sec-design-system",
+  "type": "tray",
+  "name": "Design system",
+  "kind": "component",
+  "summary": "Reusable elements and the foundations every screen draws on.",
+  "children": [
+    "sec-design-system-foundations",
+    "sec-design-system-controls",
+    "sec-design-system-screen-parts"
+  ],
+  "parentId": "root",
+  "state": "drafted",
+  "oldids": [],
+  "flags": {},
+  "createdBy": "dec_01MA407MN76AWT2BMSR9Q5EY2Z",
+  "number": "4",
+  "links": {
+    "out": [],
+    "in": []
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "sec-screens-main-window",
+  "type": "tray",
+  "name": "Main window",
+  "kind": "subtray",
+  "summary": "The planner window and the section it shows.",
+  "children": [
+    "sec-planner-window",
+    "sec-projects",
+    "sec-day",
+    "sec-week",
+    "sec-reflect",
+    "sec-history",
+    "sec-sync"
+  ],
+  "parentId": "sec-screens",
+  "state": "drafted",
+  "oldids": [],
+  "flags": {},
+  "createdBy": "dec_01MA407N0205XMV96V56CV276C",
+  "number": "3.1",
+  "links": {
+    "out": [],
+    "in": []
+  }
+}

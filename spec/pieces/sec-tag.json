@@ -1,0 +1,104 @@
+{
+  "id": "sec-tag",
+  "type": "piece",
+  "name": "Tag",
+  "kind": "component",
+  "summary": "",
+  "claims": [],
+  "anchors": [
+    "Cue/Views/Components.swift:101-119"
+  ],
+  "intent": [],
+  "weight": 1,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-design-system-controls",
+  "oldids": [],
+  "flags": {
+    "view": "Tag"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407N64VJBFH2QC8NMNXG9N",
+  "number": "4.2.4",
+  "links": {
+    "out": [
+      {
+        "from": "sec-tag",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-planner-window",
+        "to": "sec-tag",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-day",
+        "to": "sec-tag",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-week",
+        "to": "sec-tag",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-reflect",
+        "to": "sec-tag",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-history",
+        "to": "sec-tag",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-sync",
+        "to": "sec-tag",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-settings-frame",
+        "to": "sec-tag",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-settings-connections",
+        "to": "sec-tag",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-block-editor",
+        "to": "sec-tag",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-block-card",
+        "to": "sec-tag",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-timeline",
+        "to": "sec-tag",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-project-detail",
+        "to": "sec-tag",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-week-row",
+        "to": "sec-tag",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-issue-row",
+        "to": "sec-tag",
+        "kind": "contains"
+      }
+    ]
+  }
+}

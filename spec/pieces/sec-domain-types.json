@@ -1,0 +1,416 @@
+{
+  "id": "sec-domain-types",
+  "type": "piece",
+  "name": "Domain types",
+  "kind": "logic",
+  "summary": "Smaller types: Block, Busy, CalendarChange, Confirmation, Conflict, CueError, Day, DayDraft, DayPlan, Edition, Integration, Issue, JSON, Milestone, Pair, Placement, PlacementKind, PlanningTarget, Preferences, Reflec.",
+  "claims": [
+    "clm_4eddae853508",
+    "clm_6e044901ae6f",
+    "clm_de2f07aaa6a8",
+    "clm_8d86102fbfe2",
+    "clm_b25fefacbc80",
+    "clm_a1bc13a129d5",
+    "clm_e1e9e7103a02",
+    "clm_438a5a6c1856",
+    "clm_599d78006a6d",
+    "clm_10a86cf95109",
+    "clm_c8949b639c05",
+    "clm_aa1d6e4399e9",
+    "clm_df511947589b",
+    "clm_8cec4b7fddb9",
+    "clm_8988243d5305",
+    "clm_687581f2110c",
+    "clm_f6c1bc32547f",
+    "clm_5bed15acae85",
+    "clm_3f9bb6c41b1c",
+    "clm_98635be1e683",
+    "clm_96d4a55ec997",
+    "clm_b1e45606c729",
+    "clm_5082d11a261b",
+    "clm_10c2f852d009",
+    "clm_d93c2fd83431"
+  ],
+  "anchors": [
+    "Cue/Core/Domain.swift:3-7",
+    "Cue/Core/Domain.swift:9-18",
+    "Cue/Core/Domain.swift:20-67",
+    "Cue/Core/Domain.swift:69-87",
+    "Cue/Core/Domain.swift:89-89",
+    "Cue/Core/Domain.swift:90-93",
+    "Cue/Core/Domain.swift:94-94",
+    "Cue/Core/Domain.swift:96-129",
+    "Cue/Core/Domain.swift:131-181",
+    "Cue/Core/Domain.swift:183-195",
+    "Cue/Core/Domain.swift:196-207",
+    "Cue/Core/Domain.swift:208-222",
+    "Cue/Core/Domain.swift:245-249",
+    "Cue/Core/Domain.swift:250-254",
+    "Cue/Core/Domain.swift:255-265",
+    "Cue/Core/Domain.swift:266-271",
+    "Cue/Core/Domain.swift:272-283",
+    "Cue/Core/Domain.swift:285-290",
+    "Cue/Core/Domain.swift:291-296",
+    "Cue/Core/Domain.swift:297-311",
+    "Cue/Core/Domain.swift:313-318",
+    "Cue/Core/Domain.swift:320-337",
+    "Cue/Core/Domain.swift:339-386",
+    "Cue/Core/Domain.swift:388-392",
+    "Cue/Core/Domain.swift:490-490",
+    "Cue/Core/Domain.swift:491-491",
+    "Cue/Core/Domain.swift:492-519",
+    "Cue/Core/Domain.swift:520-532"
+  ],
+  "intent": [],
+  "weight": 25,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-logic-domain-model",
+  "oldids": [],
+  "flags": {
+    "types": [
+      "Block",
+      "Busy",
+      "CalendarChange",
+      "Confirmation",
+      "Conflict",
+      "CueError",
+      "Day",
+      "DayDraft",
+      "DayPlan",
+      "Edition",
+      "Integration",
+      "Issue",
+      "JSON",
+      "Milestone",
+      "Pair",
+      "Placement",
+      "PlacementKind",
+      "PlanningTarget",
+      "Preferences",
+      "Reflection",
+      "ReportDestination",
+      "String",
+      "TargetKind",
+      "WeekInfo",
+      "WorkType",
+      "WriteItem",
+      "WriteKind",
+      "WriteState"
+    ]
+  },
+  "test": null,
+  "createdBy": "dec_01MA407NJ00P0H9B52JTPMZTDD",
+  "number": "5.1.2",
+  "links": {
+    "out": [
+      {
+        "from": "sec-domain-types",
+        "to": "sec-assistant-hosts",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-domain-types",
+        "to": "sec-access",
+        "kind": "calls"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-planner-window",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-day",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-week",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-reflect",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-settings-frame",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-settings-connections",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-version-review",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-project-editor",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-block-editor",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-issue-editor",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-milestone-editor",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-review",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-displacement",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-welcome",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-notch-panel",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-tap",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-caption",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-tag",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-note",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-form-row",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-empty",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-assistant-settings",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-host-row",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-sign-in-progress",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-calendar-choices",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-block-card",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-timeline",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-project-detail",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-markdown-diff",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-report-status",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-week-row",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-issue-row",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-project-triangle",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-sheet-title",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-app-delegate",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-checks",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-connection-checks-types",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-workspace",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-planner-types",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-planner",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-planning-types",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-projects-types",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-cue-project",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-reconciliation-types",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-moment",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-timeline-types",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-dropdown",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-access",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-adapters",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-calendar-api",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-system-calendar",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-linear-api",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-assistant",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-assistant-hosts",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-connections",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-oauth",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-sync-engine",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-todoist-api",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-workspaces",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      }
+    ]
+  }
+}

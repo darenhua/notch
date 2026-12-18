@@ -1,0 +1,144 @@
+{
+  "id": "sec-workspace",
+  "type": "piece",
+  "name": "Workspace",
+  "kind": "logic",
+  "summary": "",
+  "claims": [
+    "clm_c55679207656",
+    "clm_ae045d01975c",
+    "clm_edca8f7e53d3",
+    "clm_1abce968d734",
+    "clm_f20d37180158",
+    "clm_636aa07acb6d",
+    "clm_76581d2e64b1",
+    "clm_038e2236655f",
+    "clm_c66dbc7de53b",
+    "clm_b6c882b88b1c",
+    "clm_359cea19d9c4",
+    "clm_de26a8d71857"
+  ],
+  "anchors": [
+    "Cue/Core/Domain.swift:394-488",
+    "Cue/Core/Reconciliation.swift:53-102",
+    "Cue/Core/Reflection.swift:20-42"
+  ],
+  "intent": [],
+  "weight": 12,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-logic-domain-model",
+  "oldids": [],
+  "flags": {
+    "type": "Workspace"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407NJ00P0H9B52JTPMZTDD",
+  "number": "5.1.1",
+  "links": {
+    "out": [
+      {
+        "from": "sec-workspace",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-workspace",
+        "to": "sec-projects-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-workspace",
+        "to": "sec-planning-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-workspace",
+        "to": "sec-adapters",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-workspace",
+        "to": "sec-reconciliation-types",
+        "kind": "calls"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-issue-editor",
+        "to": "sec-workspace",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-notch-panel",
+        "to": "sec-workspace",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-app-delegate",
+        "to": "sec-workspace",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-checks",
+        "to": "sec-workspace",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-planner-types",
+        "to": "sec-workspace",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-planner",
+        "to": "sec-workspace",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-moment",
+        "to": "sec-workspace",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-timeline-types",
+        "to": "sec-workspace",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-dropdown",
+        "to": "sec-workspace",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-adapters",
+        "to": "sec-workspace",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-calendar-api",
+        "to": "sec-workspace",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-linear-api",
+        "to": "sec-workspace",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-sync-engine",
+        "to": "sec-workspace",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-system-calendar",
+        "to": "sec-workspace",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-todoist-api",
+        "to": "sec-workspace",
+        "kind": "calls"
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "sec-connect-a-workspace",
+  "type": "piece",
+  "name": "Connect a workspace",
+  "kind": "flow",
+  "summary": "Link a calendar and an issue tracker, or keep everything local.",
+  "claims": [],
+  "anchors": [],
+  "intent": [
+    "doc:README.md:31-41"
+  ],
+  "weight": 2,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-flows",
+  "oldids": [],
+  "flags": {
+    "steps": [
+      {
+        "screen": "sec-settings-connections",
+        "action": "connects Google or Apple Calendar and Linear or Todoist"
+      },
+      {
+        "screen": "sec-sync",
+        "action": "watches queued changes reach their destination"
+      }
+    ],
+    "stepsText": "1. **Settings › Connections**: connects Google or Apple Calendar and Linear or Todoist\n2. **Sync**: watches queued changes reach their destination"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407NBR6V2VT5WCYJPJT7QZ",
+  "number": "2.6",
+  "links": {
+    "out": [
+      {
+        "from": "sec-connect-a-workspace",
+        "to": "sec-settings-connections",
+        "kind": "passes-through"
+      },
+      {
+        "from": "sec-connect-a-workspace",
+        "to": "sec-sync",
+        "kind": "passes-through"
+      }
+    ],
+    "in": []
+  }
+}

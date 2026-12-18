@@ -1,0 +1,30 @@
+{
+  "id": "sec-logic-app-shell",
+  "type": "tray",
+  "name": "App shell",
+  "kind": "subtray",
+  "summary": "Process entry, windows, panels, menu bar and self-checks.",
+  "children": [
+    "sec-app-delegate",
+    "sec-checks",
+    "sec-connection-checks-checks",
+    "sec-connection-checks-types",
+    "sec-dropdown",
+    "sec-dropdown-types",
+    "sec-entry",
+    "sec-panel",
+    "sec-preview-app-delegate",
+    "sec-provider-checks-checks",
+    "sec-build-scripts"
+  ],
+  "parentId": "sec-logic",
+  "state": "drafted",
+  "oldids": [],
+  "flags": {},
+  "createdBy": "dec_01MA407NJ00P0H9B52JTPMZTDD",
+  "number": "5.6",
+  "links": {
+    "out": [],
+    "in": []
+  }
+}

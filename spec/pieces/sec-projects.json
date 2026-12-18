@@ -1,0 +1,73 @@
+{
+  "id": "sec-projects",
+  "type": "piece",
+  "name": "Projects",
+  "kind": "screen",
+  "summary": "",
+  "claims": [
+    "clm_3c10657e5a94"
+  ],
+  "anchors": [
+    "Cue/Views/ProjectsView.swift:57-73"
+  ],
+  "intent": [
+    "doc:README.md:19-21",
+    "doc:Specs/Projects/01-functional-core.md:526-526",
+    "doc:Specs/Projects/02-projects-experience.md:173-177",
+    "doc:Specs/Projects/02-projects-experience.md:786-786",
+    "doc:Specs/Projects/02-projects-experience.md:807-807",
+    "doc:Specs/Projects/02-projects-experience.md:810-810"
+  ],
+  "weight": 1,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-screens-main-window",
+  "oldids": [],
+  "flags": {
+    "view": "ProjectsView"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407N0205XMV96V56CV276C",
+  "number": "3.1.2",
+  "links": {
+    "out": [
+      {
+        "from": "sec-projects",
+        "to": "sec-cue-project",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-projects",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-projects",
+        "to": "sec-project-detail",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-projects",
+        "to": "sec-tap",
+        "kind": "contains"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-explore-a-project",
+        "to": "sec-projects",
+        "kind": "passes-through"
+      },
+      {
+        "from": "sec-planner-window",
+        "to": "sec-projects",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-sections",
+        "to": "sec-projects",
+        "kind": "navigates-to"
+      }
+    ]
+  }
+}

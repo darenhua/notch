@@ -1,0 +1,48 @@
+{
+  "id": "sec-cue-mark",
+  "type": "piece",
+  "name": "CueMark",
+  "kind": "component",
+  "summary": "",
+  "claims": [],
+  "anchors": [
+    "Cue/Views/Components.swift:26-42"
+  ],
+  "intent": [],
+  "weight": 1,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-design-system-controls",
+  "oldids": [],
+  "flags": {
+    "view": "CueMark"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407N64VJBFH2QC8NMNXG9N",
+  "number": "4.2.1",
+  "links": {
+    "out": [],
+    "in": [
+      {
+        "from": "sec-planner-window",
+        "to": "sec-cue-mark",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-settings-frame",
+        "to": "sec-cue-mark",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-welcome",
+        "to": "sec-cue-mark",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-project-triangle",
+        "to": "sec-cue-mark",
+        "kind": "contains"
+      }
+    ]
+  }
+}

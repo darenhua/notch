@@ -1,0 +1,36 @@
+{
+  "id": "sec-notch-button-background",
+  "type": "piece",
+  "name": "NotchButtonBackground",
+  "kind": "component",
+  "summary": "",
+  "claims": [
+    "clm_36ac9dafdf07",
+    "clm_d94330d141ed"
+  ],
+  "anchors": [
+    "Cue/Views/Notch.swift:243-332"
+  ],
+  "intent": [],
+  "weight": 2,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-design-system-screen-parts-other-parts",
+  "oldids": [],
+  "flags": {
+    "view": "NotchButtonBackground"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407N64VJBFH2QC8NMNXG9N",
+  "number": "4.3.7.1",
+  "links": {
+    "out": [
+      {
+        "from": "sec-notch-button-background",
+        "to": "sec-assistant",
+        "kind": "calls"
+      }
+    ],
+    "in": []
+  }
+}

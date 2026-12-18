@@ -1,0 +1,21 @@
+{
+  "id": "sec-logic-projects",
+  "type": "tray",
+  "name": "Projects",
+  "kind": "subtray",
+  "summary": "Projects, their six questions and release slots.",
+  "children": [
+    "sec-cue-project",
+    "sec-projects-types"
+  ],
+  "parentId": "sec-logic",
+  "state": "drafted",
+  "oldids": [],
+  "flags": {},
+  "createdBy": "dec_01MA407NJ00P0H9B52JTPMZTDD",
+  "number": "5.5",
+  "links": {
+    "out": [],
+    "in": []
+  }
+}

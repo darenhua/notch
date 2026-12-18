@@ -1,0 +1,57 @@
+{
+  "id": "sec-first-run",
+  "type": "piece",
+  "name": "First run",
+  "kind": "flow",
+  "summary": "A new user meets Cue, chooses startup behaviour and lands on an empty day.",
+  "claims": [],
+  "anchors": [],
+  "intent": [
+    "doc:README.md:7-7"
+  ],
+  "weight": 3,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-flows",
+  "oldids": [],
+  "flags": {
+    "steps": [
+      {
+        "screen": "sec-welcome",
+        "action": "reads what Cue does and picks Open Cue when I log in"
+      },
+      {
+        "screen": "sec-settings-reminders",
+        "action": "optionally adjusts display, brightness and notifications"
+      },
+      {
+        "screen": "sec-day",
+        "action": "starts with an empty day or a weekly goal"
+      }
+    ],
+    "stepsText": "1. **Welcome**: reads what Cue does and picks Open Cue when I log in\n2. **Settings › Reminders**: optionally adjusts display, brightness and notifications\n3. **Day**: starts with an empty day or a weekly goal"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407NBR6V2VT5WCYJPJT7QZ",
+  "number": "2.1",
+  "links": {
+    "out": [
+      {
+        "from": "sec-first-run",
+        "to": "sec-welcome",
+        "kind": "passes-through"
+      },
+      {
+        "from": "sec-first-run",
+        "to": "sec-settings-reminders",
+        "kind": "passes-through"
+      },
+      {
+        "from": "sec-first-run",
+        "to": "sec-day",
+        "kind": "passes-through"
+      }
+    ],
+    "in": []
+  }
+}

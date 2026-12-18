@@ -1,0 +1,93 @@
+{
+  "id": "sec-calendar-api",
+  "type": "piece",
+  "name": "Calendar API",
+  "kind": "service",
+  "summary": "Types: CalendarAPI, CalendarEntry.",
+  "claims": [
+    "clm_3be4006ad889",
+    "clm_9f7a89f4fdc6",
+    "clm_41a0401c55f4",
+    "clm_a0e8fae81350",
+    "clm_4488a10e5540",
+    "clm_a55e232f131c",
+    "clm_11812a34b7a0",
+    "clm_e1e35113b8d6",
+    "clm_02062d4bfaca",
+    "clm_d96f25e0793f",
+    "clm_6c9acfc4ec8d",
+    "clm_720eafff82b8",
+    "clm_5ea942533339",
+    "clm_daeb768a3189",
+    "clm_ecce57d83808",
+    "clm_200babc5ea01",
+    "clm_ab1cb278b6ec"
+  ],
+  "anchors": [
+    "Cue/Services/CalendarAPI.swift:1-245"
+  ],
+  "intent": [
+    "doc:spec-chat.md:112-112",
+    "doc:spec-chat.md:117-117",
+    "doc:spec.md:111-121",
+    "doc:README.md:37-40",
+    "doc:Specs/Projects/02-projects-experience.md:281-281"
+  ],
+  "weight": 17,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-services-calendars",
+  "oldids": [],
+  "flags": {
+    "file": "Cue/Services/CalendarAPI.swift"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407NRES97RCKFS57ZSGG8P",
+  "number": "6.1.1",
+  "links": {
+    "out": [
+      {
+        "from": "sec-calendar-api",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-calendar-api",
+        "to": "sec-adapters",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-calendar-api",
+        "to": "sec-reconciliation-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-calendar-api",
+        "to": "sec-access",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-calendar-api",
+        "to": "sec-workspace",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-calendar-api",
+        "to": "sec-assistant",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-calendar-api",
+        "to": "sec-workspaces",
+        "kind": "calls"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-adapters",
+        "to": "sec-calendar-api",
+        "kind": "calls"
+      }
+    ]
+  }
+}

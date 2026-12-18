@@ -1,0 +1,22 @@
+{
+  "id": "sec-logic-reconciliation-and-reflection",
+  "type": "tray",
+  "name": "Reconciliation and reflection",
+  "kind": "subtray",
+  "summary": "Merging remote changes and closing research with a report.",
+  "children": [
+    "sec-reconciliation-workspace",
+    "sec-reconciliation-types",
+    "sec-reflection-planner"
+  ],
+  "parentId": "sec-logic",
+  "state": "drafted",
+  "oldids": [],
+  "flags": {},
+  "createdBy": "dec_01MA407NJ00P0H9B52JTPMZTDD",
+  "number": "5.4",
+  "links": {
+    "out": [],
+    "in": []
+  }
+}

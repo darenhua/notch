@@ -1,0 +1,91 @@
+{
+  "id": "sec-sections",
+  "type": "piece",
+  "name": "Sections",
+  "kind": "navigation",
+  "summary": "Top-level sections of the main window: Projects, Day, Week, Reflect, History, Sync, Settings.",
+  "claims": [
+    "clm_1a3d7ed74f85",
+    "clm_2545d88bdf38",
+    "clm_ae64d4a4e4b8",
+    "clm_1e19d9c578f5",
+    "clm_f401444a8190",
+    "clm_72668801f125",
+    "clm_cba13f5bfea9",
+    "clm_d0aeaef6d1a6",
+    "clm_94c84e66e20a",
+    "clm_c591eff09a49",
+    "clm_b54a3a8ded19",
+    "clm_0ececb24ba67",
+    "clm_578b29d93c08",
+    "clm_94b273b78364",
+    "clm_30a466043ec8",
+    "clm_520284167d78"
+  ],
+  "anchors": [
+    "Cue/Core/Planner.swift:3-22",
+    "Cue/Views/WorkspaceView.swift:3-220"
+  ],
+  "intent": [
+    "doc:Specs/Projects/02-projects-experience.md:67-67"
+  ],
+  "weight": 16,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-navigation",
+  "oldids": [],
+  "flags": {
+    "cases": [
+      "projects",
+      "day",
+      "week",
+      "reflect",
+      "history",
+      "sync",
+      "settings"
+    ]
+  },
+  "test": null,
+  "createdBy": "dec_01MA407MTNJTR2BH5TT7ESHYQD",
+  "number": "1.1",
+  "links": {
+    "out": [
+      {
+        "from": "sec-sections",
+        "to": "sec-projects",
+        "kind": "navigates-to"
+      },
+      {
+        "from": "sec-sections",
+        "to": "sec-day",
+        "kind": "navigates-to"
+      },
+      {
+        "from": "sec-sections",
+        "to": "sec-week",
+        "kind": "navigates-to"
+      },
+      {
+        "from": "sec-sections",
+        "to": "sec-reflect",
+        "kind": "navigates-to"
+      },
+      {
+        "from": "sec-sections",
+        "to": "sec-history",
+        "kind": "navigates-to"
+      },
+      {
+        "from": "sec-sections",
+        "to": "sec-settings-frame",
+        "kind": "navigates-to"
+      },
+      {
+        "from": "sec-sections",
+        "to": "sec-sync",
+        "kind": "navigates-to"
+      }
+    ],
+    "in": []
+  }
+}

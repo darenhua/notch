@@ -1,0 +1,66 @@
+{
+  "id": "sec-plan-a-week",
+  "type": "piece",
+  "name": "Plan a week",
+  "kind": "flow",
+  "summary": "Turn a Saturday outcome into Wednesday-to-Saturday milestones in the issue tracker.",
+  "claims": [],
+  "anchors": [],
+  "intent": [
+    "doc:README.md:25-29"
+  ],
+  "weight": 4,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-flows",
+  "oldids": [],
+  "flags": {
+    "steps": [
+      {
+        "screen": "sec-week",
+        "action": "enters the Saturday outcome and source material, chooses Plan week"
+      },
+      {
+        "screen": "sec-milestone-editor",
+        "action": "edits owners, checks and dependencies of each milestone"
+      },
+      {
+        "screen": "sec-issue-editor",
+        "action": "adjusts a ticket"
+      },
+      {
+        "screen": "sec-review",
+        "action": "approves the week"
+      }
+    ],
+    "stepsText": "1. **Week**: enters the Saturday outcome and source material, chooses Plan week\n2. **Milestone editor**: edits owners, checks and dependencies of each milestone\n3. **Issue editor**: adjusts a ticket\n4. **Review**: approves the week"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407NBR6V2VT5WCYJPJT7QZ",
+  "number": "2.3",
+  "links": {
+    "out": [
+      {
+        "from": "sec-plan-a-week",
+        "to": "sec-week",
+        "kind": "passes-through"
+      },
+      {
+        "from": "sec-plan-a-week",
+        "to": "sec-milestone-editor",
+        "kind": "passes-through"
+      },
+      {
+        "from": "sec-plan-a-week",
+        "to": "sec-issue-editor",
+        "kind": "passes-through"
+      },
+      {
+        "from": "sec-plan-a-week",
+        "to": "sec-review",
+        "kind": "passes-through"
+      }
+    ],
+    "in": []
+  }
+}

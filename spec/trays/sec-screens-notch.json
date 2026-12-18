@@ -1,0 +1,21 @@
+{
+  "id": "sec-screens-notch",
+  "type": "tray",
+  "name": "Notch",
+  "kind": "subtray",
+  "summary": "What the user sees outside the planner window.",
+  "children": [
+    "sec-notch-panel",
+    "sec-edge-glow"
+  ],
+  "parentId": "sec-screens",
+  "state": "drafted",
+  "oldids": [],
+  "flags": {},
+  "createdBy": "dec_01MA407N0205XMV96V56CV276C",
+  "number": "3.4",
+  "links": {
+    "out": [],
+    "in": []
+  }
+}

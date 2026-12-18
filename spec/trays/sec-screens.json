@@ -1,0 +1,23 @@
+{
+  "id": "sec-screens",
+  "type": "tray",
+  "name": "Screens",
+  "kind": "screen",
+  "summary": "Each view a user sees: its regions, states and actions.",
+  "children": [
+    "sec-screens-main-window",
+    "sec-screens-settings",
+    "sec-screens-sheets",
+    "sec-screens-notch"
+  ],
+  "parentId": "root",
+  "state": "drafted",
+  "oldids": [],
+  "flags": {},
+  "createdBy": "dec_01MA407MN76AWT2BMSR9Q5EY2Z",
+  "number": "3",
+  "links": {
+    "out": [],
+    "in": []
+  }
+}

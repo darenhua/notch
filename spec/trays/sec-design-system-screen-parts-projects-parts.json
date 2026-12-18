@@ -1,0 +1,21 @@
+{
+  "id": "sec-design-system-screen-parts-projects-parts",
+  "type": "tray",
+  "name": "Projects parts",
+  "kind": "subtray",
+  "summary": "Components private to ProjectsView.swift.",
+  "children": [
+    "sec-project-picker",
+    "sec-project-detail"
+  ],
+  "parentId": "sec-design-system-screen-parts",
+  "state": "drafted",
+  "oldids": [],
+  "flags": {},
+  "createdBy": "dec_01MA407N64VJBFH2QC8NMNXG9N",
+  "number": "4.3.4",
+  "links": {
+    "out": [],
+    "in": []
+  }
+}

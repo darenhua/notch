@@ -1,0 +1,102 @@
+{
+  "id": "sec-week",
+  "type": "piece",
+  "name": "Week",
+  "kind": "screen",
+  "summary": "",
+  "claims": [
+    "clm_02b0c41336bc",
+    "clm_d8cc7fda068b",
+    "clm_4998a6cb1889",
+    "clm_a2e3bb02ceaa",
+    "clm_15ca18086934"
+  ],
+  "anchors": [
+    "Cue/Views/WeekView.swift:3-89"
+  ],
+  "intent": [
+    "doc:spec.md:15-17",
+    "doc:Specs/Projects/02-projects-experience.md:167-167",
+    "doc:spec.md:131-139",
+    "doc:spec-chat.md:119-119",
+    "doc:README.md:27-27",
+    "doc:Specs/Projects/02-projects-experience.md:279-279",
+    "doc:Specs/Projects/02-projects-experience.md:306-308",
+    "doc:spec-chat.md:15-15",
+    "doc:README.md:7-7",
+    "doc:Specs/Projects/02-projects-experience.md:293-306",
+    "doc:Specs/Projects/02-projects-experience.md:826-827"
+  ],
+  "weight": 5,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-screens-main-window",
+  "oldids": [],
+  "flags": {
+    "view": "WeekView"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407N0205XMV96V56CV276C",
+  "number": "3.1.4",
+  "links": {
+    "out": [
+      {
+        "from": "sec-week",
+        "to": "sec-caption",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-week",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-week",
+        "to": "sec-issue-row",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-week",
+        "to": "sec-note",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-week",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-week",
+        "to": "sec-tag",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-week",
+        "to": "sec-tap",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-week",
+        "to": "sec-week-row",
+        "kind": "contains"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-plan-a-week",
+        "to": "sec-week",
+        "kind": "passes-through"
+      },
+      {
+        "from": "sec-planner-window",
+        "to": "sec-week",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-sections",
+        "to": "sec-week",
+        "kind": "navigates-to"
+      }
+    ]
+  }
+}

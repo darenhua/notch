@@ -1,0 +1,75 @@
+{
+  "id": "sec-assistant-settings",
+  "type": "piece",
+  "name": "AssistantSettings",
+  "kind": "component",
+  "summary": "",
+  "claims": [
+    "clm_8a12054785a8",
+    "clm_bedc4b27ccbb"
+  ],
+  "anchors": [
+    "Cue/Views/AssistantSettings.swift:3-43"
+  ],
+  "intent": [
+    "doc:README.md:29-29",
+    "doc:README.md:46-46"
+  ],
+  "weight": 2,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-design-system-screen-parts-assistant-settings-parts",
+  "oldids": [],
+  "flags": {
+    "view": "AssistantSettings"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407N64VJBFH2QC8NMNXG9N",
+  "number": "4.3.1.1",
+  "links": {
+    "out": [
+      {
+        "from": "sec-assistant-settings",
+        "to": "sec-assistant-hosts",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-assistant-settings",
+        "to": "sec-host-row",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-assistant-settings",
+        "to": "sec-note",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-assistant-settings",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-assistant-settings",
+        "to": "sec-rule",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-assistant-settings",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-settings-frame",
+        "to": "sec-assistant-settings",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-settings-connections",
+        "to": "sec-assistant-settings",
+        "kind": "contains"
+      }
+    ]
+  }
+}

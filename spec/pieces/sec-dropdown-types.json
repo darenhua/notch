@@ -1,0 +1,40 @@
+{
+  "id": "sec-dropdown-types",
+  "type": "piece",
+  "name": "Dropdown types",
+  "kind": "logic",
+  "summary": "Smaller types: Surface, TouchHost.",
+  "claims": [
+    "clm_867963737b7c",
+    "clm_0fa6929d5724"
+  ],
+  "anchors": [
+    "Cue/Dropdown.swift:4-6",
+    "Cue/Dropdown.swift:7-12"
+  ],
+  "intent": [],
+  "weight": 2,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-logic-app-shell",
+  "oldids": [],
+  "flags": {
+    "types": [
+      "Surface",
+      "TouchHost"
+    ]
+  },
+  "test": null,
+  "createdBy": "dec_01MA407NJ00P0H9B52JTPMZTDD",
+  "number": "5.6.6",
+  "links": {
+    "out": [],
+    "in": [
+      {
+        "from": "sec-dropdown",
+        "to": "sec-dropdown-types",
+        "kind": "calls"
+      }
+    ]
+  }
+}

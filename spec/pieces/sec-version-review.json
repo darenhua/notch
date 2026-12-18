@@ -1,0 +1,81 @@
+{
+  "id": "sec-version-review",
+  "type": "piece",
+  "name": "Version review",
+  "kind": "screen",
+  "summary": "",
+  "claims": [
+    "clm_7ea693469e09",
+    "clm_f97a788b76ff",
+    "clm_1d070ef7b8d0"
+  ],
+  "anchors": [
+    "Cue/Views/Sheets.swift:447-489"
+  ],
+  "intent": [
+    "doc:Specs/Projects/02-projects-experience.md:312-314",
+    "doc:Specs/Projects/02-projects-experience.md:332-336"
+  ],
+  "weight": 3,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-screens-sheets",
+  "oldids": [],
+  "flags": {
+    "view": "VersionReview"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407N0205XMV96V56CV276C",
+  "number": "3.3.1",
+  "links": {
+    "out": [
+      {
+        "from": "sec-version-review",
+        "to": "sec-caption",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-version-review",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-version-review",
+        "to": "sec-note",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-version-review",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-version-review",
+        "to": "sec-rule",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-version-review",
+        "to": "sec-sheet-title",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-version-review",
+        "to": "sec-tap",
+        "kind": "contains"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-recover-a-changed-or-partial-save",
+        "to": "sec-version-review",
+        "kind": "passes-through"
+      },
+      {
+        "from": "sec-sheets",
+        "to": "sec-version-review",
+        "kind": "navigates-to"
+      }
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "sec-reflection-planner",
+  "type": "piece",
+  "name": "Reflection (Planner)",
+  "kind": "logic",
+  "summary": "",
+  "claims": [
+    "clm_d178d38cd491",
+    "clm_7269c1b4a910",
+    "clm_61134b63e37e",
+    "clm_75c95ab1daca",
+    "clm_24289f4fd438",
+    "clm_86f57f11c5c8",
+    "clm_26a376a58e66",
+    "clm_f425519fd614",
+    "clm_085214131405",
+    "clm_338db2582c0b",
+    "clm_3b0864eba380",
+    "clm_0076ee943559",
+    "clm_b82a5ff2b18a",
+    "clm_fbce559bce86",
+    "clm_c474c307dd1d",
+    "clm_04323789c9b0",
+    "clm_51127ef9a193",
+    "clm_a8043df136c6",
+    "clm_cea3d74366bb",
+    "clm_4d637f944a7c",
+    "clm_7cd7307af09b",
+    "clm_93184d4ecb38",
+    "clm_066631df8b19",
+    "clm_c79bc7e76e43",
+    "clm_ec8a25ad8892",
+    "clm_37f17ca09d85",
+    "clm_6488e08bb5f7",
+    "clm_0aeabbde4cb2"
+  ],
+  "anchors": [
+    "Cue/Core/Reflection.swift:44-257",
+    "Cue/Core/Projects.swift:160-174"
+  ],
+  "intent": [
+    "doc:spec.md:23-25",
+    "doc:Specs/Projects/02-projects-experience.md:740-740",
+    "doc:spec-chat.md:7-9",
+    "doc:spec.md:15-17",
+    "doc:spec-chat.md:23-23",
+    "doc:spec-chat.md:17-17",
+    "doc:spec.md:99-107",
+    "doc:spec.md:119-119",
+    "doc:README.md:15-15",
+    "doc:spec-chat.md:15-15",
+    "doc:README.md:27-27",
+    "doc:README.md:29-29"
+  ],
+  "weight": 28,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-logic-reconciliation-and-reflection",
+  "oldids": [],
+  "flags": {
+    "extends": "Planner"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407NJ00P0H9B52JTPMZTDD",
+  "number": "5.4.3",
+  "links": {
+    "out": [],
+    "in": []
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "sec-reconciliation-workspace",
+  "type": "piece",
+  "name": "Reconciliation (Workspace)",
+  "kind": "logic",
+  "summary": "",
+  "claims": [
+    "clm_dc37ea728d5b",
+    "clm_a824f3873fa2",
+    "clm_17f393edb9b6",
+    "clm_cba28768815f",
+    "clm_4bb57798e8cf",
+    "clm_561c393b84cc",
+    "clm_038e2236655f",
+    "clm_c66dbc7de53b",
+    "clm_b6c882b88b1c",
+    "clm_359cea19d9c4",
+    "clm_de26a8d71857"
+  ],
+  "anchors": [
+    "Cue/Core/Reconciliation.swift:104-184",
+    "Cue/Core/Reconciliation.swift:53-102",
+    "Cue/Core/Reflection.swift:20-42"
+  ],
+  "intent": [],
+  "weight": 11,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-logic-reconciliation-and-reflection",
+  "oldids": [],
+  "flags": {
+    "extends": "Workspace"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407NJ00P0H9B52JTPMZTDD",
+  "number": "5.4.1",
+  "links": {
+    "out": [],
+    "in": []
+  }
+}

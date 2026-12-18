@@ -1,0 +1,21 @@
+{
+  "id": "sec-logic-domain-model",
+  "type": "tray",
+  "name": "Domain model",
+  "kind": "subtray",
+  "summary": "Blocks, days, issues, writes and the stored data.",
+  "children": [
+    "sec-workspace",
+    "sec-domain-types"
+  ],
+  "parentId": "sec-logic",
+  "state": "drafted",
+  "oldids": [],
+  "flags": {},
+  "createdBy": "dec_01MA407NJ00P0H9B52JTPMZTDD",
+  "number": "5.1",
+  "links": {
+    "out": [],
+    "in": []
+  }
+}

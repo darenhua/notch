@@ -1,0 +1,48 @@
+{
+  "id": "sec-project-choices",
+  "type": "piece",
+  "name": "ProjectChoices",
+  "kind": "component",
+  "summary": "",
+  "claims": [
+    "clm_10b532d42221",
+    "clm_7d25deb969c6",
+    "clm_3c44eefe572a"
+  ],
+  "anchors": [
+    "Cue/Views/ConnectionSettings.swift:400-444"
+  ],
+  "intent": [],
+  "weight": 3,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-design-system-screen-parts-connection-settings-parts",
+  "oldids": [],
+  "flags": {
+    "view": "ProjectChoices"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407N64VJBFH2QC8NMNXG9N",
+  "number": "4.3.2.4",
+  "links": {
+    "out": [
+      {
+        "from": "sec-project-choices",
+        "to": "sec-note",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-project-choices",
+        "to": "sec-planner",
+        "kind": "calls"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-settings-connections",
+        "to": "sec-project-choices",
+        "kind": "contains"
+      }
+    ]
+  }
+}

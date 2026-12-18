@@ -1,0 +1,24 @@
+{
+  "id": "sec-screens-settings",
+  "type": "tray",
+  "name": "Settings",
+  "kind": "subtray",
+  "summary": "Settings and its tabs.",
+  "children": [
+    "sec-settings-frame",
+    "sec-settings-reminders",
+    "sec-settings-connections",
+    "sec-settings-planning",
+    "sec-settings-data-help"
+  ],
+  "parentId": "sec-screens",
+  "state": "drafted",
+  "oldids": [],
+  "flags": {},
+  "createdBy": "dec_01MA407N0205XMV96V56CV276C",
+  "number": "3.2",
+  "links": {
+    "out": [],
+    "in": []
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "id": "sec-cue-project",
+  "type": "piece",
+  "name": "CueProject",
+  "kind": "logic",
+  "summary": "",
+  "claims": [
+    "clm_480abd14b3e6",
+    "clm_efe607edc6d0",
+    "clm_09e7727578f3",
+    "clm_f5877903a59b"
+  ],
+  "anchors": [
+    "Cue/Core/Projects.swift:66-128"
+  ],
+  "intent": [],
+  "weight": 4,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-logic-projects",
+  "oldids": [],
+  "flags": {
+    "type": "CueProject"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407NJ00P0H9B52JTPMZTDD",
+  "number": "5.5.1",
+  "links": {
+    "out": [
+      {
+        "from": "sec-cue-project",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-cue-project",
+        "to": "sec-projects-types",
+        "kind": "calls"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-projects",
+        "to": "sec-cue-project",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-project-editor",
+        "to": "sec-cue-project",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-project-detail",
+        "to": "sec-cue-project",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-project-triangle",
+        "to": "sec-cue-project",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-checks",
+        "to": "sec-cue-project",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-planner-types",
+        "to": "sec-cue-project",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-projects-types",
+        "to": "sec-cue-project",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-planner",
+        "to": "sec-cue-project",
+        "kind": "calls"
+      }
+    ]
+  }
+}

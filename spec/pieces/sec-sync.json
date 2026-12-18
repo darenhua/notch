@@ -1,0 +1,80 @@
+{
+  "id": "sec-sync",
+  "type": "piece",
+  "name": "Sync",
+  "kind": "screen",
+  "summary": "",
+  "claims": [
+    "clm_adedda0e3f0b",
+    "clm_6efbda94de91",
+    "clm_1b235d802596",
+    "clm_6372fcc03765",
+    "clm_e7a73ee6ba0f"
+  ],
+  "anchors": [
+    "Cue/Views/Routing.swift:155-230"
+  ],
+  "intent": [],
+  "weight": 5,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-screens-main-window",
+  "oldids": [],
+  "flags": {
+    "view": "SyncView"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407N0205XMV96V56CV276C",
+  "number": "3.1.7",
+  "links": {
+    "out": [
+      {
+        "from": "sec-sync",
+        "to": "sec-empty",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-sync",
+        "to": "sec-note",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-sync",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-sync",
+        "to": "sec-tag",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-sync",
+        "to": "sec-tap",
+        "kind": "contains"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-connect-a-workspace",
+        "to": "sec-sync",
+        "kind": "passes-through"
+      },
+      {
+        "from": "sec-recover-a-changed-or-partial-save",
+        "to": "sec-sync",
+        "kind": "passes-through"
+      },
+      {
+        "from": "sec-planner-window",
+        "to": "sec-sync",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-sections",
+        "to": "sec-sync",
+        "kind": "navigates-to"
+      }
+    ]
+  }
+}

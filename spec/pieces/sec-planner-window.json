@@ -1,0 +1,141 @@
+{
+  "id": "sec-planner-window",
+  "type": "piece",
+  "name": "Planner window",
+  "kind": "screen",
+  "summary": "The planner window: sidebar of sections, header, the current section, and the footer on Day and Week.",
+  "claims": [
+    "clm_2545d88bdf38",
+    "clm_ae64d4a4e4b8",
+    "clm_1e19d9c578f5",
+    "clm_f401444a8190",
+    "clm_72668801f125",
+    "clm_cba13f5bfea9",
+    "clm_d0aeaef6d1a6",
+    "clm_94c84e66e20a",
+    "clm_c591eff09a49",
+    "clm_b54a3a8ded19",
+    "clm_0ececb24ba67",
+    "clm_578b29d93c08",
+    "clm_94b273b78364",
+    "clm_30a466043ec8",
+    "clm_520284167d78"
+  ],
+  "anchors": [
+    "Cue/Views/WorkspaceView.swift:3-220"
+  ],
+  "intent": [
+    "doc:Specs/Projects/02-projects-experience.md:67-67"
+  ],
+  "weight": 15,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-screens-main-window",
+  "oldids": [],
+  "flags": {
+    "view": "WorkspaceView"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407N0205XMV96V56CV276C",
+  "number": "3.1.1",
+  "links": {
+    "out": [
+      {
+        "from": "sec-planner-window",
+        "to": "sec-caption",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-planner-window",
+        "to": "sec-cue-mark",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-planner-window",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-planner-window",
+        "to": "sec-day",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-planner-window",
+        "to": "sec-history",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-planner-window",
+        "to": "sec-timeline-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-planner-window",
+        "to": "sec-moment",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-planner-window",
+        "to": "sec-planner-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-planner-window",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-planner-window",
+        "to": "sec-projects-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-planner-window",
+        "to": "sec-project-picker",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-planner-window",
+        "to": "sec-projects",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-planner-window",
+        "to": "sec-reflect",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-planner-window",
+        "to": "sec-rule",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-planner-window",
+        "to": "sec-settings-frame",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-planner-window",
+        "to": "sec-sync",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-planner-window",
+        "to": "sec-tag",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-planner-window",
+        "to": "sec-tap",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-planner-window",
+        "to": "sec-week",
+        "kind": "contains"
+      }
+    ],
+    "in": []
+  }
+}

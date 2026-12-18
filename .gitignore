@@ -17,3 +17,9 @@ xcuserdata/
 *.xcresult/
 
 client_secret*.json
+
+# Spec jigsaw scratch (batches, checkpoints)
+.jigsaw/batches/
+.jigsaw/intent/
+.jigsaw/checkpoints/
+__pycache__/

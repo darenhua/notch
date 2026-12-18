@@ -1,0 +1,90 @@
+{
+  "id": "sec-project-editor",
+  "type": "piece",
+  "name": "Project editor",
+  "kind": "screen",
+  "summary": "",
+  "claims": [
+    "clm_34116142bbce",
+    "clm_6207fc21dc3a",
+    "clm_672475a20be5",
+    "clm_0a21264c1586",
+    "clm_1bd0663b46da",
+    "clm_f8e0c00cd195"
+  ],
+  "anchors": [
+    "Cue/Views/ProjectsView.swift:233-313"
+  ],
+  "intent": [
+    "doc:Specs/Projects/01-functional-core.md:232-234",
+    "doc:Specs/Projects/02-projects-experience.md:346-350",
+    "doc:Specs/Projects/02-projects-experience.md:840-841"
+  ],
+  "weight": 6,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-screens-sheets",
+  "oldids": [],
+  "flags": {
+    "view": "ProjectEditor"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407N0205XMV96V56CV276C",
+  "number": "3.3.2",
+  "links": {
+    "out": [
+      {
+        "from": "sec-project-editor",
+        "to": "sec-cue-project",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-project-editor",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-project-editor",
+        "to": "sec-form-row",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-project-editor",
+        "to": "sec-note",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-project-editor",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-project-editor",
+        "to": "sec-projects-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-project-editor",
+        "to": "sec-sheet-title",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-project-editor",
+        "to": "sec-tap",
+        "kind": "contains"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-explore-a-project",
+        "to": "sec-project-editor",
+        "kind": "passes-through"
+      },
+      {
+        "from": "sec-sheets",
+        "to": "sec-project-editor",
+        "kind": "navigates-to"
+      }
+    ]
+  }
+}

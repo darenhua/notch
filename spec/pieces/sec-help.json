@@ -1,0 +1,51 @@
+{
+  "id": "sec-help",
+  "type": "piece",
+  "name": "Help",
+  "kind": "screen",
+  "summary": "",
+  "claims": [
+    "clm_855c7967df53"
+  ],
+  "anchors": [
+    "Cue/Views/Sheets.swift:114-134"
+  ],
+  "intent": [],
+  "weight": 1,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-screens-sheets",
+  "oldids": [],
+  "flags": {
+    "view": "HelpView"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407N0205XMV96V56CV276C",
+  "number": "3.3.9",
+  "links": {
+    "out": [
+      {
+        "from": "sec-help",
+        "to": "sec-note",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-help",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-help",
+        "to": "sec-sheet-title",
+        "kind": "contains"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-sheets",
+        "to": "sec-help",
+        "kind": "navigates-to"
+      }
+    ]
+  }
+}

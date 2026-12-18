@@ -1,0 +1,68 @@
+{
+  "id": "sec-project-triangle",
+  "type": "piece",
+  "name": "ProjectTriangle",
+  "kind": "component",
+  "summary": "",
+  "claims": [
+    "clm_37f3a21f4d72",
+    "clm_622437965b75",
+    "clm_2d643a6b804d",
+    "clm_c079c344fe87"
+  ],
+  "anchors": [
+    "Cue/Views/ProjectTriangle.swift:17-169"
+  ],
+  "intent": [
+    "doc:Specs/Projects/01-functional-core.md:128-146",
+    "doc:Specs/Projects/02-projects-experience.md:61-61",
+    "doc:Specs/Projects/02-projects-experience.md:108-119",
+    "doc:Specs/Projects/02-projects-experience.md:722-722",
+    "doc:Specs/Projects/02-projects-experience.md:726-726",
+    "doc:Specs/Projects/02-projects-experience.md:820-820",
+    "doc:Specs/Projects/02-projects-experience.md:836-836",
+    "doc:Specs/Projects/02-projects-experience.md:808-808"
+  ],
+  "weight": 4,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-design-system-screen-parts-other-parts",
+  "oldids": [],
+  "flags": {
+    "view": "ProjectTriangle"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407N64VJBFH2QC8NMNXG9N",
+  "number": "4.3.7.2",
+  "links": {
+    "out": [
+      {
+        "from": "sec-project-triangle",
+        "to": "sec-cue-mark",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-project-triangle",
+        "to": "sec-cue-project",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-project-triangle",
+        "to": "sec-projects-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-project-triangle",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-project-detail",
+        "to": "sec-project-triangle",
+        "kind": "contains"
+      }
+    ]
+  }
+}

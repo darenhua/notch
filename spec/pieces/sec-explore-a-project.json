@@ -1,0 +1,48 @@
+{
+  "id": "sec-explore-a-project",
+  "type": "piece",
+  "name": "Explore a project",
+  "kind": "flow",
+  "summary": "Walk a project's six questions and add findings.",
+  "claims": [],
+  "anchors": [],
+  "intent": [
+    "doc:README.md:17-21"
+  ],
+  "weight": 2,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-flows",
+  "oldids": [],
+  "flags": {
+    "steps": [
+      {
+        "screen": "sec-projects",
+        "action": "chooses Explore example or a project, selects a corner or side"
+      },
+      {
+        "screen": "sec-project-editor",
+        "action": "enters a release objective and adds findings"
+      }
+    ],
+    "stepsText": "1. **Projects**: chooses Explore example or a project, selects a corner or side\n2. **Project editor**: enters a release objective and adds findings"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407NBR6V2VT5WCYJPJT7QZ",
+  "number": "2.8",
+  "links": {
+    "out": [
+      {
+        "from": "sec-explore-a-project",
+        "to": "sec-projects",
+        "kind": "passes-through"
+      },
+      {
+        "from": "sec-explore-a-project",
+        "to": "sec-project-editor",
+        "kind": "passes-through"
+      }
+    ],
+    "in": []
+  }
+}

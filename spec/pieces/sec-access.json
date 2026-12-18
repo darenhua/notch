@@ -1,0 +1,150 @@
+{
+  "id": "sec-access",
+  "type": "piece",
+  "name": "Access",
+  "kind": "service",
+  "summary": "Types: APIError, CredentialStore, Data, Dictionary, Grant, NoRedirect, Object, RemoteClient, Vault.",
+  "claims": [
+    "clm_54eac9cc60f4",
+    "clm_a370bc531375",
+    "clm_515ceda0870e",
+    "clm_462251b65494",
+    "clm_cebd8f50f883",
+    "clm_e4537ff6c70a",
+    "clm_3e018a45a54d",
+    "clm_683af7b3f34d",
+    "clm_e49b871ab29f",
+    "clm_91602016c52b",
+    "clm_da179dcf2469",
+    "clm_5f1a2fb817b3",
+    "clm_eb61364ce031",
+    "clm_4aaac3fbc669",
+    "clm_18f29aec2fcd",
+    "clm_b432baead025",
+    "clm_f09744caed18",
+    "clm_214056242653",
+    "clm_00b77026cd17",
+    "clm_5c22c6bbdbca",
+    "clm_7554fac1d83e",
+    "clm_f9cb78c38587",
+    "clm_c4c960cb6808"
+  ],
+  "anchors": [
+    "Cue/Services/Access.swift:1-297"
+  ],
+  "intent": [
+    "doc:README.md:67-67"
+  ],
+  "weight": 23,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-services-accounts-and-access",
+  "oldids": [],
+  "flags": {
+    "file": "Cue/Services/Access.swift"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407NRES97RCKFS57ZSGG8P",
+  "number": "6.3.2",
+  "links": {
+    "out": [
+      {
+        "from": "sec-access",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-access",
+        "to": "sec-oauth",
+        "kind": "calls"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-settings-connections",
+        "to": "sec-access",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-app-delegate",
+        "to": "sec-access",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-connection-checks-types",
+        "to": "sec-access",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-checks",
+        "to": "sec-access",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-domain-types",
+        "to": "sec-access",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-reconciliation-types",
+        "to": "sec-access",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-adapters",
+        "to": "sec-access",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-calendar-api",
+        "to": "sec-access",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-system-calendar",
+        "to": "sec-access",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-assistant",
+        "to": "sec-access",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-planner",
+        "to": "sec-access",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-assistant-hosts",
+        "to": "sec-access",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-connections",
+        "to": "sec-access",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-linear-api",
+        "to": "sec-access",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-oauth",
+        "to": "sec-access",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-sync-engine",
+        "to": "sec-access",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-todoist-api",
+        "to": "sec-access",
+        "kind": "calls"
+      }
+    ]
+  }
+}

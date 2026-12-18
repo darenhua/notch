@@ -1,0 +1,62 @@
+{
+  "id": "sec-host-row",
+  "type": "piece",
+  "name": "HostRow",
+  "kind": "component",
+  "summary": "",
+  "claims": [
+    "clm_b94b20e05caf",
+    "clm_df87ee858195"
+  ],
+  "anchors": [
+    "Cue/Views/AssistantSettings.swift:45-114"
+  ],
+  "intent": [],
+  "weight": 2,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-design-system-screen-parts-assistant-settings-parts",
+  "oldids": [],
+  "flags": {
+    "view": "HostRow"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407N64VJBFH2QC8NMNXG9N",
+  "number": "4.3.1.2",
+  "links": {
+    "out": [
+      {
+        "from": "sec-host-row",
+        "to": "sec-assistant-hosts",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-host-row",
+        "to": "sec-note",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-host-row",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-host-row",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-host-row",
+        "to": "sec-tap",
+        "kind": "contains"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-assistant-settings",
+        "to": "sec-host-row",
+        "kind": "contains"
+      }
+    ]
+  }
+}

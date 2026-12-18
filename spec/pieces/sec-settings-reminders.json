@@ -1,0 +1,39 @@
+{
+  "id": "sec-settings-reminders",
+  "type": "piece",
+  "name": "Settings › Reminders",
+  "kind": "screen",
+  "summary": "The Reminders tab of Settings.",
+  "claims": [
+    "clm_c6a775ff4bb3",
+    "clm_fd652f48b513",
+    "clm_0a2e4cb55be5"
+  ],
+  "anchors": [
+    "Cue/Views/Routing.swift:33-85"
+  ],
+  "intent": [
+    "doc:README.md:3-3",
+    "doc:README.md:13-13",
+    "doc:README.md:15-15"
+  ],
+  "weight": 3,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-screens-settings",
+  "oldids": [],
+  "flags": {},
+  "test": null,
+  "createdBy": "dec_01MA407N0205XMV96V56CV276C",
+  "number": "3.2.2",
+  "links": {
+    "out": [],
+    "in": [
+      {
+        "from": "sec-first-run",
+        "to": "sec-settings-reminders",
+        "kind": "passes-through"
+      }
+    ]
+  }
+}

@@ -1,0 +1,5294 @@
+{
+ "v": 1,
+ "project": "Notch (Cue)",
+ "sha": "6a376c911531422a9d066ce3e4c7b567022ecb4e",
+ "seq": 9,
+ "lastDecision": {
+  "id": "dec_01MA407NZ4VKXJPHWEZ7629FH5",
+  "kind": "links",
+  "prompt": "Add links: 132 contains, 217 calls, 17 navigates-to, 6 claim sweeps?",
+  "at": "2026-12-18T07:18:03Z"
+ },
+ "counts": {
+  "drafted": 103,
+  "specified": 0,
+  "verified": 0,
+  "pieces": 103,
+  "trays": 31
+ },
+ "hasCharter": true,
+ "root": "root",
+ "order": [
+  "sec-navigation",
+  "sec-sections",
+  "sec-sheets",
+  "sec-settings-tabs",
+  "sec-notch-entry-points",
+  "sec-menu-bar-menu",
+  "sec-flows",
+  "sec-first-run",
+  "sec-plan-a-day",
+  "sec-plan-a-week",
+  "sec-follow-the-current-block",
+  "sec-finish-and-reflect",
+  "sec-connect-a-workspace",
+  "sec-recover-a-changed-or-partial-save",
+  "sec-explore-a-project",
+  "sec-screens",
+  "sec-screens-main-window",
+  "sec-planner-window",
+  "sec-projects",
+  "sec-day",
+  "sec-week",
+  "sec-reflect",
+  "sec-history",
+  "sec-sync",
+  "sec-screens-settings",
+  "sec-settings-frame",
+  "sec-settings-reminders",
+  "sec-settings-connections",
+  "sec-settings-planning",
+  "sec-settings-data-help",
+  "sec-screens-sheets",
+  "sec-version-review",
+  "sec-project-editor",
+  "sec-block-editor",
+  "sec-issue-editor",
+  "sec-milestone-editor",
+  "sec-review",
+  "sec-displacement",
+  "sec-welcome",
+  "sec-help",
+  "sec-screens-notch",
+  "sec-notch-panel",
+  "sec-edge-glow",
+  "sec-design-system",
+  "sec-design-system-foundations",
+  "sec-colours",
+  "sec-work-type-tints",
+  "sec-action-style",
+  "sec-surface",
+  "sec-drop-zones",
+  "sec-design-system-controls",
+  "sec-cue-mark",
+  "sec-tap",
+  "sec-caption",
+  "sec-tag",
+  "sec-note",
+  "sec-rule",
+  "sec-form-row",
+  "sec-empty",
+  "sec-design-system-screen-parts",
+  "sec-design-system-screen-parts-assistant-settings-parts",
+  "sec-assistant-settings",
+  "sec-host-row",
+  "sec-design-system-screen-parts-connection-settings-parts",
+  "sec-sign-in-progress",
+  "sec-workspace-picker",
+  "sec-calendar-choices",
+  "sec-project-choices",
+  "sec-design-system-screen-parts-day-parts",
+  "sec-block-card",
+  "sec-timeline",
+  "sec-design-system-screen-parts-projects-parts",
+  "sec-project-picker",
+  "sec-project-detail",
+  "sec-design-system-screen-parts-reflections-parts",
+  "sec-markdown-diff",
+  "sec-report-status",
+  "sec-design-system-screen-parts-week-parts",
+  "sec-week-row",
+  "sec-issue-row",
+  "sec-design-system-screen-parts-other-parts",
+  "sec-notch-button-background",
+  "sec-project-triangle",
+  "sec-sheet-title",
+  "sec-logic",
+  "sec-logic-domain-model",
+  "sec-workspace",
+  "sec-domain-types",
+  "sec-logic-planner",
+  "sec-planner",
+  "sec-planner-types",
+  "sec-logic-planning-and-timeline",
+  "sec-planning-workspace",
+  "sec-planning-types",
+  "sec-moment",
+  "sec-timeline-types",
+  "sec-logic-reconciliation-and-reflection",
+  "sec-reconciliation-workspace",
+  "sec-reconciliation-types",
+  "sec-reflection-planner",
+  "sec-logic-projects",
+  "sec-cue-project",
+  "sec-projects-types",
+  "sec-logic-app-shell",
+  "sec-app-delegate",
+  "sec-checks",
+  "sec-connection-checks-checks",
+  "sec-connection-checks-types",
+  "sec-dropdown",
+  "sec-dropdown-types",
+  "sec-entry",
+  "sec-panel",
+  "sec-preview-app-delegate",
+  "sec-provider-checks-checks",
+  "sec-build-scripts",
+  "sec-services",
+  "sec-services-calendars",
+  "sec-calendar-api",
+  "sec-system-calendar",
+  "sec-services-issue-trackers",
+  "sec-linear-api",
+  "sec-todoist-api",
+  "sec-adapters",
+  "sec-services-accounts-and-access",
+  "sec-oauth",
+  "sec-access",
+  "sec-connections",
+  "sec-workspaces",
+  "sec-services-sync-and-storage",
+  "sec-sync-engine",
+  "sec-storage",
+  "sec-services-assistant",
+  "sec-assistant",
+  "sec-assistant-hosts"
+ ],
+ "nodes": {
+  "root": {
+   "id": "root",
+   "type": "tray",
+   "name": "Notch (Cue)",
+   "kind": "root",
+   "number": "",
+   "parentId": null,
+   "children": [
+    "sec-navigation",
+    "sec-flows",
+    "sec-screens",
+    "sec-design-system",
+    "sec-logic",
+    "sec-services"
+   ],
+   "state": "drafted",
+   "weight": 743,
+   "summary": "",
+   "flags": {},
+   "hasText": false,
+   "oldids": []
+  },
+  "sec-navigation": {
+   "id": "sec-navigation",
+   "type": "tray",
+   "name": "Navigation",
+   "kind": "navigation",
+   "number": "1",
+   "parentId": "root",
+   "children": [
+    "sec-sections",
+    "sec-sheets",
+    "sec-settings-tabs",
+    "sec-notch-entry-points",
+    "sec-menu-bar-menu"
+   ],
+   "state": "drafted",
+   "weight": 20,
+   "summary": "The places a user can be and how they move between them.",
+   "flags": {},
+   "hasText": false,
+   "oldids": []
+  },
+  "sec-sections": {
+   "id": "sec-sections",
+   "type": "piece",
+   "name": "Sections",
+   "kind": "navigation",
+   "number": "1.1",
+   "parentId": "sec-navigation",
+   "children": [],
+   "state": "drafted",
+   "weight": 16,
+   "summary": "Top-level sections of the main window: Projects, Day, Week, Reflect, History, Sync, Settings.",
+   "flags": {
+    "cases": [
+     "projects",
+     "day",
+     "week",
+     "reflect",
+     "history",
+     "sync",
+     "settings"
+    ]
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 16,
+   "anchors": [
+    "Cue/Core/Planner.swift:3-22",
+    "Cue/Views/WorkspaceView.swift:3-220"
+   ]
+  },
+  "sec-sheets": {
+   "id": "sec-sheets",
+   "type": "piece",
+   "name": "Sheets",
+   "kind": "navigation",
+   "number": "1.2",
+   "parentId": "sec-navigation",
+   "children": [],
+   "state": "drafted",
+   "weight": 1,
+   "summary": "Modal sheets over the main window: changed, project, block, review, issue, milestone, overlap, welcome, help.",
+   "flags": {
+    "cases": [
+     "changed",
+     "project",
+     "block",
+     "review",
+     "issue",
+     "milestone",
+     "overlap",
+     "welcome",
+     "help"
+    ]
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 1,
+   "anchors": [
+    "Cue/Core/Planner.swift:23-45",
+    "Cue/Views/Sheets.swift:3-27"
+   ]
+  },
+  "sec-settings-tabs": {
+   "id": "sec-settings-tabs",
+   "type": "piece",
+   "name": "Settings tabs",
+   "kind": "navigation",
+   "number": "1.3",
+   "parentId": "sec-navigation",
+   "children": [],
+   "state": "drafted",
+   "weight": 1,
+   "summary": "Settings is divided into tabs: Reminders, Connections, Planning, Data & help.",
+   "flags": {
+    "cases": [
+     "Reminders",
+     "Connections",
+     "Planning",
+     "Data & help"
+    ]
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 1,
+   "anchors": [
+    "Cue/Views/Routing.swift:9-34"
+   ]
+  },
+  "sec-notch-entry-points": {
+   "id": "sec-notch-entry-points",
+   "type": "piece",
+   "name": "Notch entry points",
+   "kind": "navigation",
+   "number": "1.4",
+   "parentId": "sec-navigation",
+   "children": [],
+   "state": "drafted",
+   "weight": 1,
+   "summary": "From the notch a user can: plan, show, complete, reflect, issue, capture, pin.",
+   "flags": {
+    "cases": [
+     "plan",
+     "show",
+     "complete",
+     "reflect",
+     "issue",
+     "capture",
+     "pin"
+    ]
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 0,
+   "anchors": [
+    "Cue/Views/Notch.swift:16-24"
+   ]
+  },
+  "sec-menu-bar-menu": {
+   "id": "sec-menu-bar-menu",
+   "type": "piece",
+   "name": "Menu bar menu",
+   "kind": "navigation",
+   "number": "1.5",
+   "parentId": "sec-navigation",
+   "children": [],
+   "state": "drafted",
+   "weight": 1,
+   "summary": "The menu bar item reopens the planner, pauses reminders or quits.",
+   "flags": {},
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 1,
+   "anchors": [
+    "Cue/AppDelegate.swift:445-485"
+   ]
+  },
+  "sec-flows": {
+   "id": "sec-flows",
+   "type": "tray",
+   "name": "Flows",
+   "kind": "flow",
+   "number": "2",
+   "parentId": "root",
+   "children": [
+    "sec-first-run",
+    "sec-plan-a-day",
+    "sec-plan-a-week",
+    "sec-follow-the-current-block",
+    "sec-finish-and-reflect",
+    "sec-connect-a-workspace",
+    "sec-recover-a-changed-or-partial-save",
+    "sec-explore-a-project"
+   ],
+   "state": "drafted",
+   "weight": 22,
+   "summary": "Ordered paths through screens toward one outcome.",
+   "flags": {},
+   "hasText": false,
+   "oldids": []
+  },
+  "sec-first-run": {
+   "id": "sec-first-run",
+   "type": "piece",
+   "name": "First run",
+   "kind": "flow",
+   "number": "2.1",
+   "parentId": "sec-flows",
+   "children": [],
+   "state": "drafted",
+   "weight": 3,
+   "summary": "A new user meets Cue, chooses startup behaviour and lands on an empty day.",
+   "flags": {
+    "steps": [
+     {
+      "screen": "sec-welcome",
+      "action": "reads what Cue does and picks Open Cue when I log in"
+     },
+     {
+      "screen": "sec-settings-reminders",
+      "action": "optionally adjusts display, brightness and notifications"
+     },
+     {
+      "screen": "sec-day",
+      "action": "starts with an empty day or a weekly goal"
+     }
+    ],
+    "stepsText": "1. **Welcome**: reads what Cue does and picks Open Cue when I log in\n2. **Settings › Reminders**: optionally adjusts display, brightness and notifications\n3. **Day**: starts with an empty day or a weekly goal"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 0,
+   "anchors": []
+  },
+  "sec-plan-a-day": {
+   "id": "sec-plan-a-day",
+   "type": "piece",
+   "name": "Plan a day",
+   "kind": "flow",
+   "number": "2.2",
+   "parentId": "sec-flows",
+   "children": [],
+   "state": "drafted",
+   "weight": 4,
+   "summary": "Turn today's milestone into confirmed one-hour blocks.",
+   "flags": {
+    "steps": [
+     {
+      "screen": "sec-day",
+      "action": "adds a block or drags a card onto an hour, a date or Any time"
+     },
+     {
+      "screen": "sec-block-editor",
+      "action": "gives research a question or execution a concrete finish"
+     },
+     {
+      "screen": "sec-displacement",
+      "action": "resolves a block that overlaps another"
+     },
+     {
+      "screen": "sec-review",
+      "action": "chooses Review and Confirm to place the blocks"
+     }
+    ],
+    "stepsText": "1. **Day**: adds a block or drags a card onto an hour, a date or Any time\n2. **Block editor**: gives research a question or execution a concrete finish\n3. **Displacement**: resolves a block that overlaps another\n4. **Review**: chooses Review and Confirm to place the blocks"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 0,
+   "anchors": []
+  },
+  "sec-plan-a-week": {
+   "id": "sec-plan-a-week",
+   "type": "piece",
+   "name": "Plan a week",
+   "kind": "flow",
+   "number": "2.3",
+   "parentId": "sec-flows",
+   "children": [],
+   "state": "drafted",
+   "weight": 4,
+   "summary": "Turn a Saturday outcome into Wednesday-to-Saturday milestones in the issue tracker.",
+   "flags": {
+    "steps": [
+     {
+      "screen": "sec-week",
+      "action": "enters the Saturday outcome and source material, chooses Plan week"
+     },
+     {
+      "screen": "sec-milestone-editor",
+      "action": "edits owners, checks and dependencies of each milestone"
+     },
+     {
+      "screen": "sec-issue-editor",
+      "action": "adjusts a ticket"
+     },
+     {
+      "screen": "sec-review",
+      "action": "approves the week"
+     }
+    ],
+    "stepsText": "1. **Week**: enters the Saturday outcome and source material, chooses Plan week\n2. **Milestone editor**: edits owners, checks and dependencies of each milestone\n3. **Issue editor**: adjusts a ticket\n4. **Review**: approves the week"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 0,
+   "anchors": []
+  },
+  "sec-follow-the-current-block": {
+   "id": "sec-follow-the-current-block",
+   "type": "piece",
+   "name": "Follow the current block",
+   "kind": "flow",
+   "number": "2.4",
+   "parentId": "sec-flows",
+   "children": [],
+   "state": "drafted",
+   "weight": 2,
+   "summary": "Keep the current hour in sight from the top of the display.",
+   "flags": {
+    "steps": [
+     {
+      "screen": "sec-edge-glow",
+      "action": "sees the edge colour track the deadline"
+     },
+     {
+      "screen": "sec-notch-panel",
+      "action": "hovers to see the block, clicks to pin, right-clicks for quick actions"
+     }
+    ],
+    "stepsText": "1. **Edge glow**: sees the edge colour track the deadline\n2. **Notch panel**: hovers to see the block, clicks to pin, right-clicks for quick actions"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 0,
+   "anchors": []
+  },
+  "sec-finish-and-reflect": {
+   "id": "sec-finish-and-reflect",
+   "type": "piece",
+   "name": "Finish and reflect",
+   "kind": "flow",
+   "number": "2.5",
+   "parentId": "sec-flows",
+   "children": [],
+   "state": "drafted",
+   "weight": 3,
+   "summary": "Close a research block, review its report and keep an edition.",
+   "flags": {
+    "steps": [
+     {
+      "screen": "sec-notch-panel",
+      "action": "chooses Done on the current block"
+     },
+     {
+      "screen": "sec-reflect",
+      "action": "writes what happened, chooses Reflect, reviews the report and weekly spec"
+     },
+     {
+      "screen": "sec-history",
+      "action": "reads or exports an edition"
+     }
+    ],
+    "stepsText": "1. **Notch panel**: chooses Done on the current block\n2. **Reflect**: writes what happened, chooses Reflect, reviews the report and weekly spec\n3. **History**: reads or exports an edition"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 0,
+   "anchors": []
+  },
+  "sec-connect-a-workspace": {
+   "id": "sec-connect-a-workspace",
+   "type": "piece",
+   "name": "Connect a workspace",
+   "kind": "flow",
+   "number": "2.6",
+   "parentId": "sec-flows",
+   "children": [],
+   "state": "drafted",
+   "weight": 2,
+   "summary": "Link a calendar and an issue tracker, or keep everything local.",
+   "flags": {
+    "steps": [
+     {
+      "screen": "sec-settings-connections",
+      "action": "connects Google or Apple Calendar and Linear or Todoist"
+     },
+     {
+      "screen": "sec-sync",
+      "action": "watches queued changes reach their destination"
+     }
+    ],
+    "stepsText": "1. **Settings › Connections**: connects Google or Apple Calendar and Linear or Todoist\n2. **Sync**: watches queued changes reach their destination"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 0,
+   "anchors": []
+  },
+  "sec-recover-a-changed-or-partial-save": {
+   "id": "sec-recover-a-changed-or-partial-save",
+   "type": "piece",
+   "name": "Recover a changed or partial save",
+   "kind": "flow",
+   "number": "2.7",
+   "parentId": "sec-flows",
+   "children": [],
+   "state": "drafted",
+   "weight": 2,
+   "summary": "Resolve an item that changed remotely or a write that only partly succeeded.",
+   "flags": {
+    "steps": [
+     {
+      "screen": "sec-sync",
+      "action": "sees which write failed or conflicts"
+     },
+     {
+      "screen": "sec-version-review",
+      "action": "compares the local and remote versions and keeps one"
+     }
+    ],
+    "stepsText": "1. **Sync**: sees which write failed or conflicts\n2. **Version review**: compares the local and remote versions and keeps one"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 0,
+   "anchors": []
+  },
+  "sec-explore-a-project": {
+   "id": "sec-explore-a-project",
+   "type": "piece",
+   "name": "Explore a project",
+   "kind": "flow",
+   "number": "2.8",
+   "parentId": "sec-flows",
+   "children": [],
+   "state": "drafted",
+   "weight": 2,
+   "summary": "Walk a project's six questions and add findings.",
+   "flags": {
+    "steps": [
+     {
+      "screen": "sec-projects",
+      "action": "chooses Explore example or a project, selects a corner or side"
+     },
+     {
+      "screen": "sec-project-editor",
+      "action": "enters a release objective and adds findings"
+     }
+    ],
+    "stepsText": "1. **Projects**: chooses Explore example or a project, selects a corner or side\n2. **Project editor**: enters a release objective and adds findings"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 0,
+   "anchors": []
+  },
+  "sec-screens": {
+   "id": "sec-screens",
+   "type": "tray",
+   "name": "Screens",
+   "kind": "screen",
+   "number": "3",
+   "parentId": "root",
+   "children": [
+    "sec-screens-main-window",
+    "sec-screens-settings",
+    "sec-screens-sheets",
+    "sec-screens-notch"
+   ],
+   "state": "drafted",
+   "weight": 140,
+   "summary": "Each view a user sees: its regions, states and actions.",
+   "flags": {},
+   "hasText": false,
+   "oldids": []
+  },
+  "sec-screens-main-window": {
+   "id": "sec-screens-main-window",
+   "type": "tray",
+   "name": "Main window",
+   "kind": "subtray",
+   "number": "3.1",
+   "parentId": "sec-screens",
+   "children": [
+    "sec-planner-window",
+    "sec-projects",
+    "sec-day",
+    "sec-week",
+    "sec-reflect",
+    "sec-history",
+    "sec-sync"
+   ],
+   "state": "drafted",
+   "weight": 48,
+   "summary": "The planner window and the section it shows.",
+   "flags": {},
+   "hasText": false,
+   "oldids": []
+  },
+  "sec-planner-window": {
+   "id": "sec-planner-window",
+   "type": "piece",
+   "name": "Planner window",
+   "kind": "screen",
+   "number": "3.1.1",
+   "parentId": "sec-screens-main-window",
+   "children": [],
+   "state": "drafted",
+   "weight": 15,
+   "summary": "The planner window: sidebar of sections, header, the current section, and the footer on Day and Week.",
+   "flags": {
+    "view": "WorkspaceView"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 15,
+   "anchors": [
+    "Cue/Views/WorkspaceView.swift:3-220"
+   ]
+  },
+  "sec-projects": {
+   "id": "sec-projects",
+   "type": "piece",
+   "name": "Projects",
+   "kind": "screen",
+   "number": "3.1.2",
+   "parentId": "sec-screens-main-window",
+   "children": [],
+   "state": "drafted",
+   "weight": 1,
+   "summary": "",
+   "flags": {
+    "view": "ProjectsView"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 1,
+   "anchors": [
+    "Cue/Views/ProjectsView.swift:57-73"
+   ]
+  },
+  "sec-day": {
+   "id": "sec-day",
+   "type": "piece",
+   "name": "Day",
+   "kind": "screen",
+   "number": "3.1.3",
+   "parentId": "sec-screens-main-window",
+   "children": [],
+   "state": "drafted",
+   "weight": 7,
+   "summary": "",
+   "flags": {
+    "view": "DayView"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 7,
+   "anchors": [
+    "Cue/Views/DayView.swift:3-186"
+   ]
+  },
+  "sec-week": {
+   "id": "sec-week",
+   "type": "piece",
+   "name": "Week",
+   "kind": "screen",
+   "number": "3.1.4",
+   "parentId": "sec-screens-main-window",
+   "children": [],
+   "state": "drafted",
+   "weight": 5,
+   "summary": "",
+   "flags": {
+    "view": "WeekView"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 5,
+   "anchors": [
+    "Cue/Views/WeekView.swift:3-89"
+   ]
+  },
+  "sec-reflect": {
+   "id": "sec-reflect",
+   "type": "piece",
+   "name": "Reflect",
+   "kind": "screen",
+   "number": "3.1.5",
+   "parentId": "sec-screens-main-window",
+   "children": [],
+   "state": "drafted",
+   "weight": 11,
+   "summary": "",
+   "flags": {
+    "view": "ReflectView"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 11,
+   "anchors": [
+    "Cue/Views/ReflectionViews.swift:3-146"
+   ]
+  },
+  "sec-history": {
+   "id": "sec-history",
+   "type": "piece",
+   "name": "History",
+   "kind": "screen",
+   "number": "3.1.6",
+   "parentId": "sec-screens-main-window",
+   "children": [],
+   "state": "drafted",
+   "weight": 4,
+   "summary": "",
+   "flags": {
+    "view": "HistoryView"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 4,
+   "anchors": [
+    "Cue/Views/ReflectionViews.swift:175-243"
+   ]
+  },
+  "sec-sync": {
+   "id": "sec-sync",
+   "type": "piece",
+   "name": "Sync",
+   "kind": "screen",
+   "number": "3.1.7",
+   "parentId": "sec-screens-main-window",
+   "children": [],
+   "state": "drafted",
+   "weight": 5,
+   "summary": "",
+   "flags": {
+    "view": "SyncView"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 5,
+   "anchors": [
+    "Cue/Views/Routing.swift:155-230"
+   ]
+  },
+  "sec-screens-settings": {
+   "id": "sec-screens-settings",
+   "type": "tray",
+   "name": "Settings",
+   "kind": "subtray",
+   "number": "3.2",
+   "parentId": "sec-screens",
+   "children": [
+    "sec-settings-frame",
+    "sec-settings-reminders",
+    "sec-settings-connections",
+    "sec-settings-planning",
+    "sec-settings-data-help"
+   ],
+   "state": "drafted",
+   "weight": 29,
+   "summary": "Settings and its tabs.",
+   "flags": {},
+   "hasText": false,
+   "oldids": []
+  },
+  "sec-settings-frame": {
+   "id": "sec-settings-frame",
+   "type": "piece",
+   "name": "Settings frame",
+   "kind": "screen",
+   "number": "3.2.1",
+   "parentId": "sec-screens-settings",
+   "children": [],
+   "state": "drafted",
+   "weight": 10,
+   "summary": "Settings with its tab picker.",
+   "flags": {
+    "view": "SettingsView"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 10,
+   "anchors": [
+    "Cue/Views/Routing.swift:9-153"
+   ]
+  },
+  "sec-settings-reminders": {
+   "id": "sec-settings-reminders",
+   "type": "piece",
+   "name": "Settings › Reminders",
+   "kind": "screen",
+   "number": "3.2.2",
+   "parentId": "sec-screens-settings",
+   "children": [],
+   "state": "drafted",
+   "weight": 3,
+   "summary": "The Reminders tab of Settings.",
+   "flags": {},
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 3,
+   "anchors": [
+    "Cue/Views/Routing.swift:33-85"
+   ]
+  },
+  "sec-settings-connections": {
+   "id": "sec-settings-connections",
+   "type": "piece",
+   "name": "Settings › Connections",
+   "kind": "screen",
+   "number": "3.2.3",
+   "parentId": "sec-screens-settings",
+   "children": [],
+   "state": "drafted",
+   "weight": 11,
+   "summary": "",
+   "flags": {
+    "view": "ConnectionSettings"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 11,
+   "anchors": [
+    "Cue/Views/ConnectionSettings.swift:5-272"
+   ]
+  },
+  "sec-settings-planning": {
+   "id": "sec-settings-planning",
+   "type": "piece",
+   "name": "Settings › Planning",
+   "kind": "screen",
+   "number": "3.2.4",
+   "parentId": "sec-screens-settings",
+   "children": [],
+   "state": "drafted",
+   "weight": 2,
+   "summary": "The Planning tab of Settings.",
+   "flags": {},
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 2,
+   "anchors": [
+    "Cue/Views/Routing.swift:86-126"
+   ]
+  },
+  "sec-settings-data-help": {
+   "id": "sec-settings-data-help",
+   "type": "piece",
+   "name": "Settings › Data & help",
+   "kind": "screen",
+   "number": "3.2.5",
+   "parentId": "sec-screens-settings",
+   "children": [],
+   "state": "drafted",
+   "weight": 3,
+   "summary": "The Data & help tab of Settings.",
+   "flags": {},
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 3,
+   "anchors": [
+    "Cue/Views/Routing.swift:128-152"
+   ]
+  },
+  "sec-screens-sheets": {
+   "id": "sec-screens-sheets",
+   "type": "tray",
+   "name": "Sheets",
+   "kind": "subtray",
+   "number": "3.3",
+   "parentId": "sec-screens",
+   "children": [
+    "sec-version-review",
+    "sec-project-editor",
+    "sec-block-editor",
+    "sec-issue-editor",
+    "sec-milestone-editor",
+    "sec-review",
+    "sec-displacement",
+    "sec-welcome",
+    "sec-help"
+   ],
+   "state": "drafted",
+   "weight": 44,
+   "summary": "Modal sheets over the main window.",
+   "flags": {},
+   "hasText": false,
+   "oldids": []
+  },
+  "sec-version-review": {
+   "id": "sec-version-review",
+   "type": "piece",
+   "name": "Version review",
+   "kind": "screen",
+   "number": "3.3.1",
+   "parentId": "sec-screens-sheets",
+   "children": [],
+   "state": "drafted",
+   "weight": 3,
+   "summary": "",
+   "flags": {
+    "view": "VersionReview"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 3,
+   "anchors": [
+    "Cue/Views/Sheets.swift:447-489"
+   ]
+  },
+  "sec-project-editor": {
+   "id": "sec-project-editor",
+   "type": "piece",
+   "name": "Project editor",
+   "kind": "screen",
+   "number": "3.3.2",
+   "parentId": "sec-screens-sheets",
+   "children": [],
+   "state": "drafted",
+   "weight": 6,
+   "summary": "",
+   "flags": {
+    "view": "ProjectEditor"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 6,
+   "anchors": [
+    "Cue/Views/ProjectsView.swift:233-313"
+   ]
+  },
+  "sec-block-editor": {
+   "id": "sec-block-editor",
+   "type": "piece",
+   "name": "Block editor",
+   "kind": "screen",
+   "number": "3.3.3",
+   "parentId": "sec-screens-sheets",
+   "children": [],
+   "state": "drafted",
+   "weight": 15,
+   "summary": "",
+   "flags": {
+    "view": "BlockEditor"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 15,
+   "anchors": [
+    "Cue/Views/Sheets.swift:135-314"
+   ]
+  },
+  "sec-issue-editor": {
+   "id": "sec-issue-editor",
+   "type": "piece",
+   "name": "Issue editor",
+   "kind": "screen",
+   "number": "3.3.4",
+   "parentId": "sec-screens-sheets",
+   "children": [],
+   "state": "drafted",
+   "weight": 3,
+   "summary": "",
+   "flags": {
+    "view": "IssueEditor"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 3,
+   "anchors": [
+    "Cue/Views/Sheets.swift:355-423"
+   ]
+  },
+  "sec-milestone-editor": {
+   "id": "sec-milestone-editor",
+   "type": "piece",
+   "name": "Milestone editor",
+   "kind": "screen",
+   "number": "3.3.5",
+   "parentId": "sec-screens-sheets",
+   "children": [],
+   "state": "drafted",
+   "weight": 3,
+   "summary": "",
+   "flags": {
+    "view": "MilestoneEditor"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 3,
+   "anchors": [
+    "Cue/Views/Sheets.swift:316-353"
+   ]
+  },
+  "sec-review": {
+   "id": "sec-review",
+   "type": "piece",
+   "name": "Review",
+   "kind": "screen",
+   "number": "3.3.6",
+   "parentId": "sec-screens-sheets",
+   "children": [],
+   "state": "drafted",
+   "weight": 7,
+   "summary": "",
+   "flags": {
+    "view": "ReviewView"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 7,
+   "anchors": [
+    "Cue/Views/Sheets.swift:490-589"
+   ]
+  },
+  "sec-displacement": {
+   "id": "sec-displacement",
+   "type": "piece",
+   "name": "Displacement",
+   "kind": "screen",
+   "number": "3.3.7",
+   "parentId": "sec-screens-sheets",
+   "children": [],
+   "state": "drafted",
+   "weight": 2,
+   "summary": "",
+   "flags": {
+    "view": "Displacement"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 2,
+   "anchors": [
+    "Cue/Views/Sheets.swift:424-446"
+   ]
+  },
+  "sec-welcome": {
+   "id": "sec-welcome",
+   "type": "piece",
+   "name": "Welcome",
+   "kind": "screen",
+   "number": "3.3.8",
+   "parentId": "sec-screens-sheets",
+   "children": [],
+   "state": "drafted",
+   "weight": 4,
+   "summary": "",
+   "flags": {
+    "view": "Welcome"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 4,
+   "anchors": [
+    "Cue/Views/Sheets.swift:40-112"
+   ]
+  },
+  "sec-help": {
+   "id": "sec-help",
+   "type": "piece",
+   "name": "Help",
+   "kind": "screen",
+   "number": "3.3.9",
+   "parentId": "sec-screens-sheets",
+   "children": [],
+   "state": "drafted",
+   "weight": 1,
+   "summary": "",
+   "flags": {
+    "view": "HelpView"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 1,
+   "anchors": [
+    "Cue/Views/Sheets.swift:114-134"
+   ]
+  },
+  "sec-screens-notch": {
+   "id": "sec-screens-notch",
+   "type": "tray",
+   "name": "Notch",
+   "kind": "subtray",
+   "number": "3.4",
+   "parentId": "sec-screens",
+   "children": [
+    "sec-notch-panel",
+    "sec-edge-glow"
+   ],
+   "state": "drafted",
+   "weight": 19,
+   "summary": "What the user sees outside the planner window.",
+   "flags": {},
+   "hasText": false,
+   "oldids": []
+  },
+  "sec-notch-panel": {
+   "id": "sec-notch-panel",
+   "type": "piece",
+   "name": "Notch panel",
+   "kind": "screen",
+   "number": "3.4.1",
+   "parentId": "sec-screens-notch",
+   "children": [],
+   "state": "drafted",
+   "weight": 7,
+   "summary": "The panel at the top edge of the display: current block, hover detail and quick actions.",
+   "flags": {
+    "view": "Notch"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 7,
+   "anchors": [
+    "Cue/Views/Notch.swift:26-219"
+   ]
+  },
+  "sec-edge-glow": {
+   "id": "sec-edge-glow",
+   "type": "piece",
+   "name": "Edge glow",
+   "kind": "screen",
+   "number": "3.4.2",
+   "parentId": "sec-screens-notch",
+   "children": [],
+   "state": "drafted",
+   "weight": 12,
+   "summary": "The coloured band and wisps along the display edges that track the current block's deadline.",
+   "flags": {},
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 12,
+   "anchors": [
+    "Cue/Aura.swift:6-146"
+   ]
+  },
+  "sec-design-system": {
+   "id": "sec-design-system",
+   "type": "tray",
+   "name": "Design system",
+   "kind": "component",
+   "number": "4",
+   "parentId": "root",
+   "children": [
+    "sec-design-system-foundations",
+    "sec-design-system-controls",
+    "sec-design-system-screen-parts"
+   ],
+   "state": "drafted",
+   "weight": 64,
+   "summary": "Reusable elements and the foundations every screen draws on.",
+   "flags": {},
+   "hasText": false,
+   "oldids": []
+  },
+  "sec-design-system-foundations": {
+   "id": "sec-design-system-foundations",
+   "type": "tray",
+   "name": "Foundations",
+   "kind": "subtray",
+   "number": "4.1",
+   "parentId": "sec-design-system",
+   "children": [
+    "sec-colours",
+    "sec-work-type-tints",
+    "sec-action-style",
+    "sec-surface",
+    "sec-drop-zones"
+   ],
+   "state": "drafted",
+   "weight": 9,
+   "summary": "Colours, surfaces, button styles and drop zones.",
+   "flags": {},
+   "hasText": false,
+   "oldids": []
+  },
+  "sec-colours": {
+   "id": "sec-colours",
+   "type": "piece",
+   "name": "Colours",
+   "kind": "component",
+   "number": "4.1.1",
+   "parentId": "sec-design-system-foundations",
+   "children": [],
+   "state": "drafted",
+   "weight": 1,
+   "summary": "The palette: background, rails, ink, accents and state colours.",
+   "flags": {},
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 0,
+   "anchors": [
+    "Cue/Views/Components.swift:3-15"
+   ]
+  },
+  "sec-work-type-tints": {
+   "id": "sec-work-type-tints",
+   "type": "piece",
+   "name": "WorkType tints",
+   "kind": "component",
+   "number": "4.1.2",
+   "parentId": "sec-design-system-foundations",
+   "children": [],
+   "state": "drafted",
+   "weight": 1,
+   "summary": "Colours that mark each WorkType.",
+   "flags": {},
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 1,
+   "anchors": [
+    "Cue/Views/Components.swift:16-24"
+   ]
+  },
+  "sec-action-style": {
+   "id": "sec-action-style",
+   "type": "piece",
+   "name": "ActionStyle",
+   "kind": "component",
+   "number": "4.1.3",
+   "parentId": "sec-design-system-foundations",
+   "children": [],
+   "state": "drafted",
+   "weight": 1,
+   "summary": "Button styles: primary, soft, quiet, destructive.",
+   "flags": {},
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 1,
+   "anchors": [
+    "Cue/Views/Components.swift:43-67"
+   ]
+  },
+  "sec-surface": {
+   "id": "sec-surface",
+   "type": "piece",
+   "name": "Surface",
+   "kind": "component",
+   "number": "4.1.4",
+   "parentId": "sec-design-system-foundations",
+   "children": [],
+   "state": "drafted",
+   "weight": 3,
+   "summary": "The shared surface modifier: inset, fill and corner radius.",
+   "flags": {},
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 3,
+   "anchors": [
+    "Cue/Views/Components.swift:137-151",
+    "Cue/Views/Components.swift:293-308"
+   ]
+  },
+  "sec-drop-zones": {
+   "id": "sec-drop-zones",
+   "type": "piece",
+   "name": "Drop zones",
+   "kind": "component",
+   "number": "4.1.5",
+   "parentId": "sec-design-system-foundations",
+   "children": [],
+   "state": "drafted",
+   "weight": 3,
+   "summary": "Where a dragged card can land: any time, a day, an hour, the viewport.",
+   "flags": {},
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 3,
+   "anchors": [
+    "Cue/Views/Components.swift:187-199"
+   ]
+  },
+  "sec-design-system-controls": {
+   "id": "sec-design-system-controls",
+   "type": "tray",
+   "name": "Controls",
+   "kind": "subtray",
+   "number": "4.2",
+   "parentId": "sec-design-system",
+   "children": [
+    "sec-cue-mark",
+    "sec-tap",
+    "sec-caption",
+    "sec-tag",
+    "sec-note",
+    "sec-rule",
+    "sec-form-row",
+    "sec-empty"
+   ],
+   "state": "drafted",
+   "weight": 8,
+   "summary": "Shared controls every screen uses.",
+   "flags": {},
+   "hasText": false,
+   "oldids": []
+  },
+  "sec-cue-mark": {
+   "id": "sec-cue-mark",
+   "type": "piece",
+   "name": "CueMark",
+   "kind": "component",
+   "number": "4.2.1",
+   "parentId": "sec-design-system-controls",
+   "children": [],
+   "state": "drafted",
+   "weight": 1,
+   "summary": "",
+   "flags": {
+    "view": "CueMark"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 0,
+   "anchors": [
+    "Cue/Views/Components.swift:26-42"
+   ]
+  },
+  "sec-tap": {
+   "id": "sec-tap",
+   "type": "piece",
+   "name": "Tap",
+   "kind": "component",
+   "number": "4.2.2",
+   "parentId": "sec-design-system-controls",
+   "children": [],
+   "state": "drafted",
+   "weight": 1,
+   "summary": "",
+   "flags": {
+    "view": "Tap"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 0,
+   "anchors": [
+    "Cue/Views/Components.swift:68-92"
+   ]
+  },
+  "sec-caption": {
+   "id": "sec-caption",
+   "type": "piece",
+   "name": "Caption",
+   "kind": "component",
+   "number": "4.2.3",
+   "parentId": "sec-design-system-controls",
+   "children": [],
+   "state": "drafted",
+   "weight": 1,
+   "summary": "",
+   "flags": {
+    "view": "Caption"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 0,
+   "anchors": [
+    "Cue/Views/Components.swift:93-100"
+   ]
+  },
+  "sec-tag": {
+   "id": "sec-tag",
+   "type": "piece",
+   "name": "Tag",
+   "kind": "component",
+   "number": "4.2.4",
+   "parentId": "sec-design-system-controls",
+   "children": [],
+   "state": "drafted",
+   "weight": 1,
+   "summary": "",
+   "flags": {
+    "view": "Tag"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 0,
+   "anchors": [
+    "Cue/Views/Components.swift:101-119"
+   ]
+  },
+  "sec-note": {
+   "id": "sec-note",
+   "type": "piece",
+   "name": "Note",
+   "kind": "component",
+   "number": "4.2.5",
+   "parentId": "sec-design-system-controls",
+   "children": [],
+   "state": "drafted",
+   "weight": 1,
+   "summary": "",
+   "flags": {
+    "view": "Note"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 0,
+   "anchors": [
+    "Cue/Views/Components.swift:120-133"
+   ]
+  },
+  "sec-rule": {
+   "id": "sec-rule",
+   "type": "piece",
+   "name": "Rule",
+   "kind": "component",
+   "number": "4.2.6",
+   "parentId": "sec-design-system-controls",
+   "children": [],
+   "state": "drafted",
+   "weight": 1,
+   "summary": "",
+   "flags": {
+    "view": "Rule"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 0,
+   "anchors": [
+    "Cue/Views/Components.swift:134-136"
+   ]
+  },
+  "sec-form-row": {
+   "id": "sec-form-row",
+   "type": "piece",
+   "name": "FormRow",
+   "kind": "component",
+   "number": "4.2.7",
+   "parentId": "sec-design-system-controls",
+   "children": [],
+   "state": "drafted",
+   "weight": 1,
+   "summary": "",
+   "flags": {
+    "view": "FormRow"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 0,
+   "anchors": [
+    "Cue/Views/Components.swift:152-165"
+   ]
+  },
+  "sec-empty": {
+   "id": "sec-empty",
+   "type": "piece",
+   "name": "Empty",
+   "kind": "component",
+   "number": "4.2.8",
+   "parentId": "sec-design-system-controls",
+   "children": [],
+   "state": "drafted",
+   "weight": 1,
+   "summary": "",
+   "flags": {
+    "view": "Empty"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 0,
+   "anchors": [
+    "Cue/Views/Components.swift:166-182"
+   ]
+  },
+  "sec-design-system-screen-parts": {
+   "id": "sec-design-system-screen-parts",
+   "type": "tray",
+   "name": "Screen parts",
+   "kind": "subtray",
+   "number": "4.3",
+   "parentId": "sec-design-system",
+   "children": [
+    "sec-design-system-screen-parts-assistant-settings-parts",
+    "sec-design-system-screen-parts-connection-settings-parts",
+    "sec-design-system-screen-parts-day-parts",
+    "sec-design-system-screen-parts-projects-parts",
+    "sec-design-system-screen-parts-reflections-parts",
+    "sec-design-system-screen-parts-week-parts",
+    "sec-design-system-screen-parts-other-parts"
+   ],
+   "state": "drafted",
+   "weight": 47,
+   "summary": "Components private to one screen, grouped by the screen's file.",
+   "flags": {},
+   "hasText": false,
+   "oldids": []
+  },
+  "sec-design-system-screen-parts-assistant-settings-parts": {
+   "id": "sec-design-system-screen-parts-assistant-settings-parts",
+   "type": "tray",
+   "name": "Assistant settings parts",
+   "kind": "subtray",
+   "number": "4.3.1",
+   "parentId": "sec-design-system-screen-parts",
+   "children": [
+    "sec-assistant-settings",
+    "sec-host-row"
+   ],
+   "state": "drafted",
+   "weight": 4,
+   "summary": "Components private to AssistantSettings.swift.",
+   "flags": {},
+   "hasText": false,
+   "oldids": []
+  },
+  "sec-assistant-settings": {
+   "id": "sec-assistant-settings",
+   "type": "piece",
+   "name": "AssistantSettings",
+   "kind": "component",
+   "number": "4.3.1.1",
+   "parentId": "sec-design-system-screen-parts-assistant-settings-parts",
+   "children": [],
+   "state": "drafted",
+   "weight": 2,
+   "summary": "",
+   "flags": {
+    "view": "AssistantSettings"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 2,
+   "anchors": [
+    "Cue/Views/AssistantSettings.swift:3-43"
+   ]
+  },
+  "sec-host-row": {
+   "id": "sec-host-row",
+   "type": "piece",
+   "name": "HostRow",
+   "kind": "component",
+   "number": "4.3.1.2",
+   "parentId": "sec-design-system-screen-parts-assistant-settings-parts",
+   "children": [],
+   "state": "drafted",
+   "weight": 2,
+   "summary": "",
+   "flags": {
+    "view": "HostRow"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 2,
+   "anchors": [
+    "Cue/Views/AssistantSettings.swift:45-114"
+   ]
+  },
+  "sec-design-system-screen-parts-connection-settings-parts": {
+   "id": "sec-design-system-screen-parts-connection-settings-parts",
+   "type": "tray",
+   "name": "Connection settings parts",
+   "kind": "subtray",
+   "number": "4.3.2",
+   "parentId": "sec-design-system-screen-parts",
+   "children": [
+    "sec-sign-in-progress",
+    "sec-workspace-picker",
+    "sec-calendar-choices",
+    "sec-project-choices"
+   ],
+   "state": "drafted",
+   "weight": 7,
+   "summary": "Components private to ConnectionSettings.swift.",
+   "flags": {},
+   "hasText": false,
+   "oldids": []
+  },
+  "sec-sign-in-progress": {
+   "id": "sec-sign-in-progress",
+   "type": "piece",
+   "name": "SignInProgress",
+   "kind": "component",
+   "number": "4.3.2.1",
+   "parentId": "sec-design-system-screen-parts-connection-settings-parts",
+   "children": [],
+   "state": "drafted",
+   "weight": 1,
+   "summary": "",
+   "flags": {
+    "view": "SignInProgress"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 1,
+   "anchors": [
+    "Cue/Views/ConnectionSettings.swift:274-310"
+   ]
+  },
+  "sec-workspace-picker": {
+   "id": "sec-workspace-picker",
+   "type": "piece",
+   "name": "WorkspacePicker",
+   "kind": "component",
+   "number": "4.3.2.2",
+   "parentId": "sec-design-system-screen-parts-connection-settings-parts",
+   "children": [],
+   "state": "drafted",
+   "weight": 1,
+   "summary": "",
+   "flags": {
+    "view": "WorkspacePicker"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 1,
+   "anchors": [
+    "Cue/Views/ConnectionSettings.swift:312-343"
+   ]
+  },
+  "sec-calendar-choices": {
+   "id": "sec-calendar-choices",
+   "type": "piece",
+   "name": "CalendarChoices",
+   "kind": "component",
+   "number": "4.3.2.3",
+   "parentId": "sec-design-system-screen-parts-connection-settings-parts",
+   "children": [],
+   "state": "drafted",
+   "weight": 2,
+   "summary": "",
+   "flags": {
+    "view": "CalendarChoices"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 2,
+   "anchors": [
+    "Cue/Views/ConnectionSettings.swift:345-398"
+   ]
+  },
+  "sec-project-choices": {
+   "id": "sec-project-choices",
+   "type": "piece",
+   "name": "ProjectChoices",
+   "kind": "component",
+   "number": "4.3.2.4",
+   "parentId": "sec-design-system-screen-parts-connection-settings-parts",
+   "children": [],
+   "state": "drafted",
+   "weight": 3,
+   "summary": "",
+   "flags": {
+    "view": "ProjectChoices"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 3,
+   "anchors": [
+    "Cue/Views/ConnectionSettings.swift:400-444"
+   ]
+  },
+  "sec-design-system-screen-parts-day-parts": {
+   "id": "sec-design-system-screen-parts-day-parts",
+   "type": "tray",
+   "name": "Day parts",
+   "kind": "subtray",
+   "number": "4.3.3",
+   "parentId": "sec-design-system-screen-parts",
+   "children": [
+    "sec-block-card",
+    "sec-timeline"
+   ],
+   "state": "drafted",
+   "weight": 9,
+   "summary": "Components private to DayView.swift.",
+   "flags": {},
+   "hasText": false,
+   "oldids": []
+  },
+  "sec-block-card": {
+   "id": "sec-block-card",
+   "type": "piece",
+   "name": "BlockCard",
+   "kind": "component",
+   "number": "4.3.3.1",
+   "parentId": "sec-design-system-screen-parts-day-parts",
+   "children": [],
+   "state": "drafted",
+   "weight": 2,
+   "summary": "",
+   "flags": {
+    "view": "BlockCard"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 2,
+   "anchors": [
+    "Cue/Views/DayView.swift:188-241"
+   ]
+  },
+  "sec-timeline": {
+   "id": "sec-timeline",
+   "type": "piece",
+   "name": "Timeline",
+   "kind": "component",
+   "number": "4.3.3.2",
+   "parentId": "sec-design-system-screen-parts-day-parts",
+   "children": [],
+   "state": "drafted",
+   "weight": 7,
+   "summary": "",
+   "flags": {
+    "view": "Timeline"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 7,
+   "anchors": [
+    "Cue/Views/DayView.swift:243-393"
+   ]
+  },
+  "sec-design-system-screen-parts-projects-parts": {
+   "id": "sec-design-system-screen-parts-projects-parts",
+   "type": "tray",
+   "name": "Projects parts",
+   "kind": "subtray",
+   "number": "4.3.4",
+   "parentId": "sec-design-system-screen-parts",
+   "children": [
+    "sec-project-picker",
+    "sec-project-detail"
+   ],
+   "state": "drafted",
+   "weight": 14,
+   "summary": "Components private to ProjectsView.swift.",
+   "flags": {},
+   "hasText": false,
+   "oldids": []
+  },
+  "sec-project-picker": {
+   "id": "sec-project-picker",
+   "type": "piece",
+   "name": "ProjectPicker",
+   "kind": "component",
+   "number": "4.3.4.1",
+   "parentId": "sec-design-system-screen-parts-projects-parts",
+   "children": [],
+   "state": "drafted",
+   "weight": 4,
+   "summary": "",
+   "flags": {
+    "view": "ProjectPicker"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 4,
+   "anchors": [
+    "Cue/Views/ProjectsView.swift:3-55"
+   ]
+  },
+  "sec-project-detail": {
+   "id": "sec-project-detail",
+   "type": "piece",
+   "name": "ProjectDetail",
+   "kind": "component",
+   "number": "4.3.4.2",
+   "parentId": "sec-design-system-screen-parts-projects-parts",
+   "children": [],
+   "state": "drafted",
+   "weight": 10,
+   "summary": "",
+   "flags": {
+    "view": "ProjectDetail"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 10,
+   "anchors": [
+    "Cue/Views/ProjectsView.swift:75-231"
+   ]
+  },
+  "sec-design-system-screen-parts-reflections-parts": {
+   "id": "sec-design-system-screen-parts-reflections-parts",
+   "type": "tray",
+   "name": "Reflections parts",
+   "kind": "subtray",
+   "number": "4.3.5",
+   "parentId": "sec-design-system-screen-parts",
+   "children": [
+    "sec-markdown-diff",
+    "sec-report-status"
+   ],
+   "state": "drafted",
+   "weight": 3,
+   "summary": "Components private to ReflectionViews.swift.",
+   "flags": {},
+   "hasText": false,
+   "oldids": []
+  },
+  "sec-markdown-diff": {
+   "id": "sec-markdown-diff",
+   "type": "piece",
+   "name": "MarkdownDiff",
+   "kind": "component",
+   "number": "4.3.5.1",
+   "parentId": "sec-design-system-screen-parts-reflections-parts",
+   "children": [],
+   "state": "drafted",
+   "weight": 1,
+   "summary": "",
+   "flags": {
+    "view": "MarkdownDiff"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 1,
+   "anchors": [
+    "Cue/Views/ReflectionViews.swift:148-174"
+   ]
+  },
+  "sec-report-status": {
+   "id": "sec-report-status",
+   "type": "piece",
+   "name": "ReportStatus",
+   "kind": "component",
+   "number": "4.3.5.2",
+   "parentId": "sec-design-system-screen-parts-reflections-parts",
+   "children": [],
+   "state": "drafted",
+   "weight": 2,
+   "summary": "",
+   "flags": {
+    "view": "ReportStatus"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 2,
+   "anchors": [
+    "Cue/Views/ReflectionViews.swift:245-282"
+   ]
+  },
+  "sec-design-system-screen-parts-week-parts": {
+   "id": "sec-design-system-screen-parts-week-parts",
+   "type": "tray",
+   "name": "Week parts",
+   "kind": "subtray",
+   "number": "4.3.6",
+   "parentId": "sec-design-system-screen-parts",
+   "children": [
+    "sec-week-row",
+    "sec-issue-row"
+   ],
+   "state": "drafted",
+   "weight": 3,
+   "summary": "Components private to WeekView.swift.",
+   "flags": {},
+   "hasText": false,
+   "oldids": []
+  },
+  "sec-week-row": {
+   "id": "sec-week-row",
+   "type": "piece",
+   "name": "WeekRow",
+   "kind": "component",
+   "number": "4.3.6.1",
+   "parentId": "sec-design-system-screen-parts-week-parts",
+   "children": [],
+   "state": "drafted",
+   "weight": 2,
+   "summary": "",
+   "flags": {
+    "view": "WeekRow"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 2,
+   "anchors": [
+    "Cue/Views/WeekView.swift:91-157"
+   ]
+  },
+  "sec-issue-row": {
+   "id": "sec-issue-row",
+   "type": "piece",
+   "name": "IssueRow",
+   "kind": "component",
+   "number": "4.3.6.2",
+   "parentId": "sec-design-system-screen-parts-week-parts",
+   "children": [],
+   "state": "drafted",
+   "weight": 1,
+   "summary": "",
+   "flags": {
+    "view": "IssueRow"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 1,
+   "anchors": [
+    "Cue/Views/WeekView.swift:159-187"
+   ]
+  },
+  "sec-design-system-screen-parts-other-parts": {
+   "id": "sec-design-system-screen-parts-other-parts",
+   "type": "tray",
+   "name": "Other parts",
+   "kind": "subtray",
+   "number": "4.3.7",
+   "parentId": "sec-design-system-screen-parts",
+   "children": [
+    "sec-notch-button-background",
+    "sec-project-triangle",
+    "sec-sheet-title"
+   ],
+   "state": "drafted",
+   "weight": 7,
+   "summary": "Single components private to one screen.",
+   "flags": {},
+   "hasText": false,
+   "oldids": []
+  },
+  "sec-notch-button-background": {
+   "id": "sec-notch-button-background",
+   "type": "piece",
+   "name": "NotchButtonBackground",
+   "kind": "component",
+   "number": "4.3.7.1",
+   "parentId": "sec-design-system-screen-parts-other-parts",
+   "children": [],
+   "state": "drafted",
+   "weight": 2,
+   "summary": "",
+   "flags": {
+    "view": "NotchButtonBackground"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 2,
+   "anchors": [
+    "Cue/Views/Notch.swift:243-332"
+   ]
+  },
+  "sec-project-triangle": {
+   "id": "sec-project-triangle",
+   "type": "piece",
+   "name": "ProjectTriangle",
+   "kind": "component",
+   "number": "4.3.7.2",
+   "parentId": "sec-design-system-screen-parts-other-parts",
+   "children": [],
+   "state": "drafted",
+   "weight": 4,
+   "summary": "",
+   "flags": {
+    "view": "ProjectTriangle"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 4,
+   "anchors": [
+    "Cue/Views/ProjectTriangle.swift:17-169"
+   ]
+  },
+  "sec-sheet-title": {
+   "id": "sec-sheet-title",
+   "type": "piece",
+   "name": "SheetTitle",
+   "kind": "component",
+   "number": "4.3.7.3",
+   "parentId": "sec-design-system-screen-parts-other-parts",
+   "children": [],
+   "state": "drafted",
+   "weight": 1,
+   "summary": "",
+   "flags": {
+    "view": "SheetTitle"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 1,
+   "anchors": [
+    "Cue/Views/Sheets.swift:28-39"
+   ]
+  },
+  "sec-logic": {
+   "id": "sec-logic",
+   "type": "tray",
+   "name": "Logic",
+   "kind": "logic",
+   "number": "5",
+   "parentId": "root",
+   "children": [
+    "sec-logic-domain-model",
+    "sec-logic-planner",
+    "sec-logic-planning-and-timeline",
+    "sec-logic-reconciliation-and-reflection",
+    "sec-logic-projects",
+    "sec-logic-app-shell"
+   ],
+   "state": "drafted",
+   "weight": 284,
+   "summary": "The behaviour underneath the screens: domain, planning, timeline, reconciliation.",
+   "flags": {},
+   "hasText": false,
+   "oldids": []
+  },
+  "sec-logic-domain-model": {
+   "id": "sec-logic-domain-model",
+   "type": "tray",
+   "name": "Domain model",
+   "kind": "subtray",
+   "number": "5.1",
+   "parentId": "sec-logic",
+   "children": [
+    "sec-workspace",
+    "sec-domain-types"
+   ],
+   "state": "drafted",
+   "weight": 37,
+   "summary": "Blocks, days, issues, writes and the stored data.",
+   "flags": {},
+   "hasText": false,
+   "oldids": []
+  },
+  "sec-workspace": {
+   "id": "sec-workspace",
+   "type": "piece",
+   "name": "Workspace",
+   "kind": "logic",
+   "number": "5.1.1",
+   "parentId": "sec-logic-domain-model",
+   "children": [],
+   "state": "drafted",
+   "weight": 12,
+   "summary": "",
+   "flags": {
+    "type": "Workspace"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 12,
+   "anchors": [
+    "Cue/Core/Domain.swift:394-488",
+    "Cue/Core/Reconciliation.swift:53-102",
+    "Cue/Core/Reflection.swift:20-42"
+   ]
+  },
+  "sec-domain-types": {
+   "id": "sec-domain-types",
+   "type": "piece",
+   "name": "Domain types",
+   "kind": "logic",
+   "number": "5.1.2",
+   "parentId": "sec-logic-domain-model",
+   "children": [],
+   "state": "drafted",
+   "weight": 25,
+   "summary": "Smaller types: Block, Busy, CalendarChange, Confirmation, Conflict, CueError, Day, DayDraft, DayPlan, Edition, Integration, Issue, JSON, Milestone, Pair, Placement, PlacementKind, PlanningTarget, Preferences, Reflec.",
+   "flags": {
+    "types": [
+     "Block",
+     "Busy",
+     "CalendarChange",
+     "Confirmation",
+     "Conflict",
+     "CueError",
+     "Day",
+     "DayDraft",
+     "DayPlan",
+     "Edition",
+     "Integration",
+     "Issue",
+     "JSON",
+     "Milestone",
+     "Pair",
+     "Placement",
+     "PlacementKind",
+     "PlanningTarget",
+     "Preferences",
+     "Reflection",
+     "ReportDestination",
+     "String",
+     "TargetKind",
+     "WeekInfo",
+     "WorkType",
+     "WriteItem",
+     "WriteKind",
+     "WriteState"
+    ]
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 25,
+   "anchors": [
+    "Cue/Core/Domain.swift:3-7",
+    "Cue/Core/Domain.swift:9-18",
+    "Cue/Core/Domain.swift:20-67",
+    "Cue/Core/Domain.swift:69-87",
+    "Cue/Core/Domain.swift:89-89",
+    "Cue/Core/Domain.swift:90-93"
+   ]
+  },
+  "sec-logic-planner": {
+   "id": "sec-logic-planner",
+   "type": "tray",
+   "name": "Planner",
+   "kind": "subtray",
+   "number": "5.2",
+   "parentId": "sec-logic",
+   "children": [
+    "sec-planner",
+    "sec-planner-types"
+   ],
+   "state": "drafted",
+   "weight": 42,
+   "summary": "The planner's state and the actions screens call.",
+   "flags": {},
+   "hasText": false,
+   "oldids": []
+  },
+  "sec-planner": {
+   "id": "sec-planner",
+   "type": "piece",
+   "name": "Planner",
+   "kind": "logic",
+   "number": "5.2.1",
+   "parentId": "sec-logic-planner",
+   "children": [],
+   "state": "drafted",
+   "weight": 41,
+   "summary": "",
+   "flags": {
+    "type": "Planner"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 41,
+   "anchors": [
+    "Cue/Core/Planner.swift:62-621",
+    "Cue/Core/Projects.swift:160-174"
+   ]
+  },
+  "sec-planner-types": {
+   "id": "sec-planner-types",
+   "type": "piece",
+   "name": "Planner types",
+   "kind": "logic",
+   "number": "5.2.2",
+   "parentId": "sec-logic-planner",
+   "children": [],
+   "state": "drafted",
+   "weight": 1,
+   "summary": "Smaller types: DraftSnapshot, Page, Sheet.",
+   "flags": {
+    "types": [
+     "DraftSnapshot",
+     "Page",
+     "Sheet"
+    ]
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 1,
+   "anchors": [
+    "Cue/Core/Planner.swift:3-22",
+    "Cue/Core/Planner.swift:23-45",
+    "Cue/Core/Planner.swift:47-60"
+   ]
+  },
+  "sec-logic-planning-and-timeline": {
+   "id": "sec-logic-planning-and-timeline",
+   "type": "tray",
+   "name": "Planning and timeline",
+   "kind": "subtray",
+   "number": "5.3",
+   "parentId": "sec-logic",
+   "children": [
+    "sec-planning-workspace",
+    "sec-planning-types",
+    "sec-moment",
+    "sec-timeline-types"
+   ],
+   "state": "drafted",
+   "weight": 44,
+   "summary": "Drafting days and weeks, and which block is current.",
+   "flags": {},
+   "hasText": false,
+   "oldids": []
+  },
+  "sec-planning-workspace": {
+   "id": "sec-planning-workspace",
+   "type": "piece",
+   "name": "Planning (Workspace)",
+   "kind": "logic",
+   "number": "5.3.1",
+   "parentId": "sec-logic-planning-and-timeline",
+   "children": [],
+   "state": "drafted",
+   "weight": 33,
+   "summary": "",
+   "flags": {
+    "extends": "Workspace"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 33,
+   "anchors": [
+    "Cue/Core/Planning.swift:29-364",
+    "Cue/Core/Reconciliation.swift:53-102",
+    "Cue/Core/Reflection.swift:20-42"
+   ]
+  },
+  "sec-planning-types": {
+   "id": "sec-planning-types",
+   "type": "piece",
+   "name": "Planning types",
+   "kind": "logic",
+   "number": "5.3.2",
+   "parentId": "sec-logic-planning-and-timeline",
+   "children": [],
+   "state": "drafted",
+   "weight": 1,
+   "summary": "Smaller types: Review.",
+   "flags": {
+    "types": [
+     "Review"
+    ]
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 1,
+   "anchors": [
+    "Cue/Core/Planning.swift:3-27"
+   ]
+  },
+  "sec-moment": {
+   "id": "sec-moment",
+   "type": "piece",
+   "name": "Moment",
+   "kind": "logic",
+   "number": "5.3.3",
+   "parentId": "sec-logic-planning-and-timeline",
+   "children": [],
+   "state": "drafted",
+   "weight": 7,
+   "summary": "",
+   "flags": {
+    "type": "Moment"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 7,
+   "anchors": [
+    "Cue/Core/Timeline.swift:32-92"
+   ]
+  },
+  "sec-timeline-types": {
+   "id": "sec-timeline-types",
+   "type": "piece",
+   "name": "Timeline types",
+   "kind": "logic",
+   "number": "5.3.4",
+   "parentId": "sec-logic-planning-and-timeline",
+   "children": [],
+   "state": "drafted",
+   "weight": 3,
+   "summary": "Smaller types: Fixtures, Hue.",
+   "flags": {
+    "types": [
+     "Fixtures",
+     "Hue"
+    ]
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 3,
+   "anchors": [
+    "Cue/Core/Timeline.swift:4-30",
+    "Cue/Core/Timeline.swift:95-143"
+   ]
+  },
+  "sec-logic-reconciliation-and-reflection": {
+   "id": "sec-logic-reconciliation-and-reflection",
+   "type": "tray",
+   "name": "Reconciliation and reflection",
+   "kind": "subtray",
+   "number": "5.4",
+   "parentId": "sec-logic",
+   "children": [
+    "sec-reconciliation-workspace",
+    "sec-reconciliation-types",
+    "sec-reflection-planner"
+   ],
+   "state": "drafted",
+   "weight": 41,
+   "summary": "Merging remote changes and closing research with a report.",
+   "flags": {},
+   "hasText": false,
+   "oldids": []
+  },
+  "sec-reconciliation-workspace": {
+   "id": "sec-reconciliation-workspace",
+   "type": "piece",
+   "name": "Reconciliation (Workspace)",
+   "kind": "logic",
+   "number": "5.4.1",
+   "parentId": "sec-logic-reconciliation-and-reflection",
+   "children": [],
+   "state": "drafted",
+   "weight": 11,
+   "summary": "",
+   "flags": {
+    "extends": "Workspace"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 11,
+   "anchors": [
+    "Cue/Core/Reconciliation.swift:104-184",
+    "Cue/Core/Reconciliation.swift:53-102",
+    "Cue/Core/Reflection.swift:20-42"
+   ]
+  },
+  "sec-reconciliation-types": {
+   "id": "sec-reconciliation-types",
+   "type": "piece",
+   "name": "Reconciliation types",
+   "kind": "logic",
+   "number": "5.4.2",
+   "parentId": "sec-logic-reconciliation-and-reflection",
+   "children": [],
+   "state": "drafted",
+   "weight": 2,
+   "summary": "Smaller types: CalendarEntry, CalendarPage, Dictionary.",
+   "flags": {
+    "types": [
+     "CalendarEntry",
+     "CalendarPage",
+     "Dictionary"
+    ]
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 2,
+   "anchors": [
+    "Cue/Core/Reconciliation.swift:3-5",
+    "Cue/Core/Reconciliation.swift:7-46",
+    "Cue/Core/Reconciliation.swift:47-51"
+   ]
+  },
+  "sec-reflection-planner": {
+   "id": "sec-reflection-planner",
+   "type": "piece",
+   "name": "Reflection (Planner)",
+   "kind": "logic",
+   "number": "5.4.3",
+   "parentId": "sec-logic-reconciliation-and-reflection",
+   "children": [],
+   "state": "drafted",
+   "weight": 28,
+   "summary": "",
+   "flags": {
+    "extends": "Planner"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 28,
+   "anchors": [
+    "Cue/Core/Reflection.swift:44-257",
+    "Cue/Core/Projects.swift:160-174"
+   ]
+  },
+  "sec-logic-projects": {
+   "id": "sec-logic-projects",
+   "type": "tray",
+   "name": "Projects",
+   "kind": "subtray",
+   "number": "5.5",
+   "parentId": "sec-logic",
+   "children": [
+    "sec-cue-project",
+    "sec-projects-types"
+   ],
+   "state": "drafted",
+   "weight": 10,
+   "summary": "Projects, their six questions and release slots.",
+   "flags": {},
+   "hasText": false,
+   "oldids": []
+  },
+  "sec-cue-project": {
+   "id": "sec-cue-project",
+   "type": "piece",
+   "name": "CueProject",
+   "kind": "logic",
+   "number": "5.5.1",
+   "parentId": "sec-logic-projects",
+   "children": [],
+   "state": "drafted",
+   "weight": 4,
+   "summary": "",
+   "flags": {
+    "type": "CueProject"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 4,
+   "anchors": [
+    "Cue/Core/Projects.swift:66-128"
+   ]
+  },
+  "sec-projects-types": {
+   "id": "sec-projects-types",
+   "type": "piece",
+   "name": "Projects types",
+   "kind": "logic",
+   "number": "5.5.2",
+   "parentId": "sec-logic-projects",
+   "children": [],
+   "state": "drafted",
+   "weight": 6,
+   "summary": "Smaller types: Portfolio, ProjectNote, ProjectPart.",
+   "flags": {
+    "types": [
+     "Portfolio",
+     "ProjectNote",
+     "ProjectPart"
+    ]
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 6,
+   "anchors": [
+    "Cue/Core/Projects.swift:4-59",
+    "Cue/Core/Projects.swift:61-64",
+    "Cue/Core/Projects.swift:130-158"
+   ]
+  },
+  "sec-logic-app-shell": {
+   "id": "sec-logic-app-shell",
+   "type": "tray",
+   "name": "App shell",
+   "kind": "subtray",
+   "number": "5.6",
+   "parentId": "sec-logic",
+   "children": [
+    "sec-app-delegate",
+    "sec-checks",
+    "sec-connection-checks-checks",
+    "sec-connection-checks-types",
+    "sec-dropdown",
+    "sec-dropdown-types",
+    "sec-entry",
+    "sec-panel",
+    "sec-preview-app-delegate",
+    "sec-provider-checks-checks",
+    "sec-build-scripts"
+   ],
+   "state": "drafted",
+   "weight": 110,
+   "summary": "Process entry, windows, panels, menu bar and self-checks.",
+   "flags": {},
+   "hasText": false,
+   "oldids": []
+  },
+  "sec-app-delegate": {
+   "id": "sec-app-delegate",
+   "type": "piece",
+   "name": "AppDelegate",
+   "kind": "logic",
+   "number": "5.6.1",
+   "parentId": "sec-logic-app-shell",
+   "children": [],
+   "state": "drafted",
+   "weight": 36,
+   "summary": "",
+   "flags": {
+    "type": "AppDelegate"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 36,
+   "anchors": [
+    "Cue/AppDelegate.swift:7-512"
+   ]
+  },
+  "sec-checks": {
+   "id": "sec-checks",
+   "type": "piece",
+   "name": "Checks",
+   "kind": "logic",
+   "number": "5.6.2",
+   "parentId": "sec-logic-app-shell",
+   "children": [],
+   "state": "drafted",
+   "weight": 14,
+   "summary": "",
+   "flags": {
+    "type": "Checks"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 14,
+   "anchors": [
+    "Cue/Checks.swift:4-229"
+   ]
+  },
+  "sec-connection-checks-checks": {
+   "id": "sec-connection-checks-checks",
+   "type": "piece",
+   "name": "ConnectionChecks (Checks)",
+   "kind": "logic",
+   "number": "5.6.3",
+   "parentId": "sec-logic-app-shell",
+   "children": [],
+   "state": "drafted",
+   "weight": 5,
+   "summary": "",
+   "flags": {
+    "extends": "Checks"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 5,
+   "anchors": [
+    "Cue/ConnectionChecks.swift:13-133"
+   ]
+  },
+  "sec-connection-checks-types": {
+   "id": "sec-connection-checks-types",
+   "type": "piece",
+   "name": "ConnectionChecks types",
+   "kind": "logic",
+   "number": "5.6.4",
+   "parentId": "sec-logic-app-shell",
+   "children": [],
+   "state": "drafted",
+   "weight": 1,
+   "summary": "Smaller types: TestCredentials.",
+   "flags": {
+    "types": [
+     "TestCredentials"
+    ]
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 0,
+   "anchors": [
+    "Cue/ConnectionChecks.swift:6-11"
+   ]
+  },
+  "sec-dropdown": {
+   "id": "sec-dropdown",
+   "type": "piece",
+   "name": "Dropdown",
+   "kind": "logic",
+   "number": "5.6.5",
+   "parentId": "sec-logic-app-shell",
+   "children": [],
+   "state": "drafted",
+   "weight": 21,
+   "summary": "",
+   "flags": {
+    "type": "Dropdown"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 21,
+   "anchors": [
+    "Cue/Dropdown.swift:14-252"
+   ]
+  },
+  "sec-dropdown-types": {
+   "id": "sec-dropdown-types",
+   "type": "piece",
+   "name": "Dropdown types",
+   "kind": "logic",
+   "number": "5.6.6",
+   "parentId": "sec-logic-app-shell",
+   "children": [],
+   "state": "drafted",
+   "weight": 2,
+   "summary": "Smaller types: Surface, TouchHost.",
+   "flags": {
+    "types": [
+     "Surface",
+     "TouchHost"
+    ]
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 2,
+   "anchors": [
+    "Cue/Dropdown.swift:4-6",
+    "Cue/Dropdown.swift:7-12"
+   ]
+  },
+  "sec-entry": {
+   "id": "sec-entry",
+   "type": "piece",
+   "name": "Entry",
+   "kind": "logic",
+   "number": "5.6.7",
+   "parentId": "sec-logic-app-shell",
+   "children": [],
+   "state": "drafted",
+   "weight": 2,
+   "summary": "Smaller types: CueApplication.",
+   "flags": {
+    "types": [
+     "CueApplication"
+    ]
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 2,
+   "anchors": [
+    "Cue/Entry.swift:3-26"
+   ]
+  },
+  "sec-panel": {
+   "id": "sec-panel",
+   "type": "piece",
+   "name": "Panel",
+   "kind": "logic",
+   "number": "5.6.8",
+   "parentId": "sec-logic-app-shell",
+   "children": [],
+   "state": "drafted",
+   "weight": 2,
+   "summary": "Smaller types: ScreenPanel.",
+   "flags": {
+    "types": [
+     "ScreenPanel"
+    ]
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 2,
+   "anchors": [
+    "Cue/Panel.swift:3-25"
+   ]
+  },
+  "sec-preview-app-delegate": {
+   "id": "sec-preview-app-delegate",
+   "type": "piece",
+   "name": "Preview (AppDelegate)",
+   "kind": "logic",
+   "number": "5.6.9",
+   "parentId": "sec-logic-app-shell",
+   "children": [],
+   "state": "drafted",
+   "weight": 5,
+   "summary": "",
+   "flags": {
+    "extends": "AppDelegate"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 5,
+   "anchors": [
+    "Cue/Preview.swift:4-151"
+   ]
+  },
+  "sec-provider-checks-checks": {
+   "id": "sec-provider-checks-checks",
+   "type": "piece",
+   "name": "ProviderChecks (Checks)",
+   "kind": "logic",
+   "number": "5.6.10",
+   "parentId": "sec-logic-app-shell",
+   "children": [],
+   "state": "drafted",
+   "weight": 17,
+   "summary": "",
+   "flags": {
+    "extends": "Checks"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 17,
+   "anchors": [
+    "Cue/ProviderChecks.swift:4-330"
+   ]
+  },
+  "sec-build-scripts": {
+   "id": "sec-build-scripts",
+   "type": "piece",
+   "name": "Build scripts",
+   "kind": "logic",
+   "number": "5.6.11",
+   "parentId": "sec-logic-app-shell",
+   "children": [],
+   "state": "drafted",
+   "weight": 5,
+   "summary": "Scripts that build the app icon and package the app.",
+   "flags": {},
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 5,
+   "anchors": [
+    "Scripts/Icon.swift:1-75"
+   ]
+  },
+  "sec-services": {
+   "id": "sec-services",
+   "type": "tray",
+   "name": "Services",
+   "kind": "service",
+   "number": "6",
+   "parentId": "root",
+   "children": [
+    "sec-services-calendars",
+    "sec-services-issue-trackers",
+    "sec-services-accounts-and-access",
+    "sec-services-sync-and-storage",
+    "sec-services-assistant"
+   ],
+   "state": "drafted",
+   "weight": 213,
+   "summary": "Hosts the spec calls out to: calendars, issue trackers, storage, the assistant.",
+   "flags": {},
+   "hasText": false,
+   "oldids": []
+  },
+  "sec-services-calendars": {
+   "id": "sec-services-calendars",
+   "type": "tray",
+   "name": "Calendars",
+   "kind": "subtray",
+   "number": "6.1",
+   "parentId": "sec-services",
+   "children": [
+    "sec-calendar-api",
+    "sec-system-calendar"
+   ],
+   "state": "drafted",
+   "weight": 31,
+   "summary": "Google Calendar and Apple Calendar.",
+   "flags": {},
+   "hasText": false,
+   "oldids": []
+  },
+  "sec-calendar-api": {
+   "id": "sec-calendar-api",
+   "type": "piece",
+   "name": "Calendar API",
+   "kind": "service",
+   "number": "6.1.1",
+   "parentId": "sec-services-calendars",
+   "children": [],
+   "state": "drafted",
+   "weight": 17,
+   "summary": "Types: CalendarAPI, CalendarEntry.",
+   "flags": {
+    "file": "Cue/Services/CalendarAPI.swift"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 17,
+   "anchors": [
+    "Cue/Services/CalendarAPI.swift:1-245"
+   ]
+  },
+  "sec-system-calendar": {
+   "id": "sec-system-calendar",
+   "type": "piece",
+   "name": "System Calendar",
+   "kind": "service",
+   "number": "6.1.2",
+   "parentId": "sec-services-calendars",
+   "children": [],
+   "state": "drafted",
+   "weight": 14,
+   "summary": "Types: SystemCalendar.",
+   "flags": {
+    "file": "Cue/Services/SystemCalendar.swift"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 14,
+   "anchors": [
+    "Cue/Services/SystemCalendar.swift:1-225"
+   ]
+  },
+  "sec-services-issue-trackers": {
+   "id": "sec-services-issue-trackers",
+   "type": "tray",
+   "name": "Issue trackers",
+   "kind": "subtray",
+   "number": "6.2",
+   "parentId": "sec-services",
+   "children": [
+    "sec-linear-api",
+    "sec-todoist-api",
+    "sec-adapters"
+   ],
+   "state": "drafted",
+   "weight": 42,
+   "summary": "Linear, Todoist and the adapters over them.",
+   "flags": {},
+   "hasText": false,
+   "oldids": []
+  },
+  "sec-linear-api": {
+   "id": "sec-linear-api",
+   "type": "piece",
+   "name": "Linear API",
+   "kind": "service",
+   "number": "6.2.1",
+   "parentId": "sec-services-issue-trackers",
+   "children": [],
+   "state": "drafted",
+   "weight": 17,
+   "summary": "Types: LinearAPI.",
+   "flags": {
+    "file": "Cue/Services/LinearAPI.swift"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 17,
+   "anchors": [
+    "Cue/Services/LinearAPI.swift:1-279"
+   ]
+  },
+  "sec-todoist-api": {
+   "id": "sec-todoist-api",
+   "type": "piece",
+   "name": "Todoist API",
+   "kind": "service",
+   "number": "6.2.2",
+   "parentId": "sec-services-issue-trackers",
+   "children": [],
+   "state": "drafted",
+   "weight": 10,
+   "summary": "Types: TodoistAPI.",
+   "flags": {
+    "file": "Cue/Services/TodoistAPI.swift"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 10,
+   "anchors": [
+    "Cue/Services/TodoistAPI.swift:1-146"
+   ]
+  },
+  "sec-adapters": {
+   "id": "sec-adapters",
+   "type": "piece",
+   "name": "Adapters",
+   "kind": "service",
+   "number": "6.2.3",
+   "parentId": "sec-services-issue-trackers",
+   "children": [],
+   "state": "drafted",
+   "weight": 15,
+   "summary": "Types: Adapters, CalendarAPI, CalendarAdapter, CalendarAuthorization, CalendarDirectory, LinearAPI, ProjectAdapter, ProjectData, ProjectReceipt, Storage, SystemCalendar, Wire, WorkspaceRepository.",
+   "flags": {
+    "file": "Cue/Services/Adapters.swift"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 15,
+   "anchors": [
+    "Cue/Services/Adapters.swift:1-154"
+   ]
+  },
+  "sec-services-accounts-and-access": {
+   "id": "sec-services-accounts-and-access",
+   "type": "tray",
+   "name": "Accounts and access",
+   "kind": "subtray",
+   "number": "6.3",
+   "parentId": "sec-services",
+   "children": [
+    "sec-oauth",
+    "sec-access",
+    "sec-connections",
+    "sec-workspaces"
+   ],
+   "state": "drafted",
+   "weight": 63,
+   "summary": "Sign-in, credentials, connections and workspaces.",
+   "flags": {},
+   "hasText": false,
+   "oldids": []
+  },
+  "sec-oauth": {
+   "id": "sec-oauth",
+   "type": "piece",
+   "name": "OAuth",
+   "kind": "service",
+   "number": "6.3.1",
+   "parentId": "sec-services-accounts-and-access",
+   "children": [],
+   "state": "drafted",
+   "weight": 18,
+   "summary": "Types: AuthorizationRequest, OAuthListener, OAuthRegistration.",
+   "flags": {
+    "file": "Cue/Services/OAuth.swift"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 18,
+   "anchors": [
+    "Cue/Services/OAuth.swift:1-289"
+   ]
+  },
+  "sec-access": {
+   "id": "sec-access",
+   "type": "piece",
+   "name": "Access",
+   "kind": "service",
+   "number": "6.3.2",
+   "parentId": "sec-services-accounts-and-access",
+   "children": [],
+   "state": "drafted",
+   "weight": 23,
+   "summary": "Types: APIError, CredentialStore, Data, Dictionary, Grant, NoRedirect, Object, RemoteClient, Vault.",
+   "flags": {
+    "file": "Cue/Services/Access.swift"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 23,
+   "anchors": [
+    "Cue/Services/Access.swift:1-297"
+   ]
+  },
+  "sec-connections": {
+   "id": "sec-connections",
+   "type": "piece",
+   "name": "Connections",
+   "kind": "service",
+   "number": "6.3.3",
+   "parentId": "sec-services-accounts-and-access",
+   "children": [],
+   "state": "drafted",
+   "weight": 19,
+   "summary": "Types: Connections.",
+   "flags": {
+    "file": "Cue/Services/Connections.swift"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 19,
+   "anchors": [
+    "Cue/Services/Connections.swift:1-228"
+   ]
+  },
+  "sec-workspaces": {
+   "id": "sec-workspaces",
+   "type": "piece",
+   "name": "Workspaces",
+   "kind": "service",
+   "number": "6.3.4",
+   "parentId": "sec-services-accounts-and-access",
+   "children": [],
+   "state": "drafted",
+   "weight": 3,
+   "summary": "Types: WorkspaceProfile.",
+   "flags": {
+    "file": "Cue/Services/Workspaces.swift"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 3,
+   "anchors": [
+    "Cue/Services/Workspaces.swift:1-45"
+   ]
+  },
+  "sec-services-sync-and-storage": {
+   "id": "sec-services-sync-and-storage",
+   "type": "tray",
+   "name": "Sync and storage",
+   "kind": "subtray",
+   "number": "6.4",
+   "parentId": "sec-services",
+   "children": [
+    "sec-sync-engine",
+    "sec-storage"
+   ],
+   "state": "drafted",
+   "weight": 34,
+   "summary": "The write queue and the on-disk database.",
+   "flags": {},
+   "hasText": false,
+   "oldids": []
+  },
+  "sec-sync-engine": {
+   "id": "sec-sync-engine",
+   "type": "piece",
+   "name": "Sync Engine",
+   "kind": "service",
+   "number": "6.4.1",
+   "parentId": "sec-services-sync-and-storage",
+   "children": [],
+   "state": "drafted",
+   "weight": 20,
+   "summary": "Types: SyncEngine.",
+   "flags": {
+    "file": "Cue/Services/SyncEngine.swift"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 20,
+   "anchors": [
+    "Cue/Services/SyncEngine.swift:1-336"
+   ]
+  },
+  "sec-storage": {
+   "id": "sec-storage",
+   "type": "piece",
+   "name": "Storage",
+   "kind": "service",
+   "number": "6.4.2",
+   "parentId": "sec-services-sync-and-storage",
+   "children": [],
+   "state": "drafted",
+   "weight": 14,
+   "summary": "Types: Storage.",
+   "flags": {
+    "file": "Cue/Services/Storage.swift"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 14,
+   "anchors": [
+    "Cue/Services/Storage.swift:1-259"
+   ]
+  },
+  "sec-services-assistant": {
+   "id": "sec-services-assistant",
+   "type": "tray",
+   "name": "Assistant",
+   "kind": "subtray",
+   "number": "6.5",
+   "parentId": "sec-services",
+   "children": [
+    "sec-assistant",
+    "sec-assistant-hosts"
+   ],
+   "state": "drafted",
+   "weight": 43,
+   "summary": "Claude Code and Codex as planning assistants.",
+   "flags": {},
+   "hasText": false,
+   "oldids": []
+  },
+  "sec-assistant": {
+   "id": "sec-assistant",
+   "type": "piece",
+   "name": "Assistant",
+   "kind": "service",
+   "number": "6.5.1",
+   "parentId": "sec-services-assistant",
+   "children": [],
+   "state": "drafted",
+   "weight": 27,
+   "summary": "Types: AssistantCLI, Context, ContextServer, Planner.",
+   "flags": {
+    "file": "Cue/Services/Assistant.swift"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 27,
+   "anchors": [
+    "Cue/Services/Assistant.swift:1-349"
+   ]
+  },
+  "sec-assistant-hosts": {
+   "id": "sec-assistant-hosts",
+   "type": "piece",
+   "name": "Assistant Hosts",
+   "kind": "service",
+   "number": "6.5.2",
+   "parentId": "sec-services-assistant",
+   "children": [],
+   "state": "drafted",
+   "weight": 16,
+   "summary": "Types: AssistantAdapter, AssistantCLI, AssistantHost, CLIStatus, ClaudeCodeAdapter, CodexAdapter, Planner, Preferences.",
+   "flags": {
+    "file": "Cue/Services/AssistantHosts.swift"
+   },
+   "hasText": false,
+   "oldids": [],
+   "test": null,
+   "status": "clear",
+   "claimCount": 16,
+   "anchors": [
+    "Cue/Services/AssistantHosts.swift:1-237"
+   ]
+  }
+ },
+ "links": [
+  {
+   "from": "sec-first-run",
+   "to": "sec-welcome",
+   "kind": "passes-through"
+  },
+  {
+   "from": "sec-first-run",
+   "to": "sec-settings-reminders",
+   "kind": "passes-through"
+  },
+  {
+   "from": "sec-first-run",
+   "to": "sec-day",
+   "kind": "passes-through"
+  },
+  {
+   "from": "sec-plan-a-day",
+   "to": "sec-day",
+   "kind": "passes-through"
+  },
+  {
+   "from": "sec-plan-a-day",
+   "to": "sec-block-editor",
+   "kind": "passes-through"
+  },
+  {
+   "from": "sec-plan-a-day",
+   "to": "sec-displacement",
+   "kind": "passes-through"
+  },
+  {
+   "from": "sec-plan-a-day",
+   "to": "sec-review",
+   "kind": "passes-through"
+  },
+  {
+   "from": "sec-plan-a-week",
+   "to": "sec-week",
+   "kind": "passes-through"
+  },
+  {
+   "from": "sec-plan-a-week",
+   "to": "sec-milestone-editor",
+   "kind": "passes-through"
+  },
+  {
+   "from": "sec-plan-a-week",
+   "to": "sec-issue-editor",
+   "kind": "passes-through"
+  },
+  {
+   "from": "sec-plan-a-week",
+   "to": "sec-review",
+   "kind": "passes-through"
+  },
+  {
+   "from": "sec-follow-the-current-block",
+   "to": "sec-edge-glow",
+   "kind": "passes-through"
+  },
+  {
+   "from": "sec-follow-the-current-block",
+   "to": "sec-notch-panel",
+   "kind": "passes-through"
+  },
+  {
+   "from": "sec-finish-and-reflect",
+   "to": "sec-notch-panel",
+   "kind": "passes-through"
+  },
+  {
+   "from": "sec-finish-and-reflect",
+   "to": "sec-reflect",
+   "kind": "passes-through"
+  },
+  {
+   "from": "sec-finish-and-reflect",
+   "to": "sec-history",
+   "kind": "passes-through"
+  },
+  {
+   "from": "sec-connect-a-workspace",
+   "to": "sec-settings-connections",
+   "kind": "passes-through"
+  },
+  {
+   "from": "sec-connect-a-workspace",
+   "to": "sec-sync",
+   "kind": "passes-through"
+  },
+  {
+   "from": "sec-recover-a-changed-or-partial-save",
+   "to": "sec-sync",
+   "kind": "passes-through"
+  },
+  {
+   "from": "sec-recover-a-changed-or-partial-save",
+   "to": "sec-version-review",
+   "kind": "passes-through"
+  },
+  {
+   "from": "sec-explore-a-project",
+   "to": "sec-projects",
+   "kind": "passes-through"
+  },
+  {
+   "from": "sec-explore-a-project",
+   "to": "sec-project-editor",
+   "kind": "passes-through"
+  },
+  {
+   "from": "sec-planner-window",
+   "to": "sec-caption",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-planner-window",
+   "to": "sec-cue-mark",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-planner-window",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-planner-window",
+   "to": "sec-day",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-planner-window",
+   "to": "sec-history",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-planner-window",
+   "to": "sec-timeline-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-planner-window",
+   "to": "sec-moment",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-planner-window",
+   "to": "sec-planner-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-planner-window",
+   "to": "sec-planner",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-planner-window",
+   "to": "sec-projects-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-planner-window",
+   "to": "sec-project-picker",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-planner-window",
+   "to": "sec-projects",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-planner-window",
+   "to": "sec-reflect",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-planner-window",
+   "to": "sec-rule",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-planner-window",
+   "to": "sec-settings-frame",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-planner-window",
+   "to": "sec-sync",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-planner-window",
+   "to": "sec-tag",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-planner-window",
+   "to": "sec-tap",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-planner-window",
+   "to": "sec-week",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-projects",
+   "to": "sec-cue-project",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-projects",
+   "to": "sec-planner",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-projects",
+   "to": "sec-project-detail",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-projects",
+   "to": "sec-tap",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-day",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-day",
+   "to": "sec-block-card",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-day",
+   "to": "sec-caption",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-day",
+   "to": "sec-note",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-day",
+   "to": "sec-planner",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-day",
+   "to": "sec-tag",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-day",
+   "to": "sec-tap",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-day",
+   "to": "sec-timeline",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-week",
+   "to": "sec-caption",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-week",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-week",
+   "to": "sec-issue-row",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-week",
+   "to": "sec-note",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-week",
+   "to": "sec-planner",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-week",
+   "to": "sec-tag",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-week",
+   "to": "sec-tap",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-week",
+   "to": "sec-week-row",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-reflect",
+   "to": "sec-caption",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-reflect",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-reflect",
+   "to": "sec-empty",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-reflect",
+   "to": "sec-markdown-diff",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-reflect",
+   "to": "sec-note",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-reflect",
+   "to": "sec-planner",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-reflect",
+   "to": "sec-tag",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-reflect",
+   "to": "sec-tap",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-history",
+   "to": "sec-empty",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-history",
+   "to": "sec-note",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-history",
+   "to": "sec-planner",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-history",
+   "to": "sec-report-status",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-history",
+   "to": "sec-rule",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-history",
+   "to": "sec-tag",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-history",
+   "to": "sec-tap",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-sync",
+   "to": "sec-empty",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-sync",
+   "to": "sec-note",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-sync",
+   "to": "sec-planner",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-sync",
+   "to": "sec-tag",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-sync",
+   "to": "sec-tap",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-settings-frame",
+   "to": "sec-assistant-settings",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-settings-frame",
+   "to": "sec-caption",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-settings-frame",
+   "to": "sec-settings-connections",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-settings-frame",
+   "to": "sec-cue-mark",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-settings-frame",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-settings-frame",
+   "to": "sec-note",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-settings-frame",
+   "to": "sec-planner",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-settings-frame",
+   "to": "sec-rule",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-settings-frame",
+   "to": "sec-tag",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-settings-frame",
+   "to": "sec-tap",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-settings-connections",
+   "to": "sec-assistant-settings",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-settings-connections",
+   "to": "sec-calendar-choices",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-settings-connections",
+   "to": "sec-access",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-settings-connections",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-settings-connections",
+   "to": "sec-note",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-settings-connections",
+   "to": "sec-oauth",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-settings-connections",
+   "to": "sec-planner",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-settings-connections",
+   "to": "sec-project-choices",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-settings-connections",
+   "to": "sec-rule",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-settings-connections",
+   "to": "sec-sign-in-progress",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-settings-connections",
+   "to": "sec-tag",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-settings-connections",
+   "to": "sec-tap",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-settings-connections",
+   "to": "sec-workspace-picker",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-version-review",
+   "to": "sec-caption",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-version-review",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-version-review",
+   "to": "sec-note",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-version-review",
+   "to": "sec-planner",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-version-review",
+   "to": "sec-rule",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-version-review",
+   "to": "sec-sheet-title",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-version-review",
+   "to": "sec-tap",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-project-editor",
+   "to": "sec-cue-project",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-project-editor",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-project-editor",
+   "to": "sec-form-row",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-project-editor",
+   "to": "sec-note",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-project-editor",
+   "to": "sec-planner",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-project-editor",
+   "to": "sec-projects-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-project-editor",
+   "to": "sec-sheet-title",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-project-editor",
+   "to": "sec-tap",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-block-editor",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-block-editor",
+   "to": "sec-form-row",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-block-editor",
+   "to": "sec-planner",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-block-editor",
+   "to": "sec-sheet-title",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-block-editor",
+   "to": "sec-tag",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-block-editor",
+   "to": "sec-tap",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-issue-editor",
+   "to": "sec-caption",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-issue-editor",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-issue-editor",
+   "to": "sec-form-row",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-issue-editor",
+   "to": "sec-note",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-issue-editor",
+   "to": "sec-planner",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-issue-editor",
+   "to": "sec-sheet-title",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-issue-editor",
+   "to": "sec-tap",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-issue-editor",
+   "to": "sec-workspace",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-milestone-editor",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-milestone-editor",
+   "to": "sec-form-row",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-milestone-editor",
+   "to": "sec-note",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-milestone-editor",
+   "to": "sec-planner",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-milestone-editor",
+   "to": "sec-sheet-title",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-milestone-editor",
+   "to": "sec-tap",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-review",
+   "to": "sec-caption",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-review",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-review",
+   "to": "sec-note",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-review",
+   "to": "sec-planner",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-review",
+   "to": "sec-planning-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-review",
+   "to": "sec-rule",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-review",
+   "to": "sec-sheet-title",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-review",
+   "to": "sec-tap",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-displacement",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-displacement",
+   "to": "sec-note",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-displacement",
+   "to": "sec-planner",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-displacement",
+   "to": "sec-sheet-title",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-displacement",
+   "to": "sec-tap",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-welcome",
+   "to": "sec-cue-mark",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-welcome",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-welcome",
+   "to": "sec-form-row",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-welcome",
+   "to": "sec-timeline-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-welcome",
+   "to": "sec-note",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-welcome",
+   "to": "sec-planner-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-welcome",
+   "to": "sec-planner",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-welcome",
+   "to": "sec-tap",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-help",
+   "to": "sec-note",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-help",
+   "to": "sec-planner",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-help",
+   "to": "sec-sheet-title",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-notch-panel",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-notch-panel",
+   "to": "sec-timeline-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-notch-panel",
+   "to": "sec-moment",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-notch-panel",
+   "to": "sec-workspace",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-tap",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-caption",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-tag",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-note",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-form-row",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-empty",
+   "to": "sec-note",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-empty",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-assistant-settings",
+   "to": "sec-assistant-hosts",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-assistant-settings",
+   "to": "sec-host-row",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-assistant-settings",
+   "to": "sec-note",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-assistant-settings",
+   "to": "sec-planner",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-assistant-settings",
+   "to": "sec-rule",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-assistant-settings",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-host-row",
+   "to": "sec-assistant-hosts",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-host-row",
+   "to": "sec-note",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-host-row",
+   "to": "sec-planner",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-host-row",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-host-row",
+   "to": "sec-tap",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-sign-in-progress",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-sign-in-progress",
+   "to": "sec-note",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-sign-in-progress",
+   "to": "sec-planner",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-sign-in-progress",
+   "to": "sec-tap",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-workspace-picker",
+   "to": "sec-note",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-workspace-picker",
+   "to": "sec-planner",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-workspace-picker",
+   "to": "sec-tap",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-workspace-picker",
+   "to": "sec-workspaces",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-calendar-choices",
+   "to": "sec-note",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-calendar-choices",
+   "to": "sec-planner",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-calendar-choices",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-calendar-choices",
+   "to": "sec-tap",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-project-choices",
+   "to": "sec-note",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-project-choices",
+   "to": "sec-planner",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-block-card",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-block-card",
+   "to": "sec-planner",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-block-card",
+   "to": "sec-tag",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-block-card",
+   "to": "sec-tap",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-timeline",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-timeline",
+   "to": "sec-caption",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-timeline",
+   "to": "sec-planner",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-timeline",
+   "to": "sec-rule",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-timeline",
+   "to": "sec-tag",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-timeline",
+   "to": "sec-tap",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-project-picker",
+   "to": "sec-caption",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-project-picker",
+   "to": "sec-planner",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-project-picker",
+   "to": "sec-projects-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-project-picker",
+   "to": "sec-tap",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-project-detail",
+   "to": "sec-caption",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-project-detail",
+   "to": "sec-cue-project",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-project-detail",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-project-detail",
+   "to": "sec-planner",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-project-detail",
+   "to": "sec-projects-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-project-detail",
+   "to": "sec-project-triangle",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-project-detail",
+   "to": "sec-rule",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-project-detail",
+   "to": "sec-tag",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-project-detail",
+   "to": "sec-tap",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-markdown-diff",
+   "to": "sec-note",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-markdown-diff",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-report-status",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-report-status",
+   "to": "sec-planner",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-report-status",
+   "to": "sec-tap",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-week-row",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-week-row",
+   "to": "sec-issue-row",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-week-row",
+   "to": "sec-note",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-week-row",
+   "to": "sec-planner",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-week-row",
+   "to": "sec-rule",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-week-row",
+   "to": "sec-tag",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-week-row",
+   "to": "sec-tap",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-issue-row",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-issue-row",
+   "to": "sec-planner",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-issue-row",
+   "to": "sec-tag",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-notch-button-background",
+   "to": "sec-assistant",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-project-triangle",
+   "to": "sec-cue-mark",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-project-triangle",
+   "to": "sec-cue-project",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-project-triangle",
+   "to": "sec-projects-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-project-triangle",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-sheet-title",
+   "to": "sec-planner",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-sheet-title",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-sheet-title",
+   "to": "sec-tap",
+   "kind": "contains"
+  },
+  {
+   "from": "sec-sections",
+   "to": "sec-projects",
+   "kind": "navigates-to"
+  },
+  {
+   "from": "sec-sections",
+   "to": "sec-day",
+   "kind": "navigates-to"
+  },
+  {
+   "from": "sec-sections",
+   "to": "sec-week",
+   "kind": "navigates-to"
+  },
+  {
+   "from": "sec-sections",
+   "to": "sec-reflect",
+   "kind": "navigates-to"
+  },
+  {
+   "from": "sec-sections",
+   "to": "sec-history",
+   "kind": "navigates-to"
+  },
+  {
+   "from": "sec-sections",
+   "to": "sec-settings-frame",
+   "kind": "navigates-to"
+  },
+  {
+   "from": "sec-sections",
+   "to": "sec-sync",
+   "kind": "navigates-to"
+  },
+  {
+   "from": "sec-sheets",
+   "to": "sec-version-review",
+   "kind": "navigates-to"
+  },
+  {
+   "from": "sec-sheets",
+   "to": "sec-project-editor",
+   "kind": "navigates-to"
+  },
+  {
+   "from": "sec-sheets",
+   "to": "sec-block-editor",
+   "kind": "navigates-to"
+  },
+  {
+   "from": "sec-sheets",
+   "to": "sec-issue-editor",
+   "kind": "navigates-to"
+  },
+  {
+   "from": "sec-sheets",
+   "to": "sec-milestone-editor",
+   "kind": "navigates-to"
+  },
+  {
+   "from": "sec-sheets",
+   "to": "sec-review",
+   "kind": "navigates-to"
+  },
+  {
+   "from": "sec-sheets",
+   "to": "sec-displacement",
+   "kind": "navigates-to"
+  },
+  {
+   "from": "sec-sheets",
+   "to": "sec-welcome",
+   "kind": "navigates-to"
+  },
+  {
+   "from": "sec-sheets",
+   "to": "sec-help",
+   "kind": "navigates-to"
+  },
+  {
+   "from": "sec-settings-tabs",
+   "to": "sec-settings-connections",
+   "kind": "navigates-to"
+  },
+  {
+   "from": "sec-app-delegate",
+   "to": "sec-adapters",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-app-delegate",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-app-delegate",
+   "to": "sec-checks",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-app-delegate",
+   "to": "sec-dropdown",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-app-delegate",
+   "to": "sec-timeline-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-app-delegate",
+   "to": "sec-moment",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-app-delegate",
+   "to": "sec-planner",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-app-delegate",
+   "to": "sec-access",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-app-delegate",
+   "to": "sec-sync-engine",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-app-delegate",
+   "to": "sec-workspace",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-app-delegate",
+   "to": "sec-workspaces",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-checks",
+   "to": "sec-assistant-hosts",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-checks",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-checks",
+   "to": "sec-cue-project",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-checks",
+   "to": "sec-timeline-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-checks",
+   "to": "sec-moment",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-checks",
+   "to": "sec-planner",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-checks",
+   "to": "sec-projects-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-checks",
+   "to": "sec-adapters",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-checks",
+   "to": "sec-workspace",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-connection-checks-types",
+   "to": "sec-access",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-connection-checks-types",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-checks",
+   "to": "sec-connections",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-checks",
+   "to": "sec-access",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-checks",
+   "to": "sec-reconciliation-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-checks",
+   "to": "sec-oauth",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-checks",
+   "to": "sec-connection-checks-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-domain-types",
+   "to": "sec-assistant-hosts",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-workspace",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-workspace",
+   "to": "sec-projects-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-domain-types",
+   "to": "sec-access",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-planner-types",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-planner-types",
+   "to": "sec-cue-project",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-planner-types",
+   "to": "sec-projects-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-planner-types",
+   "to": "sec-planning-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-planner-types",
+   "to": "sec-workspace",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-planner",
+   "to": "sec-assistant-hosts",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-planner",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-planner",
+   "to": "sec-planner-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-planner",
+   "to": "sec-oauth",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-planner",
+   "to": "sec-planning-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-planner",
+   "to": "sec-workspace",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-planner",
+   "to": "sec-workspaces",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-planning-types",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-workspace",
+   "to": "sec-planning-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-projects-types",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-cue-project",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-cue-project",
+   "to": "sec-projects-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-projects-types",
+   "to": "sec-cue-project",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-planner",
+   "to": "sec-cue-project",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-planner",
+   "to": "sec-projects-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-reconciliation-types",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-reconciliation-types",
+   "to": "sec-adapters",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-workspace",
+   "to": "sec-adapters",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-workspace",
+   "to": "sec-reconciliation-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-moment",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-moment",
+   "to": "sec-workspace",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-timeline-types",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-timeline-types",
+   "to": "sec-workspace",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-dropdown",
+   "to": "sec-timeline-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-dropdown",
+   "to": "sec-moment",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-dropdown",
+   "to": "sec-panel",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-dropdown",
+   "to": "sec-dropdown-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-dropdown",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-dropdown",
+   "to": "sec-workspace",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-entry",
+   "to": "sec-app-delegate",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-entry",
+   "to": "sec-assistant",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-entry",
+   "to": "sec-assistant-hosts",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-checks",
+   "to": "sec-sync-engine",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-access",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-reconciliation-types",
+   "to": "sec-access",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-access",
+   "to": "sec-oauth",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-adapters",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-adapters",
+   "to": "sec-workspace",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-adapters",
+   "to": "sec-reconciliation-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-adapters",
+   "to": "sec-access",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-adapters",
+   "to": "sec-calendar-api",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-adapters",
+   "to": "sec-linear-api",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-adapters",
+   "to": "sec-system-calendar",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-adapters",
+   "to": "sec-todoist-api",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-adapters",
+   "to": "sec-workspaces",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-calendar-api",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-calendar-api",
+   "to": "sec-adapters",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-calendar-api",
+   "to": "sec-reconciliation-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-calendar-api",
+   "to": "sec-access",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-calendar-api",
+   "to": "sec-workspace",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-system-calendar",
+   "to": "sec-adapters",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-system-calendar",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-system-calendar",
+   "to": "sec-access",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-linear-api",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-linear-api",
+   "to": "sec-adapters",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-linear-api",
+   "to": "sec-workspace",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-assistant",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-assistant",
+   "to": "sec-planner",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-assistant",
+   "to": "sec-access",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-assistant",
+   "to": "sec-assistant-hosts",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-planner",
+   "to": "sec-assistant",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-planner",
+   "to": "sec-access",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-planner",
+   "to": "sec-reconciliation-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-assistant-hosts",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-assistant-hosts",
+   "to": "sec-access",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-assistant-hosts",
+   "to": "sec-assistant",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-calendar-api",
+   "to": "sec-assistant",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-calendar-api",
+   "to": "sec-workspaces",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-connections",
+   "to": "sec-adapters",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-connections",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-connections",
+   "to": "sec-access",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-connections",
+   "to": "sec-planner",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-linear-api",
+   "to": "sec-access",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-oauth",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-oauth",
+   "to": "sec-access",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-sync-engine",
+   "to": "sec-access",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-sync-engine",
+   "to": "sec-adapters",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-sync-engine",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-sync-engine",
+   "to": "sec-connections",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-sync-engine",
+   "to": "sec-planner",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-sync-engine",
+   "to": "sec-workspace",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-system-calendar",
+   "to": "sec-reconciliation-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-system-calendar",
+   "to": "sec-assistant",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-system-calendar",
+   "to": "sec-workspace",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-system-calendar",
+   "to": "sec-workspaces",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-todoist-api",
+   "to": "sec-access",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-todoist-api",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-todoist-api",
+   "to": "sec-adapters",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-todoist-api",
+   "to": "sec-workspace",
+   "kind": "calls"
+  },
+  {
+   "from": "sec-workspaces",
+   "to": "sec-domain-types",
+   "kind": "calls"
+  }
+ ],
+ "aliases": {},
+ "inbox": []
+}

@@ -1,0 +1,44 @@
+{
+  "id": "sec-edge-glow",
+  "type": "piece",
+  "name": "Edge glow",
+  "kind": "screen",
+  "summary": "The coloured band and wisps along the display edges that track the current block's deadline.",
+  "claims": [
+    "clm_a638558304e5",
+    "clm_1782cc2b9149",
+    "clm_5c87402d3e42",
+    "clm_3cebe94298a7",
+    "clm_d2e9ac05ec7f",
+    "clm_02c65c065782",
+    "clm_1842f71794c0",
+    "clm_a50cd242bbc3",
+    "clm_0cbdb0bc02dc",
+    "clm_244d3fcbaed5",
+    "clm_d48c45783208",
+    "clm_91337bccd215"
+  ],
+  "anchors": [
+    "Cue/Aura.swift:6-146"
+  ],
+  "intent": [],
+  "weight": 12,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-screens-notch",
+  "oldids": [],
+  "flags": {},
+  "test": null,
+  "createdBy": "dec_01MA407N0205XMV96V56CV276C",
+  "number": "3.4.2",
+  "links": {
+    "out": [],
+    "in": [
+      {
+        "from": "sec-follow-the-current-block",
+        "to": "sec-edge-glow",
+        "kind": "passes-through"
+      }
+    ]
+  }
+}

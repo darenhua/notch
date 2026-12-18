@@ -1,0 +1,143 @@
+{
+  "id": "sec-adapters",
+  "type": "piece",
+  "name": "Adapters",
+  "kind": "service",
+  "summary": "Types: Adapters, CalendarAPI, CalendarAdapter, CalendarAuthorization, CalendarDirectory, LinearAPI, ProjectAdapter, ProjectData, ProjectReceipt, Storage, SystemCalendar, Wire, WorkspaceRepository.",
+  "claims": [
+    "clm_a86e22ed89c5",
+    "clm_6c38428cceff",
+    "clm_1f20bd3b6261",
+    "clm_10204d43538a",
+    "clm_b27ee56ad725",
+    "clm_018f20e42cf7",
+    "clm_7e10c9091b90",
+    "clm_9e0ba3fec28d",
+    "clm_4f0c40ae4241",
+    "clm_c09918864162",
+    "clm_0d7c186dccb6",
+    "clm_c34c9399ad9c",
+    "clm_ba85dc8fd418",
+    "clm_5559443d5cd4",
+    "clm_b08e2b9305b6"
+  ],
+  "anchors": [
+    "Cue/Services/Adapters.swift:1-154"
+  ],
+  "intent": [
+    "doc:README.md:37-40",
+    "doc:Specs/Projects/01-functional-core.md:222-222"
+  ],
+  "weight": 15,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-services-issue-trackers",
+  "oldids": [],
+  "flags": {
+    "file": "Cue/Services/Adapters.swift"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407NRES97RCKFS57ZSGG8P",
+  "number": "6.2.3",
+  "links": {
+    "out": [
+      {
+        "from": "sec-adapters",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-adapters",
+        "to": "sec-workspace",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-adapters",
+        "to": "sec-reconciliation-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-adapters",
+        "to": "sec-access",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-adapters",
+        "to": "sec-calendar-api",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-adapters",
+        "to": "sec-linear-api",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-adapters",
+        "to": "sec-system-calendar",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-adapters",
+        "to": "sec-todoist-api",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-adapters",
+        "to": "sec-workspaces",
+        "kind": "calls"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-app-delegate",
+        "to": "sec-adapters",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-checks",
+        "to": "sec-adapters",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-reconciliation-types",
+        "to": "sec-adapters",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-workspace",
+        "to": "sec-adapters",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-calendar-api",
+        "to": "sec-adapters",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-system-calendar",
+        "to": "sec-adapters",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-linear-api",
+        "to": "sec-adapters",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-connections",
+        "to": "sec-adapters",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-sync-engine",
+        "to": "sec-adapters",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-todoist-api",
+        "to": "sec-adapters",
+        "kind": "calls"
+      }
+    ]
+  }
+}

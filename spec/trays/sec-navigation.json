@@ -1,0 +1,24 @@
+{
+  "id": "sec-navigation",
+  "type": "tray",
+  "name": "Navigation",
+  "kind": "navigation",
+  "summary": "The places a user can be and how they move between them.",
+  "children": [
+    "sec-sections",
+    "sec-sheets",
+    "sec-settings-tabs",
+    "sec-notch-entry-points",
+    "sec-menu-bar-menu"
+  ],
+  "parentId": "root",
+  "state": "drafted",
+  "oldids": [],
+  "flags": {},
+  "createdBy": "dec_01MA407MN76AWT2BMSR9Q5EY2Z",
+  "number": "1",
+  "links": {
+    "out": [],
+    "in": []
+  }
+}

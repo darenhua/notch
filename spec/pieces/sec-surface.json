@@ -1,0 +1,30 @@
+{
+  "id": "sec-surface",
+  "type": "piece",
+  "name": "Surface",
+  "kind": "component",
+  "summary": "The shared surface modifier: inset, fill and corner radius.",
+  "claims": [
+    "clm_50de4c0ff5f1",
+    "clm_5ee15567d4d8",
+    "clm_e891f4ebccd4"
+  ],
+  "anchors": [
+    "Cue/Views/Components.swift:137-151",
+    "Cue/Views/Components.swift:293-308"
+  ],
+  "intent": [],
+  "weight": 3,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-design-system-foundations",
+  "oldids": [],
+  "flags": {},
+  "test": null,
+  "createdBy": "dec_01MA407N64VJBFH2QC8NMNXG9N",
+  "number": "4.1.4",
+  "links": {
+    "out": [],
+    "in": []
+  }
+}

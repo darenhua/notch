@@ -1,0 +1,174 @@
+{
+  "id": "sec-tap",
+  "type": "piece",
+  "name": "Tap",
+  "kind": "component",
+  "summary": "",
+  "claims": [],
+  "anchors": [
+    "Cue/Views/Components.swift:68-92"
+  ],
+  "intent": [],
+  "weight": 1,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-design-system-controls",
+  "oldids": [],
+  "flags": {
+    "view": "Tap"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407N64VJBFH2QC8NMNXG9N",
+  "number": "4.2.2",
+  "links": {
+    "out": [
+      {
+        "from": "sec-tap",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-planner-window",
+        "to": "sec-tap",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-projects",
+        "to": "sec-tap",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-day",
+        "to": "sec-tap",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-week",
+        "to": "sec-tap",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-reflect",
+        "to": "sec-tap",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-history",
+        "to": "sec-tap",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-sync",
+        "to": "sec-tap",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-settings-frame",
+        "to": "sec-tap",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-settings-connections",
+        "to": "sec-tap",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-version-review",
+        "to": "sec-tap",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-project-editor",
+        "to": "sec-tap",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-block-editor",
+        "to": "sec-tap",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-issue-editor",
+        "to": "sec-tap",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-milestone-editor",
+        "to": "sec-tap",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-review",
+        "to": "sec-tap",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-displacement",
+        "to": "sec-tap",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-welcome",
+        "to": "sec-tap",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-host-row",
+        "to": "sec-tap",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-sign-in-progress",
+        "to": "sec-tap",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-workspace-picker",
+        "to": "sec-tap",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-calendar-choices",
+        "to": "sec-tap",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-block-card",
+        "to": "sec-tap",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-timeline",
+        "to": "sec-tap",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-project-picker",
+        "to": "sec-tap",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-project-detail",
+        "to": "sec-tap",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-report-status",
+        "to": "sec-tap",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-week-row",
+        "to": "sec-tap",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-sheet-title",
+        "to": "sec-tap",
+        "kind": "contains"
+      }
+    ]
+  }
+}

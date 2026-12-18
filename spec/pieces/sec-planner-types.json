@@ -1,0 +1,77 @@
+{
+  "id": "sec-planner-types",
+  "type": "piece",
+  "name": "Planner types",
+  "kind": "logic",
+  "summary": "Smaller types: DraftSnapshot, Page, Sheet.",
+  "claims": [
+    "clm_1a3d7ed74f85"
+  ],
+  "anchors": [
+    "Cue/Core/Planner.swift:3-22",
+    "Cue/Core/Planner.swift:23-45",
+    "Cue/Core/Planner.swift:47-60"
+  ],
+  "intent": [],
+  "weight": 1,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-logic-planner",
+  "oldids": [],
+  "flags": {
+    "types": [
+      "DraftSnapshot",
+      "Page",
+      "Sheet"
+    ]
+  },
+  "test": null,
+  "createdBy": "dec_01MA407NJ00P0H9B52JTPMZTDD",
+  "number": "5.2.2",
+  "links": {
+    "out": [
+      {
+        "from": "sec-planner-types",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-planner-types",
+        "to": "sec-cue-project",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-planner-types",
+        "to": "sec-projects-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-planner-types",
+        "to": "sec-planning-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-planner-types",
+        "to": "sec-workspace",
+        "kind": "calls"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-planner-window",
+        "to": "sec-planner-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-welcome",
+        "to": "sec-planner-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-planner",
+        "to": "sec-planner-types",
+        "kind": "calls"
+      }
+    ]
+  }
+}

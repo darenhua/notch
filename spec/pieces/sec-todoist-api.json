@@ -1,0 +1,65 @@
+{
+  "id": "sec-todoist-api",
+  "type": "piece",
+  "name": "Todoist API",
+  "kind": "service",
+  "summary": "Types: TodoistAPI.",
+  "claims": [
+    "clm_ea86b3f0de9f",
+    "clm_d84b225d9c78",
+    "clm_31f1c6e09b79",
+    "clm_69b0dcf6611a",
+    "clm_e7caf48b1f9e",
+    "clm_cbbd258f9b4a",
+    "clm_da4fc634262c",
+    "clm_37f8614b2e16",
+    "clm_77373ba2a460",
+    "clm_76b2afcb7797"
+  ],
+  "anchors": [
+    "Cue/Services/TodoistAPI.swift:1-146"
+  ],
+  "intent": [],
+  "weight": 10,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-services-issue-trackers",
+  "oldids": [],
+  "flags": {
+    "file": "Cue/Services/TodoistAPI.swift"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407NRES97RCKFS57ZSGG8P",
+  "number": "6.2.2",
+  "links": {
+    "out": [
+      {
+        "from": "sec-todoist-api",
+        "to": "sec-access",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-todoist-api",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-todoist-api",
+        "to": "sec-adapters",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-todoist-api",
+        "to": "sec-workspace",
+        "kind": "calls"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-adapters",
+        "to": "sec-todoist-api",
+        "kind": "calls"
+      }
+    ]
+  }
+}

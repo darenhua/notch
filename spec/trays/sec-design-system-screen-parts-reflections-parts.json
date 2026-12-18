@@ -1,0 +1,21 @@
+{
+  "id": "sec-design-system-screen-parts-reflections-parts",
+  "type": "tray",
+  "name": "Reflections parts",
+  "kind": "subtray",
+  "summary": "Components private to ReflectionViews.swift.",
+  "children": [
+    "sec-markdown-diff",
+    "sec-report-status"
+  ],
+  "parentId": "sec-design-system-screen-parts",
+  "state": "drafted",
+  "oldids": [],
+  "flags": {},
+  "createdBy": "dec_01MA407N64VJBFH2QC8NMNXG9N",
+  "number": "4.3.5",
+  "links": {
+    "out": [],
+    "in": []
+  }
+}

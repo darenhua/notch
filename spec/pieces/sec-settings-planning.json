@@ -1,0 +1,30 @@
+{
+  "id": "sec-settings-planning",
+  "type": "piece",
+  "name": "Settings › Planning",
+  "kind": "screen",
+  "summary": "The Planning tab of Settings.",
+  "claims": [
+    "clm_041eb500bab9",
+    "clm_1d8cb30d8515"
+  ],
+  "anchors": [
+    "Cue/Views/Routing.swift:86-126"
+  ],
+  "intent": [
+    "doc:README.md:15-15"
+  ],
+  "weight": 2,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-screens-settings",
+  "oldids": [],
+  "flags": {},
+  "test": null,
+  "createdBy": "dec_01MA407N0205XMV96V56CV276C",
+  "number": "3.2.4",
+  "links": {
+    "out": [],
+    "in": []
+  }
+}

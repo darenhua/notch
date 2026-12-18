@@ -1,0 +1,48 @@
+{
+  "id": "sec-entry",
+  "type": "piece",
+  "name": "Entry",
+  "kind": "logic",
+  "summary": "Smaller types: CueApplication.",
+  "claims": [
+    "clm_da7ca710ef58",
+    "clm_b1e0a56ee8af"
+  ],
+  "anchors": [
+    "Cue/Entry.swift:3-26"
+  ],
+  "intent": [],
+  "weight": 2,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-logic-app-shell",
+  "oldids": [],
+  "flags": {
+    "types": [
+      "CueApplication"
+    ]
+  },
+  "test": null,
+  "createdBy": "dec_01MA407NJ00P0H9B52JTPMZTDD",
+  "number": "5.6.7",
+  "links": {
+    "out": [
+      {
+        "from": "sec-entry",
+        "to": "sec-app-delegate",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-entry",
+        "to": "sec-assistant",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-entry",
+        "to": "sec-assistant-hosts",
+        "kind": "calls"
+      }
+    ],
+    "in": []
+  }
+}

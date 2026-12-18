@@ -1,0 +1,86 @@
+{
+  "id": "sec-sheets",
+  "type": "piece",
+  "name": "Sheets",
+  "kind": "navigation",
+  "summary": "Modal sheets over the main window: changed, project, block, review, issue, milestone, overlap, welcome, help.",
+  "claims": [
+    "clm_8d7611f143a0"
+  ],
+  "anchors": [
+    "Cue/Core/Planner.swift:23-45",
+    "Cue/Views/Sheets.swift:3-27"
+  ],
+  "intent": [],
+  "weight": 1,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-navigation",
+  "oldids": [],
+  "flags": {
+    "cases": [
+      "changed",
+      "project",
+      "block",
+      "review",
+      "issue",
+      "milestone",
+      "overlap",
+      "welcome",
+      "help"
+    ]
+  },
+  "test": null,
+  "createdBy": "dec_01MA407MTNJTR2BH5TT7ESHYQD",
+  "number": "1.2",
+  "links": {
+    "out": [
+      {
+        "from": "sec-sheets",
+        "to": "sec-version-review",
+        "kind": "navigates-to"
+      },
+      {
+        "from": "sec-sheets",
+        "to": "sec-project-editor",
+        "kind": "navigates-to"
+      },
+      {
+        "from": "sec-sheets",
+        "to": "sec-block-editor",
+        "kind": "navigates-to"
+      },
+      {
+        "from": "sec-sheets",
+        "to": "sec-issue-editor",
+        "kind": "navigates-to"
+      },
+      {
+        "from": "sec-sheets",
+        "to": "sec-milestone-editor",
+        "kind": "navigates-to"
+      },
+      {
+        "from": "sec-sheets",
+        "to": "sec-review",
+        "kind": "navigates-to"
+      },
+      {
+        "from": "sec-sheets",
+        "to": "sec-displacement",
+        "kind": "navigates-to"
+      },
+      {
+        "from": "sec-sheets",
+        "to": "sec-welcome",
+        "kind": "navigates-to"
+      },
+      {
+        "from": "sec-sheets",
+        "to": "sec-help",
+        "kind": "navigates-to"
+      }
+    ],
+    "in": []
+  }
+}

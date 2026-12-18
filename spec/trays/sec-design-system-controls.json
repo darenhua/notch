@@ -1,0 +1,27 @@
+{
+  "id": "sec-design-system-controls",
+  "type": "tray",
+  "name": "Controls",
+  "kind": "subtray",
+  "summary": "Shared controls every screen uses.",
+  "children": [
+    "sec-cue-mark",
+    "sec-tap",
+    "sec-caption",
+    "sec-tag",
+    "sec-note",
+    "sec-rule",
+    "sec-form-row",
+    "sec-empty"
+  ],
+  "parentId": "sec-design-system",
+  "state": "drafted",
+  "oldids": [],
+  "flags": {},
+  "createdBy": "dec_01MA407N64VJBFH2QC8NMNXG9N",
+  "number": "4.2",
+  "links": {
+    "out": [],
+    "in": []
+  }
+}

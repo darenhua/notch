@@ -1,0 +1,21 @@
+{
+  "id": "sec-services-assistant",
+  "type": "tray",
+  "name": "Assistant",
+  "kind": "subtray",
+  "summary": "Claude Code and Codex as planning assistants.",
+  "children": [
+    "sec-assistant",
+    "sec-assistant-hosts"
+  ],
+  "parentId": "sec-services",
+  "state": "drafted",
+  "oldids": [],
+  "flags": {},
+  "createdBy": "dec_01MA407NRES97RCKFS57ZSGG8P",
+  "number": "6.5",
+  "links": {
+    "out": [],
+    "in": []
+  }
+}

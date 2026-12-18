@@ -1,0 +1,77 @@
+{
+  "id": "sec-timeline-types",
+  "type": "piece",
+  "name": "Timeline types",
+  "kind": "logic",
+  "summary": "Smaller types: Fixtures, Hue.",
+  "claims": [
+    "clm_c84afb821d1c",
+    "clm_51410337328f",
+    "clm_7633ed1f4f61"
+  ],
+  "anchors": [
+    "Cue/Core/Timeline.swift:4-30",
+    "Cue/Core/Timeline.swift:95-143"
+  ],
+  "intent": [],
+  "weight": 3,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-logic-planning-and-timeline",
+  "oldids": [],
+  "flags": {
+    "types": [
+      "Fixtures",
+      "Hue"
+    ]
+  },
+  "test": null,
+  "createdBy": "dec_01MA407NJ00P0H9B52JTPMZTDD",
+  "number": "5.3.4",
+  "links": {
+    "out": [
+      {
+        "from": "sec-timeline-types",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-timeline-types",
+        "to": "sec-workspace",
+        "kind": "calls"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-planner-window",
+        "to": "sec-timeline-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-welcome",
+        "to": "sec-timeline-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-notch-panel",
+        "to": "sec-timeline-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-app-delegate",
+        "to": "sec-timeline-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-checks",
+        "to": "sec-timeline-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-dropdown",
+        "to": "sec-timeline-types",
+        "kind": "calls"
+      }
+    ]
+  }
+}

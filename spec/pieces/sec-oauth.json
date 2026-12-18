@@ -1,0 +1,78 @@
+{
+  "id": "sec-oauth",
+  "type": "piece",
+  "name": "OAuth",
+  "kind": "service",
+  "summary": "Types: AuthorizationRequest, OAuthListener, OAuthRegistration.",
+  "claims": [
+    "clm_d189e9bb2d15",
+    "clm_19a7849df439",
+    "clm_76ad12e4a58d",
+    "clm_8fe8edca49c0",
+    "clm_426d3bd44071",
+    "clm_91ae2cf996ea",
+    "clm_4e1b478491bb",
+    "clm_705db1c8ed48",
+    "clm_808395082ec5",
+    "clm_dae069f0cbe9",
+    "clm_b1d2555cf516",
+    "clm_aabeec7cdb28",
+    "clm_e91accb50401",
+    "clm_6a83f4a6f1da",
+    "clm_33db5352e98e",
+    "clm_e96905c96be3",
+    "clm_9533b2a6697c",
+    "clm_236066c29810"
+  ],
+  "anchors": [
+    "Cue/Services/OAuth.swift:1-289"
+  ],
+  "intent": [],
+  "weight": 18,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-services-accounts-and-access",
+  "oldids": [],
+  "flags": {
+    "file": "Cue/Services/OAuth.swift"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407NRES97RCKFS57ZSGG8P",
+  "number": "6.3.1",
+  "links": {
+    "out": [
+      {
+        "from": "sec-oauth",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-oauth",
+        "to": "sec-access",
+        "kind": "calls"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-settings-connections",
+        "to": "sec-oauth",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-checks",
+        "to": "sec-oauth",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-planner",
+        "to": "sec-oauth",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-access",
+        "to": "sec-oauth",
+        "kind": "calls"
+      }
+    ]
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "id": "sec-projects-types",
+  "type": "piece",
+  "name": "Projects types",
+  "kind": "logic",
+  "summary": "Smaller types: Portfolio, ProjectNote, ProjectPart.",
+  "claims": [
+    "clm_eca93aa43947",
+    "clm_65e0be42b445",
+    "clm_8d2ca0d7e7e1",
+    "clm_59dd5c2543df",
+    "clm_473e8b11611b",
+    "clm_3ccc84e4de93"
+  ],
+  "anchors": [
+    "Cue/Core/Projects.swift:4-59",
+    "Cue/Core/Projects.swift:61-64",
+    "Cue/Core/Projects.swift:130-158"
+  ],
+  "intent": [
+    "doc:Specs/Projects/01-functional-core.md:128-146",
+    "doc:Specs/Projects/02-projects-experience.md:108-119",
+    "doc:Specs/Projects/02-projects-experience.md:38-38",
+    "doc:Specs/Projects/01-functional-core.md:232-234",
+    "doc:Specs/Projects/02-projects-experience.md:346-350",
+    "doc:Specs/Projects/02-projects-experience.md:840-841"
+  ],
+  "weight": 6,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-logic-projects",
+  "oldids": [],
+  "flags": {
+    "types": [
+      "Portfolio",
+      "ProjectNote",
+      "ProjectPart"
+    ]
+  },
+  "test": null,
+  "createdBy": "dec_01MA407NJ00P0H9B52JTPMZTDD",
+  "number": "5.5.2",
+  "links": {
+    "out": [
+      {
+        "from": "sec-projects-types",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-projects-types",
+        "to": "sec-cue-project",
+        "kind": "calls"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-planner-window",
+        "to": "sec-projects-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-project-editor",
+        "to": "sec-projects-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-project-picker",
+        "to": "sec-projects-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-project-detail",
+        "to": "sec-projects-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-project-triangle",
+        "to": "sec-projects-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-checks",
+        "to": "sec-projects-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-workspace",
+        "to": "sec-projects-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-planner-types",
+        "to": "sec-projects-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-cue-project",
+        "to": "sec-projects-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-planner",
+        "to": "sec-projects-types",
+        "kind": "calls"
+      }
+    ]
+  }
+}

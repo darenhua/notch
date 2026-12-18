@@ -1,0 +1,27 @@
+{
+  "id": "sec-flows",
+  "type": "tray",
+  "name": "Flows",
+  "kind": "flow",
+  "summary": "Ordered paths through screens toward one outcome.",
+  "children": [
+    "sec-first-run",
+    "sec-plan-a-day",
+    "sec-plan-a-week",
+    "sec-follow-the-current-block",
+    "sec-finish-and-reflect",
+    "sec-connect-a-workspace",
+    "sec-recover-a-changed-or-partial-save",
+    "sec-explore-a-project"
+  ],
+  "parentId": "root",
+  "state": "drafted",
+  "oldids": [],
+  "flags": {},
+  "createdBy": "dec_01MA407MN76AWT2BMSR9Q5EY2Z",
+  "number": "2",
+  "links": {
+    "out": [],
+    "in": []
+  }
+}

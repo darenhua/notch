@@ -1,0 +1,107 @@
+{
+  "id": "sec-reflect",
+  "type": "piece",
+  "name": "Reflect",
+  "kind": "screen",
+  "summary": "",
+  "claims": [
+    "clm_ad7501328aa9",
+    "clm_d3d3f3312abe",
+    "clm_df975ea5e57b",
+    "clm_d0b45237ce82",
+    "clm_0bba3c5c2363",
+    "clm_26032a93af29",
+    "clm_fbbd8d7beb21",
+    "clm_200edbdd7639",
+    "clm_5ec60b340ff6",
+    "clm_5554b2825746",
+    "clm_69c6a69a1c9e"
+  ],
+  "anchors": [
+    "Cue/Views/ReflectionViews.swift:3-146"
+  ],
+  "intent": [
+    "doc:spec-chat.md:19-19",
+    "doc:spec-chat.md:25-31",
+    "doc:spec-chat.md:37-37",
+    "doc:Specs/Projects/02-projects-experience.md:275-275",
+    "doc:Specs/Projects/01-functional-core.md:279-279",
+    "doc:Specs/Projects/02-projects-experience.md:833-833",
+    "doc:spec-chat.md:35-35",
+    "doc:spec-chat.md:36-36",
+    "doc:README.md:11-11",
+    "doc:README.md:42-42"
+  ],
+  "weight": 11,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-screens-main-window",
+  "oldids": [],
+  "flags": {
+    "view": "ReflectView"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407N0205XMV96V56CV276C",
+  "number": "3.1.5",
+  "links": {
+    "out": [
+      {
+        "from": "sec-reflect",
+        "to": "sec-caption",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-reflect",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-reflect",
+        "to": "sec-empty",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-reflect",
+        "to": "sec-markdown-diff",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-reflect",
+        "to": "sec-note",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-reflect",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-reflect",
+        "to": "sec-tag",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-reflect",
+        "to": "sec-tap",
+        "kind": "contains"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-finish-and-reflect",
+        "to": "sec-reflect",
+        "kind": "passes-through"
+      },
+      {
+        "from": "sec-planner-window",
+        "to": "sec-reflect",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-sections",
+        "to": "sec-reflect",
+        "kind": "navigates-to"
+      }
+    ]
+  }
+}

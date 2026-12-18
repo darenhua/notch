@@ -1,0 +1,32 @@
+{
+  "id": "sec-settings-data-help",
+  "type": "piece",
+  "name": "Settings › Data & help",
+  "kind": "screen",
+  "summary": "The Data & help tab of Settings.",
+  "claims": [
+    "clm_09f03ef3fb50",
+    "clm_250318281cc6",
+    "clm_5ed11d042884"
+  ],
+  "anchors": [
+    "Cue/Views/Routing.swift:128-152"
+  ],
+  "intent": [
+    "doc:README.md:69-69",
+    "doc:README.md:15-15"
+  ],
+  "weight": 3,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-screens-settings",
+  "oldids": [],
+  "flags": {},
+  "test": null,
+  "createdBy": "dec_01MA407N0205XMV96V56CV276C",
+  "number": "3.2.5",
+  "links": {
+    "out": [],
+    "in": []
+  }
+}

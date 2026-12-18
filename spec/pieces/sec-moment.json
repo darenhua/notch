@@ -1,0 +1,72 @@
+{
+  "id": "sec-moment",
+  "type": "piece",
+  "name": "Moment",
+  "kind": "logic",
+  "summary": "",
+  "claims": [
+    "clm_c9c75b934e6b",
+    "clm_733d54c4e2dc",
+    "clm_b54fe06c32e0",
+    "clm_a55006f82ce4",
+    "clm_613648edb2e5",
+    "clm_258950f482c1",
+    "clm_47d1eafafc14"
+  ],
+  "anchors": [
+    "Cue/Core/Timeline.swift:32-92"
+  ],
+  "intent": [],
+  "weight": 7,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-logic-planning-and-timeline",
+  "oldids": [],
+  "flags": {
+    "type": "Moment"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407NJ00P0H9B52JTPMZTDD",
+  "number": "5.3.3",
+  "links": {
+    "out": [
+      {
+        "from": "sec-moment",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-moment",
+        "to": "sec-workspace",
+        "kind": "calls"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-planner-window",
+        "to": "sec-moment",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-notch-panel",
+        "to": "sec-moment",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-app-delegate",
+        "to": "sec-moment",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-checks",
+        "to": "sec-moment",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-dropdown",
+        "to": "sec-moment",
+        "kind": "calls"
+      }
+    ]
+  }
+}

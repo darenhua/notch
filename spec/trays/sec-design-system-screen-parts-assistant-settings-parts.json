@@ -1,0 +1,21 @@
+{
+  "id": "sec-design-system-screen-parts-assistant-settings-parts",
+  "type": "tray",
+  "name": "Assistant settings parts",
+  "kind": "subtray",
+  "summary": "Components private to AssistantSettings.swift.",
+  "children": [
+    "sec-assistant-settings",
+    "sec-host-row"
+  ],
+  "parentId": "sec-design-system-screen-parts",
+  "state": "drafted",
+  "oldids": [],
+  "flags": {},
+  "createdBy": "dec_01MA407N64VJBFH2QC8NMNXG9N",
+  "number": "4.3.1",
+  "links": {
+    "out": [],
+    "in": []
+  }
+}

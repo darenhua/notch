@@ -1,0 +1,58 @@
+{
+  "id": "sec-planning-types",
+  "type": "piece",
+  "name": "Planning types",
+  "kind": "logic",
+  "summary": "Smaller types: Review.",
+  "claims": [
+    "clm_44d854f01cd9"
+  ],
+  "anchors": [
+    "Cue/Core/Planning.swift:3-27"
+  ],
+  "intent": [],
+  "weight": 1,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-logic-planning-and-timeline",
+  "oldids": [],
+  "flags": {
+    "types": [
+      "Review"
+    ]
+  },
+  "test": null,
+  "createdBy": "dec_01MA407NJ00P0H9B52JTPMZTDD",
+  "number": "5.3.2",
+  "links": {
+    "out": [
+      {
+        "from": "sec-planning-types",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-review",
+        "to": "sec-planning-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-planner-types",
+        "to": "sec-planning-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-planner",
+        "to": "sec-planning-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-workspace",
+        "to": "sec-planning-types",
+        "kind": "calls"
+      }
+    ]
+  }
+}

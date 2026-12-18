@@ -1,0 +1,21 @@
+{
+  "id": "sec-logic-planner",
+  "type": "tray",
+  "name": "Planner",
+  "kind": "subtray",
+  "summary": "The planner's state and the actions screens call.",
+  "children": [
+    "sec-planner",
+    "sec-planner-types"
+  ],
+  "parentId": "sec-logic",
+  "state": "drafted",
+  "oldids": [],
+  "flags": {},
+  "createdBy": "dec_01MA407NJ00P0H9B52JTPMZTDD",
+  "number": "5.2",
+  "links": {
+    "out": [],
+    "in": []
+  }
+}

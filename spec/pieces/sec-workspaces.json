@@ -1,0 +1,68 @@
+{
+  "id": "sec-workspaces",
+  "type": "piece",
+  "name": "Workspaces",
+  "kind": "service",
+  "summary": "Types: WorkspaceProfile.",
+  "claims": [
+    "clm_c379aa0051e7",
+    "clm_adfc40b5edb3",
+    "clm_b89863a70087"
+  ],
+  "anchors": [
+    "Cue/Services/Workspaces.swift:1-45"
+  ],
+  "intent": [],
+  "weight": 3,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-services-accounts-and-access",
+  "oldids": [],
+  "flags": {
+    "file": "Cue/Services/Workspaces.swift"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407NRES97RCKFS57ZSGG8P",
+  "number": "6.3.4",
+  "links": {
+    "out": [
+      {
+        "from": "sec-workspaces",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-workspace-picker",
+        "to": "sec-workspaces",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-app-delegate",
+        "to": "sec-workspaces",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-planner",
+        "to": "sec-workspaces",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-adapters",
+        "to": "sec-workspaces",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-calendar-api",
+        "to": "sec-workspaces",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-system-calendar",
+        "to": "sec-workspaces",
+        "kind": "calls"
+      }
+    ]
+  }
+}

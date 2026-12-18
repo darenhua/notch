@@ -1,0 +1,23 @@
+{
+  "id": "sec-services-accounts-and-access",
+  "type": "tray",
+  "name": "Accounts and access",
+  "kind": "subtray",
+  "summary": "Sign-in, credentials, connections and workspaces.",
+  "children": [
+    "sec-oauth",
+    "sec-access",
+    "sec-connections",
+    "sec-workspaces"
+  ],
+  "parentId": "sec-services",
+  "state": "drafted",
+  "oldids": [],
+  "flags": {},
+  "createdBy": "dec_01MA407NRES97RCKFS57ZSGG8P",
+  "number": "6.3",
+  "links": {
+    "out": [],
+    "in": []
+  }
+}

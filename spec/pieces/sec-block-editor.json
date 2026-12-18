@@ -1,0 +1,92 @@
+{
+  "id": "sec-block-editor",
+  "type": "piece",
+  "name": "Block editor",
+  "kind": "screen",
+  "summary": "",
+  "claims": [
+    "clm_2cc8cb7c3449",
+    "clm_9444f81a568a",
+    "clm_bb1ca46a465c",
+    "clm_5fe88ee1a5a5",
+    "clm_71202a5c269b",
+    "clm_cd6a53a44cd3",
+    "clm_217fcff7da7b",
+    "clm_75ca47cf62b9",
+    "clm_4e525e121d5f",
+    "clm_33f92388a689",
+    "clm_f0e53f142456",
+    "clm_20c1bd25c80b",
+    "clm_449fd32805f1",
+    "clm_56a40cfe676d",
+    "clm_92e30493c613"
+  ],
+  "anchors": [
+    "Cue/Views/Sheets.swift:135-314"
+  ],
+  "intent": [
+    "doc:spec.md:74-83",
+    "doc:spec-chat.md:85-87",
+    "doc:spec.md:56-56",
+    "doc:README.md:8-8",
+    "doc:spec.md:125-127",
+    "doc:spec.md:87-87"
+  ],
+  "weight": 15,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-screens-sheets",
+  "oldids": [],
+  "flags": {
+    "view": "BlockEditor"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407N0205XMV96V56CV276C",
+  "number": "3.3.3",
+  "links": {
+    "out": [
+      {
+        "from": "sec-block-editor",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-block-editor",
+        "to": "sec-form-row",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-block-editor",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-block-editor",
+        "to": "sec-sheet-title",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-block-editor",
+        "to": "sec-tag",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-block-editor",
+        "to": "sec-tap",
+        "kind": "contains"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-plan-a-day",
+        "to": "sec-block-editor",
+        "kind": "passes-through"
+      },
+      {
+        "from": "sec-sheets",
+        "to": "sec-block-editor",
+        "kind": "navigates-to"
+      }
+    ]
+  }
+}

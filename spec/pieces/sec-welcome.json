@@ -1,0 +1,87 @@
+{
+  "id": "sec-welcome",
+  "type": "piece",
+  "name": "Welcome",
+  "kind": "screen",
+  "summary": "",
+  "claims": [
+    "clm_1183bc0eee39",
+    "clm_782c6a70c86b",
+    "clm_02d45c783a31",
+    "clm_d03eb7ae5bbc"
+  ],
+  "anchors": [
+    "Cue/Views/Sheets.swift:40-112"
+  ],
+  "intent": [
+    "doc:README.md:7-7",
+    "doc:README.md:3-3"
+  ],
+  "weight": 4,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-screens-sheets",
+  "oldids": [],
+  "flags": {
+    "view": "Welcome"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407N0205XMV96V56CV276C",
+  "number": "3.3.8",
+  "links": {
+    "out": [
+      {
+        "from": "sec-welcome",
+        "to": "sec-cue-mark",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-welcome",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-welcome",
+        "to": "sec-form-row",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-welcome",
+        "to": "sec-timeline-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-welcome",
+        "to": "sec-note",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-welcome",
+        "to": "sec-planner-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-welcome",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-welcome",
+        "to": "sec-tap",
+        "kind": "contains"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-first-run",
+        "to": "sec-welcome",
+        "kind": "passes-through"
+      },
+      {
+        "from": "sec-sheets",
+        "to": "sec-welcome",
+        "kind": "navigates-to"
+      }
+    ]
+  }
+}

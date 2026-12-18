@@ -1,0 +1,79 @@
+{
+  "id": "sec-notch-panel",
+  "type": "piece",
+  "name": "Notch panel",
+  "kind": "screen",
+  "summary": "The panel at the top edge of the display: current block, hover detail and quick actions.",
+  "claims": [
+    "clm_692a6cb1702f",
+    "clm_27ee7afb3293",
+    "clm_ae23dad47ea3",
+    "clm_1c38e87cb276",
+    "clm_85f4399d3433",
+    "clm_68cb0a638e44",
+    "clm_d7218bcb2827"
+  ],
+  "anchors": [
+    "Cue/Views/Notch.swift:26-219"
+  ],
+  "intent": [
+    "doc:spec.md:199-199",
+    "doc:spec.md:145-145",
+    "doc:spec.md:147-147",
+    "doc:spec.md:87-87",
+    "doc:spec.md:27-27",
+    "doc:spec.md:74-83",
+    "doc:spec-chat.md:120-120",
+    "doc:Specs/Projects/02-projects-experience.md:267-273",
+    "doc:Specs/Projects/02-projects-experience.md:287-291",
+    "doc:spec.md:125-127",
+    "doc:Specs/Projects/02-projects-experience.md:810-810"
+  ],
+  "weight": 7,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-screens-notch",
+  "oldids": [],
+  "flags": {
+    "view": "Notch"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407N0205XMV96V56CV276C",
+  "number": "3.4.1",
+  "links": {
+    "out": [
+      {
+        "from": "sec-notch-panel",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-notch-panel",
+        "to": "sec-timeline-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-notch-panel",
+        "to": "sec-moment",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-notch-panel",
+        "to": "sec-workspace",
+        "kind": "calls"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-follow-the-current-block",
+        "to": "sec-notch-panel",
+        "kind": "passes-through"
+      },
+      {
+        "from": "sec-finish-and-reflect",
+        "to": "sec-notch-panel",
+        "kind": "passes-through"
+      }
+    ]
+  }
+}

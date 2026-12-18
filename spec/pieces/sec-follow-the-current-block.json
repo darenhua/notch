@@ -1,0 +1,48 @@
+{
+  "id": "sec-follow-the-current-block",
+  "type": "piece",
+  "name": "Follow the current block",
+  "kind": "flow",
+  "summary": "Keep the current hour in sight from the top of the display.",
+  "claims": [],
+  "anchors": [],
+  "intent": [
+    "doc:README.md:10-13"
+  ],
+  "weight": 2,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-flows",
+  "oldids": [],
+  "flags": {
+    "steps": [
+      {
+        "screen": "sec-edge-glow",
+        "action": "sees the edge colour track the deadline"
+      },
+      {
+        "screen": "sec-notch-panel",
+        "action": "hovers to see the block, clicks to pin, right-clicks for quick actions"
+      }
+    ],
+    "stepsText": "1. **Edge glow**: sees the edge colour track the deadline\n2. **Notch panel**: hovers to see the block, clicks to pin, right-clicks for quick actions"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407NBR6V2VT5WCYJPJT7QZ",
+  "number": "2.4",
+  "links": {
+    "out": [
+      {
+        "from": "sec-follow-the-current-block",
+        "to": "sec-edge-glow",
+        "kind": "passes-through"
+      },
+      {
+        "from": "sec-follow-the-current-block",
+        "to": "sec-notch-panel",
+        "kind": "passes-through"
+      }
+    ],
+    "in": []
+  }
+}

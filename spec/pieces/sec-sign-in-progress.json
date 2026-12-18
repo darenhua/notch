@@ -1,0 +1,56 @@
+{
+  "id": "sec-sign-in-progress",
+  "type": "piece",
+  "name": "SignInProgress",
+  "kind": "component",
+  "summary": "",
+  "claims": [
+    "clm_cf9e9e085f73"
+  ],
+  "anchors": [
+    "Cue/Views/ConnectionSettings.swift:274-310"
+  ],
+  "intent": [],
+  "weight": 1,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-design-system-screen-parts-connection-settings-parts",
+  "oldids": [],
+  "flags": {
+    "view": "SignInProgress"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407N64VJBFH2QC8NMNXG9N",
+  "number": "4.3.2.1",
+  "links": {
+    "out": [
+      {
+        "from": "sec-sign-in-progress",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-sign-in-progress",
+        "to": "sec-note",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-sign-in-progress",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-sign-in-progress",
+        "to": "sec-tap",
+        "kind": "contains"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-settings-connections",
+        "to": "sec-sign-in-progress",
+        "kind": "contains"
+      }
+    ]
+  }
+}

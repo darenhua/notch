@@ -1,0 +1,73 @@
+{
+  "id": "sec-milestone-editor",
+  "type": "piece",
+  "name": "Milestone editor",
+  "kind": "screen",
+  "summary": "",
+  "claims": [
+    "clm_3209231d4de1",
+    "clm_783b5342a2ad",
+    "clm_3bb37d13c4c4"
+  ],
+  "anchors": [
+    "Cue/Views/Sheets.swift:316-353"
+  ],
+  "intent": [],
+  "weight": 3,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-screens-sheets",
+  "oldids": [],
+  "flags": {
+    "view": "MilestoneEditor"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407N0205XMV96V56CV276C",
+  "number": "3.3.5",
+  "links": {
+    "out": [
+      {
+        "from": "sec-milestone-editor",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-milestone-editor",
+        "to": "sec-form-row",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-milestone-editor",
+        "to": "sec-note",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-milestone-editor",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-milestone-editor",
+        "to": "sec-sheet-title",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-milestone-editor",
+        "to": "sec-tap",
+        "kind": "contains"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-plan-a-week",
+        "to": "sec-milestone-editor",
+        "kind": "passes-through"
+      },
+      {
+        "from": "sec-sheets",
+        "to": "sec-milestone-editor",
+        "kind": "navigates-to"
+      }
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "sec-calendar-choices",
+  "type": "piece",
+  "name": "CalendarChoices",
+  "kind": "component",
+  "summary": "",
+  "claims": [
+    "clm_a9e64d218f4b",
+    "clm_2c28638360b5"
+  ],
+  "anchors": [
+    "Cue/Views/ConnectionSettings.swift:345-398"
+  ],
+  "intent": [],
+  "weight": 2,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-design-system-screen-parts-connection-settings-parts",
+  "oldids": [],
+  "flags": {
+    "view": "CalendarChoices"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407N64VJBFH2QC8NMNXG9N",
+  "number": "4.3.2.3",
+  "links": {
+    "out": [
+      {
+        "from": "sec-calendar-choices",
+        "to": "sec-note",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-calendar-choices",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-calendar-choices",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-calendar-choices",
+        "to": "sec-tap",
+        "kind": "contains"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-settings-connections",
+        "to": "sec-calendar-choices",
+        "kind": "contains"
+      }
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": "sec-assistant-hosts",
+  "type": "piece",
+  "name": "Assistant Hosts",
+  "kind": "service",
+  "summary": "Types: AssistantAdapter, AssistantCLI, AssistantHost, CLIStatus, ClaudeCodeAdapter, CodexAdapter, Planner, Preferences.",
+  "claims": [
+    "clm_21cc83c5ba96",
+    "clm_044db6af000f",
+    "clm_1024d654e319",
+    "clm_7bce2712a1ce",
+    "clm_14ea24e59994",
+    "clm_db7e00a22a83",
+    "clm_d53d3b35e6bd",
+    "clm_4dc67b1bb316",
+    "clm_da2f36b2f606",
+    "clm_9e3a964c5e09",
+    "clm_6f8f3b466b75",
+    "clm_3cc7cfa0a455",
+    "clm_529de4736d56",
+    "clm_ff2d1f0144cc",
+    "clm_7f9737be939e",
+    "clm_952562f0d4d6"
+  ],
+  "anchors": [
+    "Cue/Services/AssistantHosts.swift:1-237"
+  ],
+  "intent": [
+    "doc:README.md:46-46"
+  ],
+  "weight": 16,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-services-assistant",
+  "oldids": [],
+  "flags": {
+    "file": "Cue/Services/AssistantHosts.swift"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407NRES97RCKFS57ZSGG8P",
+  "number": "6.5.2",
+  "links": {
+    "out": [
+      {
+        "from": "sec-assistant-hosts",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-assistant-hosts",
+        "to": "sec-access",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-assistant-hosts",
+        "to": "sec-assistant",
+        "kind": "calls"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-assistant-settings",
+        "to": "sec-assistant-hosts",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-host-row",
+        "to": "sec-assistant-hosts",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-checks",
+        "to": "sec-assistant-hosts",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-domain-types",
+        "to": "sec-assistant-hosts",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-planner",
+        "to": "sec-assistant-hosts",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-entry",
+        "to": "sec-assistant-hosts",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-assistant",
+        "to": "sec-assistant-hosts",
+        "kind": "calls"
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "sec-notch-entry-points",
+  "type": "piece",
+  "name": "Notch entry points",
+  "kind": "navigation",
+  "summary": "From the notch a user can: plan, show, complete, reflect, issue, capture, pin.",
+  "claims": [],
+  "anchors": [
+    "Cue/Views/Notch.swift:16-24"
+  ],
+  "intent": [],
+  "weight": 1,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-navigation",
+  "oldids": [],
+  "flags": {
+    "cases": [
+      "plan",
+      "show",
+      "complete",
+      "reflect",
+      "issue",
+      "capture",
+      "pin"
+    ]
+  },
+  "test": null,
+  "createdBy": "dec_01MA407MTNJTR2BH5TT7ESHYQD",
+  "number": "1.4",
+  "links": {
+    "out": [],
+    "in": []
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "id": "sec-caption",
+  "type": "piece",
+  "name": "Caption",
+  "kind": "component",
+  "summary": "",
+  "claims": [],
+  "anchors": [
+    "Cue/Views/Components.swift:93-100"
+  ],
+  "intent": [],
+  "weight": 1,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-design-system-controls",
+  "oldids": [],
+  "flags": {
+    "view": "Caption"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407N64VJBFH2QC8NMNXG9N",
+  "number": "4.2.3",
+  "links": {
+    "out": [
+      {
+        "from": "sec-caption",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-planner-window",
+        "to": "sec-caption",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-day",
+        "to": "sec-caption",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-week",
+        "to": "sec-caption",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-reflect",
+        "to": "sec-caption",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-settings-frame",
+        "to": "sec-caption",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-version-review",
+        "to": "sec-caption",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-issue-editor",
+        "to": "sec-caption",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-review",
+        "to": "sec-caption",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-timeline",
+        "to": "sec-caption",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-project-picker",
+        "to": "sec-caption",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-project-detail",
+        "to": "sec-caption",
+        "kind": "contains"
+      }
+    ]
+  }
+}

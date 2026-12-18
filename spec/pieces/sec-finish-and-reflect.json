@@ -1,0 +1,57 @@
+{
+  "id": "sec-finish-and-reflect",
+  "type": "piece",
+  "name": "Finish and reflect",
+  "kind": "flow",
+  "summary": "Close a research block, review its report and keep an edition.",
+  "claims": [],
+  "anchors": [],
+  "intent": [
+    "doc:README.md:11-11"
+  ],
+  "weight": 3,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-flows",
+  "oldids": [],
+  "flags": {
+    "steps": [
+      {
+        "screen": "sec-notch-panel",
+        "action": "chooses Done on the current block"
+      },
+      {
+        "screen": "sec-reflect",
+        "action": "writes what happened, chooses Reflect, reviews the report and weekly spec"
+      },
+      {
+        "screen": "sec-history",
+        "action": "reads or exports an edition"
+      }
+    ],
+    "stepsText": "1. **Notch panel**: chooses Done on the current block\n2. **Reflect**: writes what happened, chooses Reflect, reviews the report and weekly spec\n3. **History**: reads or exports an edition"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407NBR6V2VT5WCYJPJT7QZ",
+  "number": "2.5",
+  "links": {
+    "out": [
+      {
+        "from": "sec-finish-and-reflect",
+        "to": "sec-notch-panel",
+        "kind": "passes-through"
+      },
+      {
+        "from": "sec-finish-and-reflect",
+        "to": "sec-reflect",
+        "kind": "passes-through"
+      },
+      {
+        "from": "sec-finish-and-reflect",
+        "to": "sec-history",
+        "kind": "passes-through"
+      }
+    ],
+    "in": []
+  }
+}

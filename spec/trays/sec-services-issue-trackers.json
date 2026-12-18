@@ -1,0 +1,22 @@
+{
+  "id": "sec-services-issue-trackers",
+  "type": "tray",
+  "name": "Issue trackers",
+  "kind": "subtray",
+  "summary": "Linear, Todoist and the adapters over them.",
+  "children": [
+    "sec-linear-api",
+    "sec-todoist-api",
+    "sec-adapters"
+  ],
+  "parentId": "sec-services",
+  "state": "drafted",
+  "oldids": [],
+  "flags": {},
+  "createdBy": "dec_01MA407NRES97RCKFS57ZSGG8P",
+  "number": "6.2",
+  "links": {
+    "out": [],
+    "in": []
+  }
+}

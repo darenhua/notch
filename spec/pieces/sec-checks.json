@@ -1,0 +1,124 @@
+{
+  "id": "sec-checks",
+  "type": "piece",
+  "name": "Checks",
+  "kind": "logic",
+  "summary": "",
+  "claims": [
+    "clm_541770ba5317",
+    "clm_2464039098a1",
+    "clm_12989988a6f2",
+    "clm_ddadfadd1ad9",
+    "clm_ed91c87cbe6a",
+    "clm_130145f95ff7",
+    "clm_2188964e871d",
+    "clm_ef3f43dbe966",
+    "clm_d81d115c1d10",
+    "clm_21ebf4e20cf7",
+    "clm_3c1ec4484e95",
+    "clm_2443fe2f1e4a",
+    "clm_71de049b34f1",
+    "clm_f8db764070e0"
+  ],
+  "anchors": [
+    "Cue/Checks.swift:4-229"
+  ],
+  "intent": [],
+  "weight": 14,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-logic-app-shell",
+  "oldids": [],
+  "flags": {
+    "type": "Checks"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407NJ00P0H9B52JTPMZTDD",
+  "number": "5.6.2",
+  "links": {
+    "out": [
+      {
+        "from": "sec-checks",
+        "to": "sec-assistant-hosts",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-checks",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-checks",
+        "to": "sec-cue-project",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-checks",
+        "to": "sec-timeline-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-checks",
+        "to": "sec-moment",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-checks",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-checks",
+        "to": "sec-projects-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-checks",
+        "to": "sec-adapters",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-checks",
+        "to": "sec-workspace",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-checks",
+        "to": "sec-connections",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-checks",
+        "to": "sec-access",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-checks",
+        "to": "sec-reconciliation-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-checks",
+        "to": "sec-oauth",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-checks",
+        "to": "sec-connection-checks-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-checks",
+        "to": "sec-sync-engine",
+        "kind": "calls"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-app-delegate",
+        "to": "sec-checks",
+        "kind": "calls"
+      }
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "id": "sec-history",
+  "type": "piece",
+  "name": "History",
+  "kind": "screen",
+  "summary": "",
+  "claims": [
+    "clm_5d2275a1e927",
+    "clm_fdbc82c94977",
+    "clm_0e237843ad17",
+    "clm_9b763ac8f782"
+  ],
+  "anchors": [
+    "Cue/Views/ReflectionViews.swift:175-243"
+  ],
+  "intent": [
+    "doc:spec-chat.md:39-39",
+    "doc:README.md:42-42",
+    "doc:Specs/Projects/02-projects-experience.md:189-191",
+    "doc:README.md:11-11",
+    "doc:Specs/Projects/02-projects-experience.md:228-240"
+  ],
+  "weight": 4,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-screens-main-window",
+  "oldids": [],
+  "flags": {
+    "view": "HistoryView"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407N0205XMV96V56CV276C",
+  "number": "3.1.6",
+  "links": {
+    "out": [
+      {
+        "from": "sec-history",
+        "to": "sec-empty",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-history",
+        "to": "sec-note",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-history",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-history",
+        "to": "sec-report-status",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-history",
+        "to": "sec-rule",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-history",
+        "to": "sec-tag",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-history",
+        "to": "sec-tap",
+        "kind": "contains"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-finish-and-reflect",
+        "to": "sec-history",
+        "kind": "passes-through"
+      },
+      {
+        "from": "sec-planner-window",
+        "to": "sec-history",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-sections",
+        "to": "sec-history",
+        "kind": "navigates-to"
+      }
+    ]
+  }
+}

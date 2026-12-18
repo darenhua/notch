@@ -1,0 +1,77 @@
+{
+  "id": "sec-timeline",
+  "type": "piece",
+  "name": "Timeline",
+  "kind": "component",
+  "summary": "",
+  "claims": [
+    "clm_906ec4cd389f",
+    "clm_6c2e45925962",
+    "clm_c2ee6e679f83",
+    "clm_963b3a72d062",
+    "clm_a34475f1b33b",
+    "clm_ae55af9fdee9",
+    "clm_615e6cbf919c"
+  ],
+  "anchors": [
+    "Cue/Views/DayView.swift:243-393"
+  ],
+  "intent": [
+    "doc:spec-chat.md:118-118",
+    "doc:spec.md:87-87",
+    "doc:spec.md:147-147",
+    "doc:README.md:15-15"
+  ],
+  "weight": 7,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-design-system-screen-parts-day-parts",
+  "oldids": [],
+  "flags": {
+    "view": "Timeline"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407N64VJBFH2QC8NMNXG9N",
+  "number": "4.3.3.2",
+  "links": {
+    "out": [
+      {
+        "from": "sec-timeline",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-timeline",
+        "to": "sec-caption",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-timeline",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-timeline",
+        "to": "sec-rule",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-timeline",
+        "to": "sec-tag",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-timeline",
+        "to": "sec-tap",
+        "kind": "contains"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-day",
+        "to": "sec-timeline",
+        "kind": "contains"
+      }
+    ]
+  }
+}

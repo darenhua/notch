@@ -1,0 +1,88 @@
+{
+  "id": "sec-dropdown",
+  "type": "piece",
+  "name": "Dropdown",
+  "kind": "logic",
+  "summary": "",
+  "claims": [
+    "clm_341356070e23",
+    "clm_68fe8fc6105b",
+    "clm_8ea848d063e9",
+    "clm_a959daaf114a",
+    "clm_dac1eb681826",
+    "clm_5d477181ae30",
+    "clm_e6356f3933bb",
+    "clm_f3b12bf96b65",
+    "clm_56d62e934ab5",
+    "clm_c4d3d3290b41",
+    "clm_cf59d98536c6",
+    "clm_54debdc31541",
+    "clm_05865459e12c",
+    "clm_91137759e8b2",
+    "clm_796c0ee69d10",
+    "clm_e88b76a5754c",
+    "clm_113076337456",
+    "clm_f0878ebc88ca",
+    "clm_5179b9d426e1",
+    "clm_62e5945dddaa",
+    "clm_f5eba31d2aa3"
+  ],
+  "anchors": [
+    "Cue/Dropdown.swift:14-252"
+  ],
+  "intent": [
+    "doc:spec.md:87-87"
+  ],
+  "weight": 21,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-logic-app-shell",
+  "oldids": [],
+  "flags": {
+    "type": "Dropdown"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407NJ00P0H9B52JTPMZTDD",
+  "number": "5.6.5",
+  "links": {
+    "out": [
+      {
+        "from": "sec-dropdown",
+        "to": "sec-timeline-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-dropdown",
+        "to": "sec-moment",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-dropdown",
+        "to": "sec-panel",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-dropdown",
+        "to": "sec-dropdown-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-dropdown",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-dropdown",
+        "to": "sec-workspace",
+        "kind": "calls"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-app-delegate",
+        "to": "sec-dropdown",
+        "kind": "calls"
+      }
+    ]
+  }
+}

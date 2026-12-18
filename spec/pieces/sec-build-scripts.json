@@ -1,0 +1,31 @@
+{
+  "id": "sec-build-scripts",
+  "type": "piece",
+  "name": "Build scripts",
+  "kind": "logic",
+  "summary": "Scripts that build the app icon and package the app.",
+  "claims": [
+    "clm_0c944503cc41",
+    "clm_b4cc3b6567e2",
+    "clm_1ceee2b19a72",
+    "clm_e05e2d132ccf",
+    "clm_483502af7afa"
+  ],
+  "anchors": [
+    "Scripts/Icon.swift:1-75"
+  ],
+  "intent": [],
+  "weight": 5,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-logic-app-shell",
+  "oldids": [],
+  "flags": {},
+  "test": null,
+  "createdBy": "dec_01MA407NJ00P0H9B52JTPMZTDD",
+  "number": "5.6.11",
+  "links": {
+    "out": [],
+    "in": []
+  }
+}

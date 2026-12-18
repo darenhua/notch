@@ -1,0 +1,29 @@
+{
+  "id": "sec-menu-bar-menu",
+  "type": "piece",
+  "name": "Menu bar menu",
+  "kind": "navigation",
+  "summary": "The menu bar item reopens the planner, pauses reminders or quits.",
+  "claims": [
+    "clm_847cdb18abb6"
+  ],
+  "anchors": [
+    "Cue/AppDelegate.swift:445-485"
+  ],
+  "intent": [
+    "doc:README.md:15-15"
+  ],
+  "weight": 1,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-navigation",
+  "oldids": [],
+  "flags": {},
+  "test": null,
+  "createdBy": "dec_01MA407MTNJTR2BH5TT7ESHYQD",
+  "number": "1.5",
+  "links": {
+    "out": [],
+    "in": []
+  }
+}

@@ -1,0 +1,330 @@
+{
+  "id": "sec-planner",
+  "type": "piece",
+  "name": "Planner",
+  "kind": "logic",
+  "summary": "",
+  "claims": [
+    "clm_59fecfb1dffb",
+    "clm_43552b8b5c96",
+    "clm_d31f995776c2",
+    "clm_34e8ba092c26",
+    "clm_0ed5864755fe",
+    "clm_6a3816cdf6de",
+    "clm_087b1bf32178",
+    "clm_11029d97966d",
+    "clm_3f053537a22b",
+    "clm_ae0009ed260c",
+    "clm_9c720df9750f",
+    "clm_ead746849388",
+    "clm_d3ba1eab0c94",
+    "clm_194463632aa0",
+    "clm_0fac2779779c",
+    "clm_00266c36db24",
+    "clm_d6859011e33e",
+    "clm_17d04814dc31",
+    "clm_35451d5ad62c",
+    "clm_2b3ffdd89e04",
+    "clm_35ee284a9236",
+    "clm_67bf61458782",
+    "clm_62277fde5238",
+    "clm_0d1ef3c95135",
+    "clm_bb55d135421b",
+    "clm_858ac59f425e",
+    "clm_d0345d4c426e",
+    "clm_9beb36dc6dd8",
+    "clm_d91c8bf8b2b2",
+    "clm_ef81c4d1d2b9",
+    "clm_8c35af208365",
+    "clm_61fb1b119599",
+    "clm_016dc7fadb79",
+    "clm_065b644e00f0",
+    "clm_b1e53d1ad9c5",
+    "clm_21f4b3cec0b8",
+    "clm_4d170be4db00",
+    "clm_f6383dfd07a6",
+    "clm_03ae527d1e90",
+    "clm_6488e08bb5f7",
+    "clm_0aeabbde4cb2"
+  ],
+  "anchors": [
+    "Cue/Core/Planner.swift:62-621",
+    "Cue/Core/Projects.swift:160-174"
+  ],
+  "intent": [
+    "doc:spec.md:119-119",
+    "doc:spec.md:198-198",
+    "doc:spec-chat.md:13-13",
+    "doc:README.md:15-15",
+    "doc:spec.md:93-95",
+    "doc:spec-chat.md:7-9",
+    "doc:README.md:46-46",
+    "doc:spec.md:74-83",
+    "doc:spec-chat.md:85-87",
+    "doc:Specs/Projects/01-functional-core.md:340-340",
+    "doc:Specs/Projects/02-projects-experience.md:277-277",
+    "doc:spec.md:99-107"
+  ],
+  "weight": 41,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-logic-planner",
+  "oldids": [],
+  "flags": {
+    "type": "Planner"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407NJ00P0H9B52JTPMZTDD",
+  "number": "5.2.1",
+  "links": {
+    "out": [
+      {
+        "from": "sec-planner",
+        "to": "sec-assistant-hosts",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-planner",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-planner",
+        "to": "sec-planner-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-planner",
+        "to": "sec-oauth",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-planner",
+        "to": "sec-planning-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-planner",
+        "to": "sec-workspace",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-planner",
+        "to": "sec-workspaces",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-planner",
+        "to": "sec-cue-project",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-planner",
+        "to": "sec-projects-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-planner",
+        "to": "sec-assistant",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-planner",
+        "to": "sec-access",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-planner",
+        "to": "sec-reconciliation-types",
+        "kind": "calls"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-planner-window",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-projects",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-day",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-week",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-reflect",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-history",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-sync",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-settings-frame",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-settings-connections",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-version-review",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-project-editor",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-block-editor",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-issue-editor",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-milestone-editor",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-review",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-displacement",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-welcome",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-help",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-assistant-settings",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-host-row",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-sign-in-progress",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-workspace-picker",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-calendar-choices",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-project-choices",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-block-card",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-timeline",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-project-picker",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-project-detail",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-report-status",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-week-row",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-issue-row",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-sheet-title",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-app-delegate",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-checks",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-assistant",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-connections",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-sync-engine",
+        "to": "sec-planner",
+        "kind": "calls"
+      }
+    ]
+  }
+}

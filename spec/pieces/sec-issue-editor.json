@@ -1,0 +1,83 @@
+{
+  "id": "sec-issue-editor",
+  "type": "piece",
+  "name": "Issue editor",
+  "kind": "screen",
+  "summary": "",
+  "claims": [
+    "clm_bb2f70b000ce",
+    "clm_596590f020ca",
+    "clm_49b11ad169f3"
+  ],
+  "anchors": [
+    "Cue/Views/Sheets.swift:355-423"
+  ],
+  "intent": [],
+  "weight": 3,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-screens-sheets",
+  "oldids": [],
+  "flags": {
+    "view": "IssueEditor"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407N0205XMV96V56CV276C",
+  "number": "3.3.4",
+  "links": {
+    "out": [
+      {
+        "from": "sec-issue-editor",
+        "to": "sec-caption",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-issue-editor",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-issue-editor",
+        "to": "sec-form-row",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-issue-editor",
+        "to": "sec-note",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-issue-editor",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-issue-editor",
+        "to": "sec-sheet-title",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-issue-editor",
+        "to": "sec-tap",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-issue-editor",
+        "to": "sec-workspace",
+        "kind": "calls"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-plan-a-week",
+        "to": "sec-issue-editor",
+        "kind": "passes-through"
+      },
+      {
+        "from": "sec-sheets",
+        "to": "sec-issue-editor",
+        "kind": "navigates-to"
+      }
+    ]
+  }
+}

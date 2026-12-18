@@ -1,0 +1,86 @@
+{
+  "id": "sec-sheet-title",
+  "type": "piece",
+  "name": "SheetTitle",
+  "kind": "component",
+  "summary": "",
+  "claims": [
+    "clm_c40e5b33ffe5"
+  ],
+  "anchors": [
+    "Cue/Views/Sheets.swift:28-39"
+  ],
+  "intent": [],
+  "weight": 1,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-design-system-screen-parts-other-parts",
+  "oldids": [],
+  "flags": {
+    "view": "SheetTitle"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407N64VJBFH2QC8NMNXG9N",
+  "number": "4.3.7.3",
+  "links": {
+    "out": [
+      {
+        "from": "sec-sheet-title",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-sheet-title",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-sheet-title",
+        "to": "sec-tap",
+        "kind": "contains"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-version-review",
+        "to": "sec-sheet-title",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-project-editor",
+        "to": "sec-sheet-title",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-block-editor",
+        "to": "sec-sheet-title",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-issue-editor",
+        "to": "sec-sheet-title",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-milestone-editor",
+        "to": "sec-sheet-title",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-review",
+        "to": "sec-sheet-title",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-displacement",
+        "to": "sec-sheet-title",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-help",
+        "to": "sec-sheet-title",
+        "kind": "contains"
+      }
+    ]
+  }
+}

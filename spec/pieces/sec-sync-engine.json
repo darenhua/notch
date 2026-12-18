@@ -1,0 +1,103 @@
+{
+  "id": "sec-sync-engine",
+  "type": "piece",
+  "name": "Sync Engine",
+  "kind": "service",
+  "summary": "Types: SyncEngine.",
+  "claims": [
+    "clm_efd7f9b79e19",
+    "clm_5fe1d6a47fe2",
+    "clm_63a246113c06",
+    "clm_58204580a752",
+    "clm_578164cebacb",
+    "clm_29a48312fc2f",
+    "clm_af66e13076ed",
+    "clm_78f4b3ecbf00",
+    "clm_0fe01fecf393",
+    "clm_6e129880c307",
+    "clm_7356ce306183",
+    "clm_79f190582efd",
+    "clm_479deb484a51",
+    "clm_e75aef97cbb4",
+    "clm_9183992e91a6",
+    "clm_ff8beb378570",
+    "clm_d913cceea629",
+    "clm_033de7425bba",
+    "clm_ba3133d7bc35",
+    "clm_52a931761c18"
+  ],
+  "anchors": [
+    "Cue/Services/SyncEngine.swift:1-336"
+  ],
+  "intent": [
+    "doc:spec.md:214-214",
+    "doc:README.md:63-63",
+    "doc:Specs/Projects/01-functional-core.md:93-93",
+    "doc:spec.md:201-201",
+    "doc:spec.md:212-212",
+    "doc:README.md:44-44",
+    "doc:spec-chat.md:120-120",
+    "doc:spec-chat.md:122-122",
+    "doc:spec-chat.md:116-116",
+    "doc:spec.md:111-121",
+    "doc:spec.md:210-210",
+    "doc:spec-chat.md:117-117"
+  ],
+  "weight": 20,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-services-sync-and-storage",
+  "oldids": [],
+  "flags": {
+    "file": "Cue/Services/SyncEngine.swift"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407NRES97RCKFS57ZSGG8P",
+  "number": "6.4.1",
+  "links": {
+    "out": [
+      {
+        "from": "sec-sync-engine",
+        "to": "sec-access",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-sync-engine",
+        "to": "sec-adapters",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-sync-engine",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-sync-engine",
+        "to": "sec-connections",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-sync-engine",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-sync-engine",
+        "to": "sec-workspace",
+        "kind": "calls"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-app-delegate",
+        "to": "sec-sync-engine",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-checks",
+        "to": "sec-sync-engine",
+        "kind": "calls"
+      }
+    ]
+  }
+}

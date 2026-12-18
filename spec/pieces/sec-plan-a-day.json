@@ -1,0 +1,66 @@
+{
+  "id": "sec-plan-a-day",
+  "type": "piece",
+  "name": "Plan a day",
+  "kind": "flow",
+  "summary": "Turn today's milestone into confirmed one-hour blocks.",
+  "claims": [],
+  "anchors": [],
+  "intent": [
+    "doc:README.md:8-9"
+  ],
+  "weight": 4,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-flows",
+  "oldids": [],
+  "flags": {
+    "steps": [
+      {
+        "screen": "sec-day",
+        "action": "adds a block or drags a card onto an hour, a date or Any time"
+      },
+      {
+        "screen": "sec-block-editor",
+        "action": "gives research a question or execution a concrete finish"
+      },
+      {
+        "screen": "sec-displacement",
+        "action": "resolves a block that overlaps another"
+      },
+      {
+        "screen": "sec-review",
+        "action": "chooses Review and Confirm to place the blocks"
+      }
+    ],
+    "stepsText": "1. **Day**: adds a block or drags a card onto an hour, a date or Any time\n2. **Block editor**: gives research a question or execution a concrete finish\n3. **Displacement**: resolves a block that overlaps another\n4. **Review**: chooses Review and Confirm to place the blocks"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407NBR6V2VT5WCYJPJT7QZ",
+  "number": "2.2",
+  "links": {
+    "out": [
+      {
+        "from": "sec-plan-a-day",
+        "to": "sec-day",
+        "kind": "passes-through"
+      },
+      {
+        "from": "sec-plan-a-day",
+        "to": "sec-block-editor",
+        "kind": "passes-through"
+      },
+      {
+        "from": "sec-plan-a-day",
+        "to": "sec-displacement",
+        "kind": "passes-through"
+      },
+      {
+        "from": "sec-plan-a-day",
+        "to": "sec-review",
+        "kind": "passes-through"
+      }
+    ],
+    "in": []
+  }
+}

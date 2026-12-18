@@ -1,0 +1,103 @@
+{
+  "id": "sec-project-detail",
+  "type": "piece",
+  "name": "ProjectDetail",
+  "kind": "component",
+  "summary": "",
+  "claims": [
+    "clm_fae00a5cbbf7",
+    "clm_9a4c3b43d554",
+    "clm_60c2018cc491",
+    "clm_77721c0e4e92",
+    "clm_327af1181573",
+    "clm_58e398092b68",
+    "clm_a9014225b9ae",
+    "clm_e24b7a79b3ca",
+    "clm_88989be23446",
+    "clm_0ed98ff499d7"
+  ],
+  "anchors": [
+    "Cue/Views/ProjectsView.swift:75-231"
+  ],
+  "intent": [
+    "doc:Specs/Projects/02-projects-experience.md:222-222",
+    "doc:Specs/Projects/02-projects-experience.md:808-808",
+    "doc:Specs/Projects/02-projects-experience.md:189-191",
+    "doc:Specs/Projects/02-projects-experience.md:809-809",
+    "doc:Specs/Projects/02-projects-experience.md:828-828",
+    "doc:Specs/Projects/02-projects-experience.md:832-832",
+    "doc:Specs/Projects/01-functional-core.md:312-312",
+    "doc:Specs/Projects/02-projects-experience.md:730-730",
+    "doc:Specs/Projects/01-functional-core.md:173-173",
+    "doc:Specs/Projects/02-projects-experience.md:210-210",
+    "doc:Specs/Projects/02-projects-experience.md:108-119",
+    "doc:Specs/Projects/02-projects-experience.md:716-716"
+  ],
+  "weight": 10,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-design-system-screen-parts-projects-parts",
+  "oldids": [],
+  "flags": {
+    "view": "ProjectDetail"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407N64VJBFH2QC8NMNXG9N",
+  "number": "4.3.4.2",
+  "links": {
+    "out": [
+      {
+        "from": "sec-project-detail",
+        "to": "sec-caption",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-project-detail",
+        "to": "sec-cue-project",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-project-detail",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-project-detail",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-project-detail",
+        "to": "sec-projects-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-project-detail",
+        "to": "sec-project-triangle",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-project-detail",
+        "to": "sec-rule",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-project-detail",
+        "to": "sec-tag",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-project-detail",
+        "to": "sec-tap",
+        "kind": "contains"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-projects",
+        "to": "sec-project-detail",
+        "kind": "contains"
+      }
+    ]
+  }
+}

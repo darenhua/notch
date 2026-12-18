@@ -1,0 +1,56 @@
+{
+  "id": "sec-workspace-picker",
+  "type": "piece",
+  "name": "WorkspacePicker",
+  "kind": "component",
+  "summary": "",
+  "claims": [
+    "clm_9be31a41f8c5"
+  ],
+  "anchors": [
+    "Cue/Views/ConnectionSettings.swift:312-343"
+  ],
+  "intent": [],
+  "weight": 1,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-design-system-screen-parts-connection-settings-parts",
+  "oldids": [],
+  "flags": {
+    "view": "WorkspacePicker"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407N64VJBFH2QC8NMNXG9N",
+  "number": "4.3.2.2",
+  "links": {
+    "out": [
+      {
+        "from": "sec-workspace-picker",
+        "to": "sec-note",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-workspace-picker",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-workspace-picker",
+        "to": "sec-tap",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-workspace-picker",
+        "to": "sec-workspaces",
+        "kind": "calls"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-settings-connections",
+        "to": "sec-workspace-picker",
+        "kind": "contains"
+      }
+    ]
+  }
+}

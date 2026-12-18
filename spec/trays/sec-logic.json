@@ -1,0 +1,25 @@
+{
+  "id": "sec-logic",
+  "type": "tray",
+  "name": "Logic",
+  "kind": "logic",
+  "summary": "The behaviour underneath the screens: domain, planning, timeline, reconciliation.",
+  "children": [
+    "sec-logic-domain-model",
+    "sec-logic-planner",
+    "sec-logic-planning-and-timeline",
+    "sec-logic-reconciliation-and-reflection",
+    "sec-logic-projects",
+    "sec-logic-app-shell"
+  ],
+  "parentId": "root",
+  "state": "drafted",
+  "oldids": [],
+  "flags": {},
+  "createdBy": "dec_01MA407MN76AWT2BMSR9Q5EY2Z",
+  "number": "5",
+  "links": {
+    "out": [],
+    "in": []
+  }
+}

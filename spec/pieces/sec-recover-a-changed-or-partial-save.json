@@ -1,0 +1,48 @@
+{
+  "id": "sec-recover-a-changed-or-partial-save",
+  "type": "piece",
+  "name": "Recover a changed or partial save",
+  "kind": "flow",
+  "summary": "Resolve an item that changed remotely or a write that only partly succeeded.",
+  "claims": [],
+  "anchors": [],
+  "intent": [
+    "doc:spec.md:213-214"
+  ],
+  "weight": 2,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-flows",
+  "oldids": [],
+  "flags": {
+    "steps": [
+      {
+        "screen": "sec-sync",
+        "action": "sees which write failed or conflicts"
+      },
+      {
+        "screen": "sec-version-review",
+        "action": "compares the local and remote versions and keeps one"
+      }
+    ],
+    "stepsText": "1. **Sync**: sees which write failed or conflicts\n2. **Version review**: compares the local and remote versions and keeps one"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407NBR6V2VT5WCYJPJT7QZ",
+  "number": "2.7",
+  "links": {
+    "out": [
+      {
+        "from": "sec-recover-a-changed-or-partial-save",
+        "to": "sec-sync",
+        "kind": "passes-through"
+      },
+      {
+        "from": "sec-recover-a-changed-or-partial-save",
+        "to": "sec-version-review",
+        "kind": "passes-through"
+      }
+    ],
+    "in": []
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "id": "sec-connections",
+  "type": "piece",
+  "name": "Connections",
+  "kind": "service",
+  "summary": "Types: Connections.",
+  "claims": [
+    "clm_986b5731a7ba",
+    "clm_f79a61f72f91",
+    "clm_7a3e303bcb16",
+    "clm_dabdcc9097e1",
+    "clm_d3920ad4e325",
+    "clm_2785ac4a5a5c",
+    "clm_f01f760b0960",
+    "clm_90d2d0095a65",
+    "clm_289ad4992890",
+    "clm_9d923f8d70ab",
+    "clm_6ad97292a964",
+    "clm_496584bfa1d6",
+    "clm_8703bccd8aa1",
+    "clm_a69033de4079",
+    "clm_7a50a4995110",
+    "clm_6a47fd3af992",
+    "clm_75e8b8f07762",
+    "clm_74a7098d9b64",
+    "clm_73917835f90b"
+  ],
+  "anchors": [
+    "Cue/Services/Connections.swift:1-228"
+  ],
+  "intent": [],
+  "weight": 19,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-services-accounts-and-access",
+  "oldids": [],
+  "flags": {
+    "file": "Cue/Services/Connections.swift"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407NRES97RCKFS57ZSGG8P",
+  "number": "6.3.3",
+  "links": {
+    "out": [
+      {
+        "from": "sec-connections",
+        "to": "sec-adapters",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-connections",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-connections",
+        "to": "sec-access",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-connections",
+        "to": "sec-planner",
+        "kind": "calls"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-checks",
+        "to": "sec-connections",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-sync-engine",
+        "to": "sec-connections",
+        "kind": "calls"
+      }
+    ]
+  }
+}

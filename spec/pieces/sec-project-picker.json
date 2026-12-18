@@ -1,0 +1,64 @@
+{
+  "id": "sec-project-picker",
+  "type": "piece",
+  "name": "ProjectPicker",
+  "kind": "component",
+  "summary": "",
+  "claims": [
+    "clm_954fff35b9d5",
+    "clm_2b6ed01ed88c",
+    "clm_535094b4a5ab",
+    "clm_be5da6b5e7d3"
+  ],
+  "anchors": [
+    "Cue/Views/ProjectsView.swift:3-55"
+  ],
+  "intent": [
+    "doc:Specs/Projects/02-projects-experience.md:38-38",
+    "doc:README.md:19-21",
+    "doc:Specs/Projects/01-functional-core.md:34-34",
+    "doc:Specs/Projects/02-projects-experience.md:346-350"
+  ],
+  "weight": 4,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-design-system-screen-parts-projects-parts",
+  "oldids": [],
+  "flags": {
+    "view": "ProjectPicker"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407N64VJBFH2QC8NMNXG9N",
+  "number": "4.3.4.1",
+  "links": {
+    "out": [
+      {
+        "from": "sec-project-picker",
+        "to": "sec-caption",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-project-picker",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-project-picker",
+        "to": "sec-projects-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-project-picker",
+        "to": "sec-tap",
+        "kind": "contains"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-planner-window",
+        "to": "sec-project-picker",
+        "kind": "contains"
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "sec-markdown-diff",
+  "type": "piece",
+  "name": "MarkdownDiff",
+  "kind": "component",
+  "summary": "",
+  "claims": [
+    "clm_40013243ed99"
+  ],
+  "anchors": [
+    "Cue/Views/ReflectionViews.swift:148-174"
+  ],
+  "intent": [],
+  "weight": 1,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-design-system-screen-parts-reflections-parts",
+  "oldids": [],
+  "flags": {
+    "view": "MarkdownDiff"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407N64VJBFH2QC8NMNXG9N",
+  "number": "4.3.5.1",
+  "links": {
+    "out": [
+      {
+        "from": "sec-markdown-diff",
+        "to": "sec-note",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-markdown-diff",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-reflect",
+        "to": "sec-markdown-diff",
+        "kind": "contains"
+      }
+    ]
+  }
+}

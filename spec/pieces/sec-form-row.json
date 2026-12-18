@@ -1,0 +1,59 @@
+{
+  "id": "sec-form-row",
+  "type": "piece",
+  "name": "FormRow",
+  "kind": "component",
+  "summary": "",
+  "claims": [],
+  "anchors": [
+    "Cue/Views/Components.swift:152-165"
+  ],
+  "intent": [],
+  "weight": 1,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-design-system-controls",
+  "oldids": [],
+  "flags": {
+    "view": "FormRow"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407N64VJBFH2QC8NMNXG9N",
+  "number": "4.2.7",
+  "links": {
+    "out": [
+      {
+        "from": "sec-form-row",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-project-editor",
+        "to": "sec-form-row",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-block-editor",
+        "to": "sec-form-row",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-issue-editor",
+        "to": "sec-form-row",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-milestone-editor",
+        "to": "sec-form-row",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-welcome",
+        "to": "sec-form-row",
+        "kind": "contains"
+      }
+    ]
+  }
+}

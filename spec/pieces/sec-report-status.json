@@ -1,0 +1,52 @@
+{
+  "id": "sec-report-status",
+  "type": "piece",
+  "name": "ReportStatus",
+  "kind": "component",
+  "summary": "",
+  "claims": [
+    "clm_bfb7ed9ba86e",
+    "clm_ea29b444c9fa"
+  ],
+  "anchors": [
+    "Cue/Views/ReflectionViews.swift:245-282"
+  ],
+  "intent": [],
+  "weight": 2,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-design-system-screen-parts-reflections-parts",
+  "oldids": [],
+  "flags": {
+    "view": "ReportStatus"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407N64VJBFH2QC8NMNXG9N",
+  "number": "4.3.5.2",
+  "links": {
+    "out": [
+      {
+        "from": "sec-report-status",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-report-status",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-report-status",
+        "to": "sec-tap",
+        "kind": "contains"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-history",
+        "to": "sec-report-status",
+        "kind": "contains"
+      }
+    ]
+  }
+}

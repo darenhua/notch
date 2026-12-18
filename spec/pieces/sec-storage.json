@@ -1,0 +1,48 @@
+{
+  "id": "sec-storage",
+  "type": "piece",
+  "name": "Storage",
+  "kind": "service",
+  "summary": "Types: Storage.",
+  "claims": [
+    "clm_b6eed13d2939",
+    "clm_b8861ce37a1f",
+    "clm_97fd610caa27",
+    "clm_2691c1b81675",
+    "clm_07cf495164d0",
+    "clm_a18c5419147f",
+    "clm_3fe92f7fea2f",
+    "clm_c962d535927a",
+    "clm_32e2da6b664f",
+    "clm_47a9a08f97a8",
+    "clm_6dc158205547",
+    "clm_7b28c08b7fd4",
+    "clm_49f9c4ba1682",
+    "clm_2bb287fc213b"
+  ],
+  "anchors": [
+    "Cue/Services/Storage.swift:1-259"
+  ],
+  "intent": [
+    "doc:README.md:63-63",
+    "doc:spec-chat.md:38-38",
+    "doc:spec.md:198-198",
+    "doc:README.md:69-69",
+    "doc:README.md:71-71"
+  ],
+  "weight": 14,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-services-sync-and-storage",
+  "oldids": [],
+  "flags": {
+    "file": "Cue/Services/Storage.swift"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407NRES97RCKFS57ZSGG8P",
+  "number": "6.4.2",
+  "links": {
+    "out": [],
+    "in": []
+  }
+}

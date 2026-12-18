@@ -1,0 +1,24 @@
+{
+  "id": "sec-services",
+  "type": "tray",
+  "name": "Services",
+  "kind": "service",
+  "summary": "Hosts the spec calls out to: calendars, issue trackers, storage, the assistant.",
+  "children": [
+    "sec-services-calendars",
+    "sec-services-issue-trackers",
+    "sec-services-accounts-and-access",
+    "sec-services-sync-and-storage",
+    "sec-services-assistant"
+  ],
+  "parentId": "root",
+  "state": "drafted",
+  "oldids": [],
+  "flags": {},
+  "createdBy": "dec_01MA407MN76AWT2BMSR9Q5EY2Z",
+  "number": "6",
+  "links": {
+    "out": [],
+    "in": []
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "sec-work-type-tints",
+  "type": "piece",
+  "name": "WorkType tints",
+  "kind": "component",
+  "summary": "Colours that mark each WorkType.",
+  "claims": [
+    "clm_17472818bde1"
+  ],
+  "anchors": [
+    "Cue/Views/Components.swift:16-24"
+  ],
+  "intent": [],
+  "weight": 1,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-design-system-foundations",
+  "oldids": [],
+  "flags": {},
+  "test": null,
+  "createdBy": "dec_01MA407N64VJBFH2QC8NMNXG9N",
+  "number": "4.1.2",
+  "links": {
+    "out": [],
+    "in": []
+  }
+}

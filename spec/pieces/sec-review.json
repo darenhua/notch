@@ -1,0 +1,104 @@
+{
+  "id": "sec-review",
+  "type": "piece",
+  "name": "Review",
+  "kind": "screen",
+  "summary": "",
+  "claims": [
+    "clm_f4db7404532c",
+    "clm_b088e63b366d",
+    "clm_e94df7569a77",
+    "clm_cd03579aab3e",
+    "clm_54a26f5859e5",
+    "clm_0f574e334b53",
+    "clm_0df1d2fdc06c"
+  ],
+  "anchors": [
+    "Cue/Views/Sheets.swift:490-589"
+  ],
+  "intent": [
+    "doc:README.md:9-9",
+    "doc:Specs/Projects/01-functional-core.md:28-28",
+    "doc:Specs/Projects/02-projects-experience.md:312-314",
+    "doc:Specs/Projects/02-projects-experience.md:334-334",
+    "doc:Specs/Projects/02-projects-experience.md:701-714",
+    "doc:Specs/Projects/02-projects-experience.md:811-811",
+    "doc:Specs/Projects/02-projects-experience.md:809-809",
+    "doc:Specs/Projects/01-functional-core.md:195-197",
+    "doc:Specs/Projects/01-functional-core.md:208-208",
+    "doc:Specs/Projects/01-functional-core.md:304-304",
+    "doc:Specs/Projects/02-projects-experience.md:242-242"
+  ],
+  "weight": 7,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-screens-sheets",
+  "oldids": [],
+  "flags": {
+    "view": "ReviewView"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407N0205XMV96V56CV276C",
+  "number": "3.3.6",
+  "links": {
+    "out": [
+      {
+        "from": "sec-review",
+        "to": "sec-caption",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-review",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-review",
+        "to": "sec-note",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-review",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-review",
+        "to": "sec-planning-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-review",
+        "to": "sec-rule",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-review",
+        "to": "sec-sheet-title",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-review",
+        "to": "sec-tap",
+        "kind": "contains"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-plan-a-day",
+        "to": "sec-review",
+        "kind": "passes-through"
+      },
+      {
+        "from": "sec-plan-a-week",
+        "to": "sec-review",
+        "kind": "passes-through"
+      },
+      {
+        "from": "sec-sheets",
+        "to": "sec-review",
+        "kind": "navigates-to"
+      }
+    ]
+  }
+}

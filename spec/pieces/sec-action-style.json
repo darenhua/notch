@@ -1,0 +1,27 @@
+{
+  "id": "sec-action-style",
+  "type": "piece",
+  "name": "ActionStyle",
+  "kind": "component",
+  "summary": "Button styles: primary, soft, quiet, destructive.",
+  "claims": [
+    "clm_35ef367dabef"
+  ],
+  "anchors": [
+    "Cue/Views/Components.swift:43-67"
+  ],
+  "intent": [],
+  "weight": 1,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-design-system-foundations",
+  "oldids": [],
+  "flags": {},
+  "test": null,
+  "createdBy": "dec_01MA407N64VJBFH2QC8NMNXG9N",
+  "number": "4.1.3",
+  "links": {
+    "out": [],
+    "in": []
+  }
+}

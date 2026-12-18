@@ -1,0 +1,126 @@
+{
+  "id": "sec-settings-connections",
+  "type": "piece",
+  "name": "Settings › Connections",
+  "kind": "screen",
+  "summary": "",
+  "claims": [
+    "clm_af432119c394",
+    "clm_18c1a2e43fac",
+    "clm_5a0e378bfe41",
+    "clm_e24442dac3b1",
+    "clm_f37fb7ffd98b",
+    "clm_440b5ae17b59",
+    "clm_11e01799a822",
+    "clm_b84f6df672a5",
+    "clm_96c7ad387938",
+    "clm_e316b6384a34",
+    "clm_ce88fb232f38"
+  ],
+  "anchors": [
+    "Cue/Views/ConnectionSettings.swift:5-272"
+  ],
+  "intent": [
+    "doc:README.md:33-33",
+    "doc:README.md:44-44",
+    "doc:README.md:37-40",
+    "doc:README.md:57-57"
+  ],
+  "weight": 11,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-screens-settings",
+  "oldids": [],
+  "flags": {
+    "view": "ConnectionSettings"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407N0205XMV96V56CV276C",
+  "number": "3.2.3",
+  "links": {
+    "out": [
+      {
+        "from": "sec-settings-connections",
+        "to": "sec-assistant-settings",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-settings-connections",
+        "to": "sec-calendar-choices",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-settings-connections",
+        "to": "sec-access",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-settings-connections",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-settings-connections",
+        "to": "sec-note",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-settings-connections",
+        "to": "sec-oauth",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-settings-connections",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-settings-connections",
+        "to": "sec-project-choices",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-settings-connections",
+        "to": "sec-rule",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-settings-connections",
+        "to": "sec-sign-in-progress",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-settings-connections",
+        "to": "sec-tag",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-settings-connections",
+        "to": "sec-tap",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-settings-connections",
+        "to": "sec-workspace-picker",
+        "kind": "contains"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-connect-a-workspace",
+        "to": "sec-settings-connections",
+        "kind": "passes-through"
+      },
+      {
+        "from": "sec-settings-frame",
+        "to": "sec-settings-connections",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-settings-tabs",
+        "to": "sec-settings-connections",
+        "kind": "navigates-to"
+      }
+    ]
+  }
+}

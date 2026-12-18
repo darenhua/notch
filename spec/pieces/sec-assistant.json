@@ -1,0 +1,120 @@
+{
+  "id": "sec-assistant",
+  "type": "piece",
+  "name": "Assistant",
+  "kind": "service",
+  "summary": "Types: AssistantCLI, Context, ContextServer, Planner.",
+  "claims": [
+    "clm_40a261e45bda",
+    "clm_bee17876a9bc",
+    "clm_c98e071d1e5c",
+    "clm_42cd60bafc8d",
+    "clm_f080b1980d7b",
+    "clm_875ba41864c8",
+    "clm_11cd3f0b1c2a",
+    "clm_ad51c5cea70d",
+    "clm_51006f1c9261",
+    "clm_0ed546b44953",
+    "clm_5db911674de6",
+    "clm_d6fe4b84ec78",
+    "clm_227496253fd9",
+    "clm_448474c73798",
+    "clm_fa059dbd6243",
+    "clm_08c15307bb58",
+    "clm_0715bf4d5ec0",
+    "clm_bb9b7fe0bd82",
+    "clm_4f443fece67e",
+    "clm_d6683b622ed3",
+    "clm_2673fe943e1b",
+    "clm_24f14c7edc61",
+    "clm_2aa519d67569",
+    "clm_3e63c86bf743",
+    "clm_ab6be1ef981a",
+    "clm_9970798fe02a",
+    "clm_4cf407e5da7c"
+  ],
+  "anchors": [
+    "Cue/Services/Assistant.swift:1-349"
+  ],
+  "intent": [
+    "doc:spec-chat.md:23-23",
+    "doc:README.md:48-49",
+    "doc:spec.md:23-25",
+    "doc:spec.md:93-95",
+    "doc:spec.md:107-107",
+    "doc:spec-chat.md:122-122",
+    "doc:README.md:27-27",
+    "doc:README.md:46-46",
+    "doc:spec-chat.md:88-88",
+    "doc:Specs/Projects/01-functional-core.md:533-534",
+    "doc:spec.md:15-17",
+    "doc:spec-chat.md:15-15"
+  ],
+  "weight": 27,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-services-assistant",
+  "oldids": [],
+  "flags": {
+    "file": "Cue/Services/Assistant.swift"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407NRES97RCKFS57ZSGG8P",
+  "number": "6.5.1",
+  "links": {
+    "out": [
+      {
+        "from": "sec-assistant",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-assistant",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-assistant",
+        "to": "sec-access",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-assistant",
+        "to": "sec-assistant-hosts",
+        "kind": "calls"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-notch-button-background",
+        "to": "sec-assistant",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-entry",
+        "to": "sec-assistant",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-planner",
+        "to": "sec-assistant",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-assistant-hosts",
+        "to": "sec-assistant",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-calendar-api",
+        "to": "sec-assistant",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-system-calendar",
+        "to": "sec-assistant",
+        "kind": "calls"
+      }
+    ]
+  }
+}

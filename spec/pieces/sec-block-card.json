@@ -1,0 +1,59 @@
+{
+  "id": "sec-block-card",
+  "type": "piece",
+  "name": "BlockCard",
+  "kind": "component",
+  "summary": "",
+  "claims": [
+    "clm_80f7f955a84d",
+    "clm_2323fbfd9c30"
+  ],
+  "anchors": [
+    "Cue/Views/DayView.swift:188-241"
+  ],
+  "intent": [
+    "doc:Specs/Projects/02-projects-experience.md:277-277"
+  ],
+  "weight": 2,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-design-system-screen-parts-day-parts",
+  "oldids": [],
+  "flags": {
+    "view": "BlockCard"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407N64VJBFH2QC8NMNXG9N",
+  "number": "4.3.3.1",
+  "links": {
+    "out": [
+      {
+        "from": "sec-block-card",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-block-card",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-block-card",
+        "to": "sec-tag",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-block-card",
+        "to": "sec-tap",
+        "kind": "contains"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-day",
+        "to": "sec-block-card",
+        "kind": "contains"
+      }
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-18T07:12:33Z",
+  "sha": "6a376c911531422a9d066ce3e4c7b567022ecb4e",
+  "files": 42,
+  "chunks": 408,
+  "lines": 10848,
+  "invariant": "every line in exactly one chunk"
+}

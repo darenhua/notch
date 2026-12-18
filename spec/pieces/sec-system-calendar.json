@@ -1,0 +1,84 @@
+{
+  "id": "sec-system-calendar",
+  "type": "piece",
+  "name": "System Calendar",
+  "kind": "service",
+  "summary": "Types: SystemCalendar.",
+  "claims": [
+    "clm_45664d24ba19",
+    "clm_9b5f2d1034af",
+    "clm_b10b2e3dd01b",
+    "clm_3b8a0699d939",
+    "clm_54d49e262114",
+    "clm_770747036dbb",
+    "clm_78a2f6f76ccc",
+    "clm_dd73b79bc0c6",
+    "clm_2455449492fc",
+    "clm_40b6d2e13633",
+    "clm_bb8953478a47",
+    "clm_63a96cf4d17b",
+    "clm_c76fd7521fee",
+    "clm_fedc60fb337e"
+  ],
+  "anchors": [
+    "Cue/Services/SystemCalendar.swift:1-225"
+  ],
+  "intent": [],
+  "weight": 14,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-services-calendars",
+  "oldids": [],
+  "flags": {
+    "file": "Cue/Services/SystemCalendar.swift"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407NRES97RCKFS57ZSGG8P",
+  "number": "6.1.2",
+  "links": {
+    "out": [
+      {
+        "from": "sec-system-calendar",
+        "to": "sec-adapters",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-system-calendar",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-system-calendar",
+        "to": "sec-access",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-system-calendar",
+        "to": "sec-reconciliation-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-system-calendar",
+        "to": "sec-assistant",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-system-calendar",
+        "to": "sec-workspace",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-system-calendar",
+        "to": "sec-workspaces",
+        "kind": "calls"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-adapters",
+        "to": "sec-system-calendar",
+        "kind": "calls"
+      }
+    ]
+  }
+}

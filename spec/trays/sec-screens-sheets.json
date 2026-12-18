@@ -1,0 +1,28 @@
+{
+  "id": "sec-screens-sheets",
+  "type": "tray",
+  "name": "Sheets",
+  "kind": "subtray",
+  "summary": "Modal sheets over the main window.",
+  "children": [
+    "sec-version-review",
+    "sec-project-editor",
+    "sec-block-editor",
+    "sec-issue-editor",
+    "sec-milestone-editor",
+    "sec-review",
+    "sec-displacement",
+    "sec-welcome",
+    "sec-help"
+  ],
+  "parentId": "sec-screens",
+  "state": "drafted",
+  "oldids": [],
+  "flags": {},
+  "createdBy": "dec_01MA407N0205XMV96V56CV276C",
+  "number": "3.3",
+  "links": {
+    "out": [],
+    "in": []
+  }
+}

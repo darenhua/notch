@@ -1,0 +1,63 @@
+{
+  "id": "sec-planning-workspace",
+  "type": "piece",
+  "name": "Planning (Workspace)",
+  "kind": "logic",
+  "summary": "",
+  "claims": [
+    "clm_038e2f509dec",
+    "clm_1fc8c6760c0f",
+    "clm_9d6660008c01",
+    "clm_654a4550582a",
+    "clm_d1ad585cb2da",
+    "clm_1fea9b99f129",
+    "clm_78d64892e3ac",
+    "clm_2a2a2491d676",
+    "clm_fe36ac542a0a",
+    "clm_a1a09e6c3e96",
+    "clm_69118ca7d40e",
+    "clm_c953b6c076bd",
+    "clm_92d93075a7c3",
+    "clm_2bcf5513e682",
+    "clm_fc71b5646dab",
+    "clm_8f1d6ef25a4d",
+    "clm_651634cac35a",
+    "clm_fbf7f51bf752",
+    "clm_ab844e9e21c5",
+    "clm_bfe98f8cb638",
+    "clm_75dfbf0bf817",
+    "clm_c143f914c093",
+    "clm_6dc69c25c646",
+    "clm_192f29a9753f",
+    "clm_b7fbfb7cb6b4",
+    "clm_5a8e408722fd",
+    "clm_8e51c2a87fb8",
+    "clm_038e2236655f",
+    "clm_c66dbc7de53b",
+    "clm_b6c882b88b1c",
+    "clm_359cea19d9c4",
+    "clm_de26a8d71857",
+    "clm_9d4964247a2e"
+  ],
+  "anchors": [
+    "Cue/Core/Planning.swift:29-364",
+    "Cue/Core/Reconciliation.swift:53-102",
+    "Cue/Core/Reflection.swift:20-42"
+  ],
+  "intent": [],
+  "weight": 33,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-logic-planning-and-timeline",
+  "oldids": [],
+  "flags": {
+    "extends": "Workspace"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407NJ00P0H9B52JTPMZTDD",
+  "number": "5.3.1",
+  "links": {
+    "out": [],
+    "in": []
+  }
+}

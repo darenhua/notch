@@ -1,0 +1,26 @@
+{
+  "id": "sec-design-system-screen-parts",
+  "type": "tray",
+  "name": "Screen parts",
+  "kind": "subtray",
+  "summary": "Components private to one screen, grouped by the screen's file.",
+  "children": [
+    "sec-design-system-screen-parts-assistant-settings-parts",
+    "sec-design-system-screen-parts-connection-settings-parts",
+    "sec-design-system-screen-parts-day-parts",
+    "sec-design-system-screen-parts-projects-parts",
+    "sec-design-system-screen-parts-reflections-parts",
+    "sec-design-system-screen-parts-week-parts",
+    "sec-design-system-screen-parts-other-parts"
+  ],
+  "parentId": "sec-design-system",
+  "state": "drafted",
+  "oldids": [],
+  "flags": {},
+  "createdBy": "dec_01MA407N64VJBFH2QC8NMNXG9N",
+  "number": "4.3",
+  "links": {
+    "out": [],
+    "in": []
+  }
+}

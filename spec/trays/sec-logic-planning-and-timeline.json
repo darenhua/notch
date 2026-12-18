@@ -1,0 +1,23 @@
+{
+  "id": "sec-logic-planning-and-timeline",
+  "type": "tray",
+  "name": "Planning and timeline",
+  "kind": "subtray",
+  "summary": "Drafting days and weeks, and which block is current.",
+  "children": [
+    "sec-planning-workspace",
+    "sec-planning-types",
+    "sec-moment",
+    "sec-timeline-types"
+  ],
+  "parentId": "sec-logic",
+  "state": "drafted",
+  "oldids": [],
+  "flags": {},
+  "createdBy": "dec_01MA407NJ00P0H9B52JTPMZTDD",
+  "number": "5.3",
+  "links": {
+    "out": [],
+    "in": []
+  }
+}

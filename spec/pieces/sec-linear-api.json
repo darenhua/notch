@@ -1,0 +1,79 @@
+{
+  "id": "sec-linear-api",
+  "type": "piece",
+  "name": "Linear API",
+  "kind": "service",
+  "summary": "Types: LinearAPI.",
+  "claims": [
+    "clm_84335eca64fc",
+    "clm_ba26e1f5afd0",
+    "clm_f42ce403afb6",
+    "clm_ca0c3fda2d68",
+    "clm_215773810570",
+    "clm_d02a9eeb54f7",
+    "clm_2bd8c28c6ed6",
+    "clm_c906023bd181",
+    "clm_01dc202669ad",
+    "clm_c76ad08ea1d7",
+    "clm_37f690526b1b",
+    "clm_4b3845252cbb",
+    "clm_7611b5b4c588",
+    "clm_ff3b18c16a02",
+    "clm_ba7f874fb6c1",
+    "clm_28e9c993e97a",
+    "clm_642a2a8469bd"
+  ],
+  "anchors": [
+    "Cue/Services/LinearAPI.swift:1-279"
+  ],
+  "intent": [
+    "doc:spec.md:125-127",
+    "doc:Specs/Projects/01-functional-core.md:222-222",
+    "doc:spec-chat.md:119-119",
+    "doc:README.md:42-42",
+    "doc:spec.md:131-139",
+    "doc:spec-chat.md:15-15"
+  ],
+  "weight": 17,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-services-issue-trackers",
+  "oldids": [],
+  "flags": {
+    "file": "Cue/Services/LinearAPI.swift"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407NRES97RCKFS57ZSGG8P",
+  "number": "6.2.1",
+  "links": {
+    "out": [
+      {
+        "from": "sec-linear-api",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-linear-api",
+        "to": "sec-adapters",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-linear-api",
+        "to": "sec-workspace",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-linear-api",
+        "to": "sec-access",
+        "kind": "calls"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-adapters",
+        "to": "sec-linear-api",
+        "kind": "calls"
+      }
+    ]
+  }
+}

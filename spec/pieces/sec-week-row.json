@@ -1,0 +1,72 @@
+{
+  "id": "sec-week-row",
+  "type": "piece",
+  "name": "WeekRow",
+  "kind": "component",
+  "summary": "",
+  "claims": [
+    "clm_39135d2f231c",
+    "clm_9a9f6e540b1a"
+  ],
+  "anchors": [
+    "Cue/Views/WeekView.swift:91-157"
+  ],
+  "intent": [],
+  "weight": 2,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-design-system-screen-parts-week-parts",
+  "oldids": [],
+  "flags": {
+    "view": "WeekRow"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407N64VJBFH2QC8NMNXG9N",
+  "number": "4.3.6.1",
+  "links": {
+    "out": [
+      {
+        "from": "sec-week-row",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-week-row",
+        "to": "sec-issue-row",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-week-row",
+        "to": "sec-note",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-week-row",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-week-row",
+        "to": "sec-rule",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-week-row",
+        "to": "sec-tag",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-week-row",
+        "to": "sec-tap",
+        "kind": "contains"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-week",
+        "to": "sec-week-row",
+        "kind": "contains"
+      }
+    ]
+  }
+}

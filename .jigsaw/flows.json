@@ -1,0 +1,40 @@
+[
+  {"name": "First run", "summary": "A new user meets Cue, chooses startup behaviour and lands on an empty day.", "steps": [
+    {"screen": "sec-welcome", "action": "reads what Cue does and picks Open Cue when I log in"},
+    {"screen": "sec-settings-reminders", "action": "optionally adjusts display, brightness and notifications"},
+    {"screen": "sec-day", "action": "starts with an empty day or a weekly goal"}],
+   "evidence": ["doc:README.md:7-7"]},
+  {"name": "Plan a day", "summary": "Turn today's milestone into confirmed one-hour blocks.", "steps": [
+    {"screen": "sec-day", "action": "adds a block or drags a card onto an hour, a date or Any time"},
+    {"screen": "sec-block-editor", "action": "gives research a question or execution a concrete finish"},
+    {"screen": "sec-displacement", "action": "resolves a block that overlaps another"},
+    {"screen": "sec-review", "action": "chooses Review and Confirm to place the blocks"}],
+   "evidence": ["doc:README.md:8-9"]},
+  {"name": "Plan a week", "summary": "Turn a Saturday outcome into Wednesday-to-Saturday milestones in the issue tracker.", "steps": [
+    {"screen": "sec-week", "action": "enters the Saturday outcome and source material, chooses Plan week"},
+    {"screen": "sec-milestone-editor", "action": "edits owners, checks and dependencies of each milestone"},
+    {"screen": "sec-issue-editor", "action": "adjusts a ticket"},
+    {"screen": "sec-review", "action": "approves the week"}],
+   "evidence": ["doc:README.md:25-29"]},
+  {"name": "Follow the current block", "summary": "Keep the current hour in sight from the top of the display.", "steps": [
+    {"screen": "sec-edge-glow", "action": "sees the edge colour track the deadline"},
+    {"screen": "sec-notch-panel", "action": "hovers to see the block, clicks to pin, right-clicks for quick actions"}],
+   "evidence": ["doc:README.md:10-13"]},
+  {"name": "Finish and reflect", "summary": "Close a research block, review its report and keep an edition.", "steps": [
+    {"screen": "sec-notch-panel", "action": "chooses Done on the current block"},
+    {"screen": "sec-reflect", "action": "writes what happened, chooses Reflect, reviews the report and weekly spec"},
+    {"screen": "sec-history", "action": "reads or exports an edition"}],
+   "evidence": ["doc:README.md:11-11"]},
+  {"name": "Connect a workspace", "summary": "Link a calendar and an issue tracker, or keep everything local.", "steps": [
+    {"screen": "sec-settings-connections", "action": "connects Google or Apple Calendar and Linear or Todoist"},
+    {"screen": "sec-sync", "action": "watches queued changes reach their destination"}],
+   "evidence": ["doc:README.md:31-41"]},
+  {"name": "Recover a changed or partial save", "summary": "Resolve an item that changed remotely or a write that only partly succeeded.", "steps": [
+    {"screen": "sec-sync", "action": "sees which write failed or conflicts"},
+    {"screen": "sec-version-review", "action": "compares the local and remote versions and keeps one"}],
+   "evidence": ["doc:spec.md:213-214"]},
+  {"name": "Explore a project", "summary": "Walk a project's six questions and add findings.", "steps": [
+    {"screen": "sec-projects", "action": "chooses Explore example or a project, selects a corner or side"},
+    {"screen": "sec-project-editor", "action": "enters a release objective and adds findings"}],
+   "evidence": ["doc:README.md:17-21"]}
+]

@@ -1,0 +1,35 @@
+{
+  "id": "sec-preview-app-delegate",
+  "type": "piece",
+  "name": "Preview (AppDelegate)",
+  "kind": "logic",
+  "summary": "",
+  "claims": [
+    "clm_50f53c573d58",
+    "clm_ded87b7edead",
+    "clm_cec77619b580",
+    "clm_e8ae993b9bdf",
+    "clm_ab6d26be45d5"
+  ],
+  "anchors": [
+    "Cue/Preview.swift:4-151"
+  ],
+  "intent": [
+    "doc:spec.md:226-226"
+  ],
+  "weight": 5,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-logic-app-shell",
+  "oldids": [],
+  "flags": {
+    "extends": "AppDelegate"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407NJ00P0H9B52JTPMZTDD",
+  "number": "5.6.9",
+  "links": {
+    "out": [],
+    "in": []
+  }
+}

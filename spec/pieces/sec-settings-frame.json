@@ -1,0 +1,105 @@
+{
+  "id": "sec-settings-frame",
+  "type": "piece",
+  "name": "Settings frame",
+  "kind": "screen",
+  "summary": "Settings with its tab picker.",
+  "claims": [
+    "clm_2bbec85a41a2",
+    "clm_c6a775ff4bb3",
+    "clm_fd652f48b513",
+    "clm_0a2e4cb55be5",
+    "clm_041eb500bab9",
+    "clm_1d8cb30d8515",
+    "clm_09f03ef3fb50",
+    "clm_250318281cc6",
+    "clm_5ed11d042884",
+    "clm_1ff42d5bf467"
+  ],
+  "anchors": [
+    "Cue/Views/Routing.swift:9-153"
+  ],
+  "intent": [
+    "doc:README.md:3-3",
+    "doc:README.md:69-69",
+    "doc:README.md:13-13",
+    "doc:README.md:15-15"
+  ],
+  "weight": 10,
+  "status": "clear",
+  "state": "drafted",
+  "parentId": "sec-screens-settings",
+  "oldids": [],
+  "flags": {
+    "view": "SettingsView"
+  },
+  "test": null,
+  "createdBy": "dec_01MA407N0205XMV96V56CV276C",
+  "number": "3.2.1",
+  "links": {
+    "out": [
+      {
+        "from": "sec-settings-frame",
+        "to": "sec-assistant-settings",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-settings-frame",
+        "to": "sec-caption",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-settings-frame",
+        "to": "sec-settings-connections",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-settings-frame",
+        "to": "sec-cue-mark",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-settings-frame",
+        "to": "sec-domain-types",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-settings-frame",
+        "to": "sec-note",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-settings-frame",
+        "to": "sec-planner",
+        "kind": "calls"
+      },
+      {
+        "from": "sec-settings-frame",
+        "to": "sec-rule",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-settings-frame",
+        "to": "sec-tag",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-settings-frame",
+        "to": "sec-tap",
+        "kind": "contains"
+      }
+    ],
+    "in": [
+      {
+        "from": "sec-planner-window",
+        "to": "sec-settings-frame",
+        "kind": "contains"
+      },
+      {
+        "from": "sec-sections",
+        "to": "sec-settings-frame",
+        "kind": "navigates-to"
+      }
+    ]
+  }
+}

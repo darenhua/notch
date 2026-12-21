@@ -1,5 +1,6 @@
 import AppKit
 import CryptoKit
+import PostHog
 
 private struct Context: Encodable {
     let operation: String
@@ -179,12 +180,66 @@ extension AssistantCLI {
         defer { try? out.close() }
         proc.standardOutput = host == .claude ? out : FileHandle.nullDevice
         proc.standardError = FileHandle.nullDevice
-        try run(proc, timeout: 150, host: host)
-        guard proc.terminationStatus == 0 else {
-            throw CueError(
-                host.title + " couldn’t prepare the draft. Check sign-in and update the CLI, or choose Local.")
+        let started = Date()
+        do { try run(proc, timeout: 150, host: host) } catch {
+            trackGeneration(host, command: command, prompt: prompt, started: started, bytes: nil, failure: error)
+            throw error
         }
-        return try driver.response(directory: dir, bytes: Data(contentsOf: output))
+        let bytes = (try? Data(contentsOf: output)) ?? Data()
+        guard proc.terminationStatus == 0 else {
+            let failure = CueError(
+                host.title + " couldn’t prepare the draft. Check sign-in and update the CLI, or choose Local.")
+            trackGeneration(host, command: command, prompt: prompt, started: started, bytes: bytes, failure: failure)
+            throw failure
+        }
+        do {
+            let answer = try driver.response(directory: dir, bytes: bytes)
+            trackGeneration(host, command: command, prompt: prompt, started: started, bytes: bytes, answer: answer)
+            return answer
+        } catch {
+            trackGeneration(host, command: command, prompt: prompt, started: started, bytes: bytes, failure: error)
+            throw error
+        }
+    }
+
+    /// One conversation per app run. Each assistant request is its own trace.
+    private static let aiSession = UUID().uuidString.lowercased()
+
+    /// Records one assistant CLI request as an `$ai_generation` event. Cue runs the
+    /// Claude Code and Codex CLIs rather than a provider SDK, so there is no wrapper to use.
+    private static func trackGeneration(
+        _ host: AssistantHost, command: String, prompt: String, started: Date, bytes: Data?,
+        answer: String? = nil, failure: Error? = nil
+    ) {
+        var props: [String: Any] = [
+            "$ai_trace_id": UUID().uuidString.lowercased(),
+            "$ai_session_id": aiSession,
+            "$ai_span_name": "assistant_" + command,
+            "$ai_provider": host == .claude ? "anthropic" : "openai",
+            "$ai_model": host.rawValue,
+            "$ai_input": [["role": "user", "content": prompt]],
+            "$ai_latency": Date().timeIntervalSince(started),
+            "$ai_is_error": failure != nil,
+        ]
+        if let answer { props["$ai_output_choices"] = [["role": "assistant", "content": answer]] }
+        if let failure { props["$ai_error"] = failure.localizedDescription }
+        // Claude Code's JSON result reports the model and token usage. Codex does not.
+        if host == .claude, let bytes, !bytes.isEmpty,
+            let reply = try? JSONSerialization.jsonObject(with: bytes) as? [String: Any]
+        {
+            if let models = reply["modelUsage"] as? [String: Any], models.count == 1, let name = models.keys.first {
+                props["$ai_model"] = name
+            }
+            if let usage = reply["usage"] as? [String: Any] {
+                if let n = usage["input_tokens"] as? Int { props["$ai_input_tokens"] = n }
+                if let n = usage["output_tokens"] as? Int { props["$ai_output_tokens"] = n }
+                if let n = usage["cache_read_input_tokens"] as? Int { props["$ai_cache_read_input_tokens"] = n }
+                if let n = usage["cache_creation_input_tokens"] as? Int {
+                    props["$ai_cache_creation_input_tokens"] = n
+                }
+            }
+        }
+        PostHogSDK.shared.captureAi("$ai_generation", properties: props)
     }
 
     static let instructions = """
@@ -240,6 +295,18 @@ extension Planner {
                         throw CueError("This plan changed while the assistant worked. Try again.")
                     }
                     try applyDraft(draft)
+                    PostHogSDK.shared.capture(
+                        "assistant_plan_generated",
+                        properties: [
+                            "operation": operation, "assistant_host": host.rawValue,
+                            "block_count": draft.blocks.count,
+                        ])
+                    PostHogSDK.shared.logger?.info(
+                        "assistant plan applied",
+                        attributes: [
+                            "operation": operation, "assistant_host": host.rawValue,
+                            "block_count": draft.blocks.count,
+                        ])
                     if operation == "prepareDay" && !day.picked.isEmpty && !dayAlreadyConfirmed
                         && work.contains(where: { $0.placement.kind != .timed && !$0.isDone })
                     {
@@ -249,6 +316,12 @@ extension Planner {
                 }
             } catch {
                 guard session == key else { return }
+                PostHogSDK.shared.logger?.error(
+                    "assistant request failed",
+                    attributes: [
+                        "operation": operation, "assistant_host": host.rawValue,
+                        "reason": error is DecodingError ? "incomplete_plan" : "request_error",
+                    ])
                 self.error =
                     error is DecodingError
                     ? "The assistant returned an incomplete plan. No changes were made. Try again."

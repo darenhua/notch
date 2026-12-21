@@ -1,4 +1,5 @@
 import Foundation
+import PostHog
 
 /// Authenticates first and verifies the provider's identity before replacing a
 /// credential. Only the provider-specific adapter knows its discovery format.
@@ -122,6 +123,12 @@ import Foundation
                 }
                 model.accountsReady.insert(provider)
                 model.availability[provider.slot] = nil
+                PostHogSDK.shared.capture(
+                    "integration_connected",
+                    properties: ["provider": provider.rawValue, "category": provider.slot])
+                PostHogSDK.shared.logger?.info(
+                    "integration connected",
+                    attributes: ["provider": provider.rawValue, "category": provider.slot])
                 model.notify("Connected " + provider.name + ".")
                 sync()
             } catch {
@@ -164,6 +171,9 @@ import Foundation
                     model.data.preferences.projectBackend = nil
                 }
             }
+            PostHogSDK.shared.capture(
+                "integration_disconnected",
+                properties: ["provider": provider.rawValue, "category": provider.slot])
             model.notify("Disconnected. Existing records stay on this Mac.")
         } catch { model.error = error.localizedDescription }
     }

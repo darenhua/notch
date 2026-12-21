@@ -1,5 +1,7 @@
 import AppKit
 import CoreServices
+import OSLog
+import PostHog
 import ServiceManagement
 import SwiftUI
 import UserNotifications
@@ -27,6 +29,40 @@ import UserNotifications
     private var glowPreview: Date?
     private var lastNotices: [String] = []
     private var nextBoundary: Date = .distantFuture
+
+    // The project token is a public client-side key that ships in the binary. Scheme
+    // environment variables (POSTHOG_PROJECT_TOKEN, POSTHOG_HOST) only override it locally.
+    private static let posthogProjectToken = "phc_BEVsKRJx3bGoGQLoWWnmmRyo5zAtnYiTL6KMbRW9VUUJ"
+    private static let posthogHost = "https://us.i.posthog.com"
+
+    private func configurePostHog() {
+        let env = ProcessInfo.processInfo.environment
+        func value(_ key: String, _ fallback: String) -> String {
+            let v = env[key]?.trimmingCharacters(in: .whitespacesAndNewlines) ?? ""
+            return v.isEmpty ? fallback : v
+        }
+        let token = value("POSTHOG_PROJECT_TOKEN", Self.posthogProjectToken)
+        guard !token.isEmpty else {
+            #if DEBUG
+                Logger(subsystem: Bundle.main.bundleIdentifier ?? "Cue", category: "PostHog")
+                    .error("POSTHOG_PROJECT_TOKEN variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once POSTHOG_PROJECT_TOKEN is configured")
+            #endif
+            return
+        }
+        let config = PostHogConfig(projectToken: token, host: value("POSTHOG_HOST", Self.posthogHost))
+        config.captureApplicationLifecycleEvents = true
+        config.errorTrackingConfig.autoCapture = true
+        // Logs: only lines Cue emits through PostHogSDK.shared.logger are exported.
+        config.logs.serviceName = "cue"
+        #if DEBUG
+            config.debug = true
+            config.logs.environment = "development"
+        #else
+            config.logs.environment = "production"
+        #endif
+        PostHogSDK.shared.setup(config)
+        PostHogSDK.shared.logger?.info("app launched")
+    }
 
     func applicationDidFinishLaunching(_ notification: Notification) {
         var w = Workspace()
@@ -64,6 +100,7 @@ import UserNotifications
                 NSApp.terminate(nil)
                 return
             }
+            configurePostHog()
         }
         if !debugMode {
             do {

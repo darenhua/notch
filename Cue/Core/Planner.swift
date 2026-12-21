@@ -1,3 +1,4 @@
+import PostHog
 import SwiftUI
 
 enum Page: String, CaseIterable {
@@ -160,6 +161,9 @@ struct DraftSnapshot {
             .sorted { ($0.day, $0.start) > ($1.day, $1.start) }
     }
     func go(_ destination: Page, date: String? = nil) {
+        if page != destination {
+            PostHogSDK.shared.screen(destination.rawValue)
+        }
         if page != destination || date != nil {
             session = UUID()
             generating = false
@@ -505,6 +509,12 @@ struct DraftSnapshot {
             sheet = nil
             origin = nil
             undo = []
+            PostHogSDK.shared.capture(
+                "plan_confirmed",
+                properties: [
+                    "plan_kind": r.target.kind.rawValue, "block_count": r.blocks.count,
+                    "issue_count": r.issues.count, "day_count": r.days.count,
+                ])
             notify(
                 unresolved.isEmpty ? "Plan saved on this Mac." : "Plan accepted. Check Sync for verified writes.")
             onConfirm?()
@@ -513,6 +523,7 @@ struct DraftSnapshot {
     func finish(_ b: Block) {
         do {
             try data.finish(b, at: now)
+            PostHogSDK.shared.capture("block_completed", properties: ["block_type": b.type.rawValue])
             sheet = nil
             onConfirm?()
             notify("Block complete.")

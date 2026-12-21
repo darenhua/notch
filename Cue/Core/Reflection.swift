@@ -1,3 +1,4 @@
+import PostHog
 import SwiftUI
 
 extension Pair {
@@ -167,6 +168,9 @@ extension Planner {
                 publication: willPublishReport ? reportDestination : nil)
             try onCommit?(item)
             data.editions.append(item)
+            PostHogSDK.shared.capture(
+                "research_edition_saved",
+                properties: ["version": item.version, "published_report": item.publication != nil])
             finish(block)
             editionID = item.id
             go(.history)
